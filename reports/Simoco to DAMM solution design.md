@@ -2,6 +2,19 @@
 
 This turns the research report (`Simoco to DAMM radio upgrade.md`) into a design. Where the research had a sourced fact, this relies on it. Everything else here is engineering judgement and is a proposal to be proven in test, not confirmed capability. Four site facts are still unknown (surface vendor, Simoco technology, feeder band, coal or hard rock), so each is resolved below as a rule: "if X, build Y".
 
+## 0. Applied to Olympic Dam
+
+The site is BHP's Olympic Dam in South Australia: a very large hard-rock (copper, uranium, gold, silver) underground mine with surface processing. That settles two of the four unknowns and narrows a third.
+
+- **Hard rock, so the coal branch is dropped.** No Group I explosion-protection constraint on terminals or infrastructure. Standard TETRA terminals and IP65 hardware serve, with the usual RF hazard assessment near explosives and charging areas.
+- **South Australia, so the regulation is Chapter 10 (Mines) of the Work Health and Safety Regulations 2012 (SA)**, in force since 1 January 2014 and regulated by SafeWork SA. It is risk-based like the WA rules the research read: an emergency plan with extra underground requirements (escape, refuge, Schedule 22 matters), no prescribed radio technology or availability figure. The operative text was not read; confirm against the current consolidated version. ([Hunt & Hunt](https://www.hunthunt.com.au/insights/new-work-health-and-safety-mines-regulations-for-south-australia), [SafeWork SA](https://safework.sa.gov.au/industry/mining-and-quarrying/mine-emergency))
+- **Surface vendor: probably DAMM, unconfirmed.** Nothing public names Olympic Dam's surface TETRA vendor. But a BHP job advertisement for a Digital Radio Systems Specialist asks for experience with "DAMM, TETRA and Motorola P25 radio systems" ([BHP careers](https://careers.bhp.com/job/Digital-Radio-Systems-Specialist-TROC-24x7/1342563600)), so BHP already runs DAMM somewhere, and choosing DAMM for underground fits a surface network that is already TetraFlex. If so, this is the best case in section 1: **extend the existing network underground, no bridge, no portal seam.** Check this first; it is one phone call.
+- **Scale changes the build, not the design.** A mine this size means dozens of underground nodes, so the short-cascade feeder rule (section 5) and PTP timing over the fibre matter more, the migration by user group takes months, and the feeder audit is a project in its own right.
+- **One site-specific audit item.** An old forum post by a site control engineer (about 2002, when WMC owned the mine) says the underground automated trains were controlled over the leaky feeder ([control.com](https://control.com/forums/threads/underground-trains.839/)). That is two decades old and may no longer be true, but it is exactly the kind of non-voice service section 5 warns about. Confirm what train control, tele-remote and telemetry still ride on the feeder before any amplifier is touched.
+- **Broadband:** the research found no confirmed public detail on LTE or 5G underground at Olympic Dam. Whatever exists, voice stays on TETRA and the new fibre and node power are sized so broadband can share them.
+
+Still unknown and still deciding the design: which Simoco technology is underground (section 4) and the feeder band (section 5).
+
 ## 1. The decision that solves most of it: one network, not two
 
 The research showed that TETRA terminals work across vendors but TETRA networks do not join cleanly. So the design uses the part that works and avoids the part that does not:
