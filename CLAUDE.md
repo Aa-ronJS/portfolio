@@ -75,6 +75,14 @@ When something keeps failing, don't report the failure and stop. Work
 out why the method failed, change the method, record the lesson where
 the next session will read it, and rerun.
 
+## Dates and times
+
+Aaron is in **Adelaide** (`Australia/Adelaide`). The session clock and
+the "today's date" a session is given can be UTC, which is the previous
+day until mid-morning in Adelaide. Before writing any date, day of the
+week or time (emails, calendar events, file names), run
+`TZ=Australia/Adelaide date` and use that.
+
 ## Email
 
 Use Aaron's **Outlook** for anything to do with sending email, drafts
