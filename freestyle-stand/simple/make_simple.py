@@ -16,7 +16,9 @@ BLOCK = (76.0, 28.0, 44.0)   # main prop: width, and its two usable heights
 BAR_H = 12.0                 # low prop height
 
 R_OUT = R_IN + WALL; C = FLOOR + R_IN
-TOP = C - R_IN*np.cos(np.radians(55))
+WRAP = 90      # how far the sides come up, degrees from the bottom (90 = half-pipe)
+TOP = C - R_IN*np.cos(np.radians(WRAP))
+LIP = 20.0     # height of the back lip above the trough floor
 def box(x0,x1,y0,y1,z0,z1): return Manifold.cube([x1-x0,y1-y0,z1-z0]).translate([x0,y0,z0])
 def cyl_y(r,y0,y1,z,n=180): return Manifold.cylinder(y1-y0,r,r,n).rotate([-90,0,0]).translate([0,y0,z])
 def vee_x(x0,x1,y,z,d):   # 90-degree V prism along x, point at depth d
@@ -26,7 +28,8 @@ Y1 = STOP+LEN
 outer = cyl_y(R_OUT,0,Y1,C)
 for sx in (-1,1): outer += box(sx*RUN_X-RUN_W/2, sx*RUN_X+RUN_W/2, 0, Y1, 0, 18)
 tray = (outer ^ box(-100,100,-1,Y1+1,0,TOP)) - cyl_y(R_IN,STOP,Y1+1,C)
-for a in (-18,0,18):          # air slots under the projector
+tray -= cyl_y(R_IN,-1,STOP+1,C) ^ box(-100,100,-2,STOP+2,FLOOR+LIP,200)   # back is a lip, not a full wall
+for a in (-75,-55,-18,0,18,55,75):          # air slots under the projector
     tray -= box(-4.5,4.5,STOP+12,Y1-12,-5,FLOOR+3).translate([0,0,-C]).rotate([0,a,0]).translate([0,0,C])
 y=30.0
 while y < Y1-4:

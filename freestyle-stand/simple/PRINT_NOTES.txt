@@ -1,6 +1,6 @@
 3D PRINT REQUEST - simple projector rest (2 files)
 
-1. simple_tray.stl    x1   89 x 31 x 129 mm, prints standing on its end plate as supplied
+1. simple_tray.stl    x1   104 x 58 x 129 mm, prints standing on its end plate as supplied
 2. simple_props.stl   x1   two loose blocks
 
 Settings:
