@@ -1,0 +1,14 @@
+3D PRINT REQUEST - projector stand (2 files)
+
+1. freestyle_cradle.stl      x1   132 x 100 x 107 mm
+2. pivot_small_parts.stl     x1   small rings and sleeves, all on one plate
+
+Settings for both:
+- Material: PETG preferred, PLA is fine
+- Orientation: as supplied (flat base on the bed), no rotation needed
+- Supports: none
+- Layer height: 0.2 mm
+- Walls: 5      Infill: 40%
+- Scale: 100% (please do not resize - parts bolt to a metal fitting)
+
+The small parts include 0.4 mm thin shims - these are intentional.
