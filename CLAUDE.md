@@ -51,6 +51,14 @@ Three independent things live here:
   every button must still work with its word
   (`tests/apptest/pics.cjs`).
 
+- **`watchkit/`** — one reusable engine for watchers (things for sale
+  under the going rate, and listings that answer wanted ads). A new
+  watcher is a `watch.py add` line, not a new script. Read
+  `watchkit/README.md` first. Watches, state and the phone topic stay
+  out of this repository. Gumtree and eBay refuse automated readers:
+  don't try to get round that; feed them in through `inbox.jsonl` from
+  their alert emails.
+
 The portfolio site and the pipeline share nothing except
 `public/fonts/satoshi-var.woff2`, which the pipeline ships converted to
 TTF for captions.
