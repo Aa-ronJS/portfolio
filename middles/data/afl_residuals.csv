@@ -1,0 +1,2064 @@
+year,game_id,home,away,predicted_home_margin,actual_home_margin,total_points
+2017,8,Adelaide,Greater Western Sydney,10.65,56,238
+2017,1,Carlton,Richmond,-2.6,-43,221
+2017,2,Collingwood,Western Bulldogs,-13.22,-14,186
+2017,6,Essendon,Hawthorn,-40.51,25,207
+2017,9,Fremantle,Geelong,-23.63,-42,188
+2017,5,Gold Coast,Brisbane Lions,20.26,-2,194
+2017,7,North Melbourne,West Coast,-0.47,-43,229
+2017,4,St Kilda,Melbourne,2.0,-30,210
+2017,3,Sydney,Port Adelaide,32.79,-28,192
+2017,14,Brisbane Lions,Essendon,-4.12,-27,195
+2017,16,Geelong,North Melbourne,22.29,1,223
+2017,13,Greater Western Sydney,Gold Coast,51.14,102,218
+2017,12,Hawthorn,Adelaide,-9.66,-24,202
+2017,17,Melbourne,Carlton,18.84,22,150
+2017,18,Port Adelaide,Fremantle,37.42,89,201
+2017,10,Richmond,Collingwood,-11.37,19,179
+2017,15,West Coast,St Kilda,35.57,19,213
+2017,11,Western Bulldogs,Sydney,7.41,23,197
+2017,55,Carlton,Essendon,-1.0,15,99
+2017,53,Fremantle,Western Bulldogs,-28.58,16,162
+2017,51,Geelong,Melbourne,22.94,29,223
+2017,56,Gold Coast,Hawthorn,-20.24,86,192
+2017,38,North Melbourne,Greater Western Sydney,-17.07,-42,176
+2017,52,Port Adelaide,Adelaide,-16.3,-17,183
+2017,50,Richmond,West Coast,-12.0,11,141
+2017,54,St Kilda,Brisbane Lions,46.81,31,183
+2017,37,Sydney,Collingwood,30.0,-1,159
+2017,66,Adelaide,Essendon,60.75,65,241
+2017,68,Brisbane Lions,Richmond,-23.03,-52,186
+2017,65,Carlton,Gold Coast,6.17,-26,190
+2017,67,Collingwood,St Kilda,6.96,-14,124
+2017,64,Greater Western Sydney,Port Adelaide,20.46,31,193
+2017,69,Hawthorn,Geelong,-17.24,-86,182
+2017,63,Melbourne,Fremantle,28.85,-2,210
+2017,58,North Melbourne,Western Bulldogs,-17.81,-3,175
+2017,57,West Coast,Sydney,8.99,26,156
+2017,78,Essendon,Collingwood,-21.18,18,182
+2017,74,Fremantle,North Melbourne,3.93,5,129
+2017,72,Gold Coast,Adelaide,-30.16,-67,239
+2017,76,Hawthorn,West Coast,-12.98,50,200
+2017,70,Port Adelaide,Carlton,42.83,90,184
+2017,77,Richmond,Melbourne,1.79,13,163
+2017,75,St Kilda,Geelong,-23.01,-38,214
+2017,73,Sydney,Greater Western Sydney,-12.37,-42,168
+2017,71,Western Bulldogs,Brisbane Lions,68.03,32,212
+2017,96,Adelaide,Richmond,42.48,76,204
+2017,91,Brisbane Lions,Port Adelaide,-46.37,-83,217
+2017,90,Carlton,Sydney,-24.15,19,175
+2017,94,Essendon,Melbourne,-12.74,-38,186
+2017,95,Geelong,Collingwood,30.49,-29,185
+2017,88,Greater Western Sydney,Western Bulldogs,23.51,2,148
+2017,89,Hawthorn,St Kilda,6.65,-75,185
+2017,92,North Melbourne,Gold Coast,23.46,13,201
+2017,93,West Coast,Fremantle,25.22,41,165
+2017,109,Collingwood,Carlton,23.68,-23,135
+2017,115,Fremantle,Essendon,15.95,37,195
+2017,111,Gold Coast,Geelong,-24.4,25,223
+2017,114,Melbourne,Hawthorn,5.38,-3,185
+2017,98,North Melbourne,Adelaide,-31.39,59,231
+2017,110,Port Adelaide,West Coast,18.14,-10,184
+2017,97,St Kilda,Greater Western Sydney,-14.85,23,193
+2017,113,Sydney,Brisbane Lions,61.63,54,216
+2017,112,Western Bulldogs,Richmond,19.71,5,155
+2017,124,Adelaide,Melbourne,42.08,-41,173
+2017,123,Essendon,Geelong,-35.47,17,203
+2017,126,Gold Coast,Port Adelaide,-24.03,-72,148
+2017,122,Greater Western Sydney,Collingwood,36.03,3,201
+2017,117,Hawthorn,Brisbane Lions,43.54,38,188
+2017,127,North Melbourne,Sydney,7.33,-42,198
+2017,125,Richmond,Fremantle,23.38,-2,142
+2017,118,St Kilda,Carlton,24.18,19,151
+2017,116,West Coast,Western Bulldogs,11.7,8,130
+2017,131,Brisbane Lions,Adelaide,-54.79,-80,200
+2017,132,Collingwood,Hawthorn,10.55,18,162
+2017,133,Essendon,West Coast,-20.95,61,189
+2017,135,Fremantle,Carlton,15.01,35,137
+2017,128,Geelong,Western Bulldogs,5.82,23,185
+2017,130,Greater Western Sydney,Richmond,37.38,3,153
+2017,134,Melbourne,North Melbourne,2.7,-14,194
+2017,129,St Kilda,Sydney,4.7,-50,186
+2017,152,Adelaide,Fremantle,43.39,100,186
+2017,154,Carlton,North Melbourne,-20.04,-17,209
+2017,153,Collingwood,Brisbane Lions,55.37,45,213
+2017,136,Geelong,Port Adelaide,3.14,2,160
+2017,150,Melbourne,Gold Coast,17.77,35,209
+2017,151,Richmond,Essendon,10.52,15,147
+2017,137,Sydney,Hawthorn,35.54,-6,156
+2017,155,West Coast,Greater Western Sydney,1.8,-8,188
+2017,138,Western Bulldogs,St Kilda,12.76,40,140
+2017,164,Fremantle,Collingwood,-4.56,-20,190
+2017,157,Geelong,Adelaide,-2.1,22,170
+2017,158,Gold Coast,West Coast,-10.49,3,157
+2017,162,Greater Western Sydney,Essendon,43.16,16,218
+2017,163,North Melbourne,Richmond,4.12,-35,167
+2017,156,Port Adelaide,Hawthorn,37.93,51,145
+2017,166,Adelaide,St Kilda,36.2,57,165
+2017,168,Brisbane Lions,Fremantle,-16.03,57,185
+2017,170,Carlton,Greater Western Sydney,-27.34,1,141
+2017,169,Essendon,Port Adelaide,-22.73,70,192
+2017,167,Hawthorn,Gold Coast,16.38,-16,174
+2017,171,Melbourne,Collingwood,0.55,4,204
+2017,165,Sydney,Western Bulldogs,6.68,46,130
+2017,176,Gold Coast,Carlton,15.82,-10,156
+2017,173,North Melbourne,St Kilda,1.08,-17,161
+2017,175,Port Adelaide,Brisbane Lions,63.78,40,202
+2017,174,Richmond,Sydney,2.54,-9,151
+2017,172,West Coast,Geelong,0.23,13,153
+2017,177,Western Bulldogs,Melbourne,10.78,-57,169
+2017,178,Adelaide,Hawthorn,47.31,-14,178
+2017,195,Brisbane Lions,Greater Western Sydney,-42.25,-60,232
+2017,194,Collingwood,Port Adelaide,1.7,-31,155
+2017,198,Geelong,Fremantle,45.59,2,146
+2017,207,Richmond,Carlton,15.6,26,142
+2017,208,St Kilda,Gold Coast,22.49,31,175
+2017,193,Sydney,Essendon,28.39,1,171
+2017,197,West Coast,Melbourne,9.27,-3,195
+2017,196,Western Bulldogs,North Melbourne,10.84,1,213
+2017,211,Carlton,Adelaide,-26.14,-12,166
+2017,215,Essendon,Brisbane Lions,46.63,-8,172
+2017,217,Fremantle,St Kilda,-7.11,-9,169
+2017,212,Gold Coast,North Melbourne,0.26,19,217
+2017,213,Greater Western Sydney,Geelong,16.65,0,136
+2017,216,Hawthorn,Collingwood,-4.9,24,212
+2017,209,Melbourne,Sydney,5.09,-35,135
+2017,214,Port Adelaide,Richmond,23.6,-13,139
+2017,210,Western Bulldogs,West Coast,11.65,-7,167
+2017,218,Adelaide,Western Bulldogs,25.78,59,149
+2017,232,Brisbane Lions,Geelong,-33.31,-85,241
+2017,235,Carlton,Melbourne,-18.88,-8,172
+2017,230,Collingwood,Essendon,1.16,-37,197
+2017,229,Hawthorn,Greater Western Sydney,-11.5,0,194
+2017,234,North Melbourne,Fremantle,24.63,-4,168
+2017,233,St Kilda,Richmond,-4.17,67,209
+2017,231,Sydney,Gold Coast,41.54,67,169
+2017,236,West Coast,Port Adelaide,3.96,-32,208
+2017,254,Carlton,Western Bulldogs,-13.02,-20,144
+2017,255,Fremantle,West Coast,-20.7,-30,118
+2017,238,Geelong,Hawthorn,20.54,3,173
+2017,250,Gold Coast,Collingwood,1.21,-15,191
+2017,251,Greater Western Sydney,Sydney,-3.9,-13,179
+2017,252,Melbourne,Adelaide,-15.31,-46,186
+2017,249,Port Adelaide,North Melbourne,34.14,70,184
+2017,253,Richmond,Brisbane Lions,42.91,31,193
+2017,237,St Kilda,Essendon,7.03,-61,175
+2017,256,Adelaide,Geelong,20.6,21,161
+2017,267,Brisbane Lions,Carlton,-9.39,30,194
+2017,266,Collingwood,West Coast,1.12,8,178
+2017,257,Essendon,North Melbourne,15.15,27,237
+2017,264,Fremantle,Hawthorn,-6.66,-52,148
+2017,258,Melbourne,Port Adelaide,-7.3,23,153
+2017,265,Richmond,Greater Western Sydney,-4.24,19,109
+2017,263,Sydney,St Kilda,30.95,42,160
+2017,262,Western Bulldogs,Gold Coast,15.71,54,166
+2017,273,Carlton,Geelong,-27.47,-65,181
+2017,275,Collingwood,Adelaide,-19.35,0,206
+2017,272,Gold Coast,Richmond,-10.6,-33,163
+2017,270,Greater Western Sydney,Fremantle,44.06,12,184
+2017,268,Hawthorn,Sydney,-9.2,6,138
+2017,269,North Melbourne,Melbourne,-13.82,4,148
+2017,271,Port Adelaide,St Kilda,27.99,2,124
+2017,276,West Coast,Brisbane Lions,46.42,68,158
+2017,274,Western Bulldogs,Essendon,0.24,30,224
+2017,296,Adelaide,Port Adelaide,8.14,84,176
+2017,291,Brisbane Lions,Western Bulldogs,-28.93,-14,192
+2017,290,Essendon,Carlton,23.74,8,160
+2017,293,Fremantle,Gold Coast,13.07,23,157
+2017,277,Geelong,Sydney,7.79,-46,168
+2017,278,Greater Western Sydney,Melbourne,13.14,35,159
+2017,292,North Melbourne,Collingwood,-6.1,-54,168
+2017,295,Richmond,Hawthorn,0.9,29,157
+2017,294,St Kilda,West Coast,7.16,8,198
+2017,302,Brisbane Lions,Gold Coast,-6.65,58,226
+2017,303,Essendon,Adelaide,-17.0,-43,203
+2017,301,Geelong,Richmond,12.9,14,146
+2017,306,Hawthorn,North Melbourne,18.18,27,205
+2017,305,Melbourne,St Kilda,0.92,24,168
+2017,307,Port Adelaide,Collingwood,17.41,27,169
+2017,298,Sydney,Fremantle,53.26,104,182
+2017,304,West Coast,Carlton,33.1,17,183
+2017,297,Western Bulldogs,Greater Western Sydney,4.09,-48,162
+2017,308,Adelaide,Sydney,13.92,-3,163
+2017,313,Carlton,Hawthorn,-18.07,7,147
+2017,310,Collingwood,Geelong,-9.4,-11,129
+2017,316,Fremantle,Richmond,-16.05,-104,206
+2017,312,Gold Coast,Essendon,-18.97,-33,147
+2017,311,Greater Western Sydney,West Coast,23.45,21,141
+2017,314,Melbourne,Brisbane Lions,39.32,13,195
+2017,315,St Kilda,North Melbourne,14.2,49,205
+2017,309,Western Bulldogs,Port Adelaide,0.47,-17,175
+2017,330,Brisbane Lions,North Melbourne,2.28,-51,209
+2017,332,Collingwood,Melbourne,-0.38,16,182
+2017,336,Essendon,Fremantle,38.72,15,199
+2017,334,Geelong,Greater Western Sydney,8.2,44,162
+2017,333,Hawthorn,Western Bulldogs,-1.93,9,189
+2017,331,Port Adelaide,Gold Coast,49.83,115,155
+2017,335,Richmond,St Kilda,11.43,41,203
+2017,318,Sydney,Carlton,53.22,81,195
+2017,317,West Coast,Adelaide,-14.05,29,171
+2017,337,Adelaide,Greater Western Sydney,23.78,36,132
+2017,338,Geelong,Richmond,3.03,-51,131
+2017,342,Port Adelaide,West Coast,21.88,-2,154
+2017,341,Sydney,Essendon,36.7,65,177
+2017,349,Geelong,Sydney,-10.15,59,137
+2017,350,Greater Western Sydney,West Coast,15.09,67,183
+2017,359,Adelaide,Geelong,21.68,61,211
+2017,360,Richmond,Greater Western Sydney,14.09,36,170
+2017,371,Adelaide,Richmond,10.61,-48,168
+2018,373,Essendon,Adelaide,-10.8,12,186
+2018,376,Gold Coast,North Melbourne,-10.49,16,94
+2018,378,Greater Western Sydney,Western Bulldogs,16.19,82,184
+2018,377,Hawthorn,Collingwood,1.9,34,168
+2018,379,Melbourne,Geelong,-3.54,-3,191
+2018,375,Port Adelaide,Fremantle,42.7,50,170
+2018,372,Richmond,Carlton,35.2,26,216
+2018,374,St Kilda,Brisbane Lions,31.4,25,189
+2018,380,West Coast,Sydney,-9.46,-29,201
+2018,381,Adelaide,Richmond,6.03,36,200
+2018,385,Brisbane Lions,Melbourne,-17.49,-26,174
+2018,383,Carlton,Gold Coast,15.6,-34,168
+2018,384,Collingwood,Greater Western Sydney,-9.88,-16,174
+2018,386,Fremantle,Essendon,-14.5,16,196
+2018,389,Geelong,Hawthorn,9.67,-1,235
+2018,382,North Melbourne,St Kilda,-14.06,52,138
+2018,388,Sydney,Port Adelaide,14.67,-23,165
+2018,387,Western Bulldogs,West Coast,7.6,-51,191
+2018,390,Carlton,Collingwood,-11.21,-24,176
+2018,403,Gold Coast,Fremantle,-6.37,-28,164
+2018,402,Melbourne,North Melbourne,11.8,37,209
+2018,391,Port Adelaide,Brisbane Lions,48.59,5,189
+2018,406,Richmond,Hawthorn,13.91,13,191
+2018,405,St Kilda,Adelaide,-16.72,-49,159
+2018,404,Sydney,Greater Western Sydney,5.52,16,190
+2018,408,West Coast,Geelong,5.43,15,175
+2018,407,Western Bulldogs,Essendon,-7.05,21,187
+2018,409,Adelaide,Collingwood,30.96,-48,164
+2018,418,Essendon,Port Adelaide,-8.6,22,190
+2018,420,Geelong,St Kilda,21.94,47,159
+2018,410,Greater Western Sydney,Fremantle,34.0,31,133
+2018,419,Hawthorn,Melbourne,0.99,67,163
+2018,416,North Melbourne,Carlton,9.68,86,146
+2018,411,Richmond,Brisbane Lions,44.73,93,127
+2018,417,West Coast,Gold Coast,33.33,80,198
+2018,415,Western Bulldogs,Sydney,-14.36,-7,165
+2018,427,Brisbane Lions,Gold Coast,2.76,-5,147
+2018,423,Carlton,West Coast,-20.73,-10,148
+2018,429,Collingwood,Essendon,6.32,49,153
+2018,425,Fremantle,Western Bulldogs,1.99,54,162
+2018,428,Melbourne,Richmond,-16.72,-46,158
+2018,426,North Melbourne,Hawthorn,-10.32,28,168
+2018,424,Port Adelaide,Geelong,12.1,-34,134
+2018,422,St Kilda,Greater Western Sydney,-16.79,0,146
+2018,421,Sydney,Adelaide,11.82,-10,160
+2018,446,Adelaide,Gold Coast,46.53,48,172
+2018,448,Collingwood,Richmond,-12.57,-43,183
+2018,447,Essendon,Melbourne,-0.11,-36,180
+2018,449,Fremantle,West Coast,-14.52,-8,170
+2018,431,Geelong,Sydney,9.23,-17,155
+2018,444,Greater Western Sydney,Brisbane Lions,45.51,34,120
+2018,445,Hawthorn,St Kilda,18.18,35,143
+2018,443,North Melbourne,Port Adelaide,0.82,-33,171
+2018,430,Western Bulldogs,Carlton,17.29,21,139
+2018,459,Adelaide,Carlton,45.88,55,195
+2018,462,Brisbane Lions,Collingwood,-19.45,-7,235
+2018,456,Essendon,Hawthorn,-11.11,-23,157
+2018,450,Geelong,Greater Western Sydney,7.03,61,125
+2018,460,Richmond,Fremantle,41.71,77,143
+2018,461,St Kilda,Melbourne,-7.48,-39,173
+2018,458,Sydney,North Melbourne,26.3,-2,134
+2018,457,West Coast,Port Adelaide,6.35,42,162
+2018,451,Western Bulldogs,Gold Coast,19.47,9,153
+2018,465,Carlton,Essendon,-11.55,13,169
+2018,471,Collingwood,Geelong,-6.38,-21,111
+2018,469,Fremantle,St Kilda,10.43,30,148
+2018,466,Gold Coast,Melbourne,-17.04,-69,223
+2018,464,Greater Western Sydney,West Coast,9.04,-25,147
+2018,463,Hawthorn,Sydney,3.45,-8,150
+2018,470,North Melbourne,Richmond,-24.22,-10,154
+2018,467,Port Adelaide,Adelaide,-6.61,5,185
+2018,468,Western Bulldogs,Brisbane Lions,19.94,14,200
+2018,481,Adelaide,Western Bulldogs,31.01,37,89
+2018,488,Brisbane Lions,Hawthorn,-17.84,56,202
+2018,487,Carlton,Melbourne,-25.68,-109,209
+2018,484,Essendon,Geelong,-21.04,34,134
+2018,483,Gold Coast,Port Adelaide,-31.72,-40,124
+2018,482,North Melbourne,Greater Western Sydney,0.34,43,181
+2018,486,St Kilda,Collingwood,-15.12,-28,172
+2018,485,Sydney,Fremantle,32.2,59,163
+2018,489,West Coast,Richmond,-4.2,47,213
+2018,502,Brisbane Lions,Sydney,-20.24,-18,116
+2018,490,Collingwood,Western Bulldogs,15.95,35,145
+2018,507,Fremantle,North Melbourne,0.13,-28,144
+2018,503,Geelong,Carlton,41.09,28,118
+2018,504,Greater Western Sydney,Essendon,17.09,-35,155
+2018,505,Hawthorn,West Coast,-4.76,-15,135
+2018,506,Melbourne,Adelaide,1.76,91,201
+2018,491,Richmond,St Kilda,41.43,28,182
+2018,520,Adelaide,Greater Western Sydney,17.87,-16,178
+2018,519,Collingwood,Fremantle,28.26,61,215
+2018,516,Essendon,Richmond,-23.17,-71,157
+2018,511,Gold Coast,Geelong,-26.35,-85,157
+2018,510,Hawthorn,Port Adelaide,-1.0,3,125
+2018,518,North Melbourne,Brisbane Lions,26.45,54,228
+2018,508,Sydney,Carlton,46.05,30,152
+2018,517,West Coast,St Kilda,40.89,13,189
+2018,509,Western Bulldogs,Melbourne,-24.31,-49,151
+2018,525,Brisbane Lions,Essendon,-1.17,-22,146
+2018,526,Fremantle,Adelaide,-9.5,3,139
+2018,522,Geelong,North Melbourne,11.24,37,155
+2018,523,Greater Western Sydney,Gold Coast,40.4,108,160
+2018,527,Melbourne,Collingwood,11.21,-42,224
+2018,521,Port Adelaide,Richmond,-7.31,14,130
+2018,524,St Kilda,Sydney,-17.53,-71,181
+2018,530,Carlton,Fremantle,-2.52,-57,149
+2018,544,Geelong,Richmond,-10.95,-18,148
+2018,531,Gold Coast,St Kilda,-7.92,-2,158
+2018,543,Hawthorn,Adelaide,7.93,56,120
+2018,528,Port Adelaide,Western Bulldogs,32.3,57,207
+2018,529,Sydney,West Coast,10.75,15,129
+2018,548,Brisbane Lions,Greater Western Sydney,-14.19,-27,191
+2018,550,Collingwood,Carlton,38.01,20,138
+2018,547,Hawthorn,Gold Coast,44.69,53,139
+2018,546,Port Adelaide,Melbourne,5.97,10,140
+2018,545,West Coast,Essendon,26.62,-28,132
+2018,549,Western Bulldogs,North Melbourne,-18.2,-2,152
+2018,561,Adelaide,West Coast,0.36,10,166
+2018,560,Carlton,Port Adelaide,-27.64,-21,159
+2018,565,Essendon,North Melbourne,-2.12,17,233
+2018,566,Fremantle,Brisbane Lions,18.45,-55,183
+2018,562,Gold Coast,Collingwood,-34.18,-39,159
+2018,563,Greater Western Sydney,Hawthorn,10.11,11,179
+2018,564,Melbourne,St Kilda,30.96,-2,236
+2018,551,Richmond,Sydney,13.98,26,160
+2018,559,Western Bulldogs,Geelong,-24.17,2,204
+2018,569,Brisbane Lions,Carlton,20.92,65,175
+2018,588,Essendon,Collingwood,-9.34,-16,140
+2018,586,Melbourne,Fremantle,28.21,54,150
+2018,587,North Melbourne,Gold Coast,42.22,37,153
+2018,570,Port Adelaide,St Kilda,32.13,36,136
+2018,568,Richmond,Adelaide,28.85,47,159
+2018,567,Sydney,Geelong,9.27,-12,130
+2018,589,West Coast,Greater Western Sydney,12.47,11,161
+2018,571,Western Bulldogs,Hawthorn,-15.31,-63,181
+2018,590,Adelaide,Geelong,-2.97,15,209
+2018,600,Collingwood,West Coast,9.43,-35,169
+2018,602,Fremantle,Port Adelaide,-19.85,9,109
+2018,598,Gold Coast,Essendon,-22.98,-44,146
+2018,599,Greater Western Sydney,Richmond,-7.29,2,156
+2018,596,Hawthorn,Brisbane Lions,26.24,-33,163
+2018,597,Melbourne,Western Bulldogs,29.46,50,188
+2018,601,North Melbourne,Sydney,-1.65,-6,202
+2018,591,St Kilda,Carlton,16.67,64,168
+2018,607,Brisbane Lions,Adelaide,-0.72,-5,181
+2018,609,Carlton,Hawthorn,-32.02,-72,176
+2018,604,Collingwood,North Melbourne,8.64,66,194
+2018,606,Essendon,Fremantle,25.15,29,169
+2018,608,Geelong,Melbourne,4.82,2,198
+2018,611,Port Adelaide,Greater Western Sydney,9.07,-22,138
+2018,603,St Kilda,Richmond,-30.27,-54,168
+2018,605,Sydney,Gold Coast,51.84,-24,152
+2018,610,West Coast,Western Bulldogs,36.23,54,146
+2018,626,Adelaide,Melbourne,-1.83,-13,167
+2018,621,Essendon,Sydney,4.24,43,175
+2018,629,Fremantle,Hawthorn,-12.49,-59,165
+2018,623,Geelong,Brisbane Lions,30.18,42,198
+2018,625,Gold Coast,Carlton,13.23,-35,123
+2018,624,Greater Western Sydney,St Kilda,29.6,25,147
+2018,627,North Melbourne,West Coast,-5.45,40,122
+2018,622,Richmond,Collingwood,17.94,28,182
+2018,628,Western Bulldogs,Port Adelaide,-17.67,-44,112
+2018,643,Adelaide,Port Adelaide,-3.12,3,189
+2018,642,Brisbane Lions,North Melbourne,-0.53,-3,211
+2018,646,Carlton,Greater Western Sydney,-31.44,-105,197
+2018,631,Hawthorn,Essendon,5.66,4,210
+2018,647,Melbourne,Gold Coast,52.94,96,190
+2018,630,Richmond,Geelong,17.9,3,167
+2018,644,St Kilda,Western Bulldogs,9.11,-35,171
+2018,645,Sydney,Collingwood,0.88,2,144
+2018,648,West Coast,Fremantle,27.27,58,226
+2018,656,Collingwood,Brisbane Lions,26.41,31,177
+2018,649,Essendon,St Kilda,20.44,43,201
+2018,660,Fremantle,Carlton,19.51,29,173
+2018,651,Gold Coast,Richmond,-47.17,-74,176
+2018,657,Greater Western Sydney,Adelaide,14.54,14,198
+2018,650,Hawthorn,Geelong,-1.16,11,131
+2018,659,Melbourne,Sydney,22.14,-9,165
+2018,658,North Melbourne,Western Bulldogs,18.19,-7,177
+2018,655,Port Adelaide,West Coast,5.94,-4,120
+2018,669,Adelaide,North Melbourne,13.77,9,163
+2018,667,Carlton,Western Bulldogs,-20.05,-17,115
+2018,662,Collingwood,Port Adelaide,11.6,51,179
+2018,663,Geelong,Fremantle,39.24,133,183
+2018,665,Gold Coast,Brisbane Lions,-21.85,-4,152
+2018,664,Greater Western Sydney,Sydney,8.71,-20,140
+2018,661,Richmond,Essendon,20.94,8,154
+2018,666,St Kilda,Hawthorn,-22.55,-4,156
+2018,668,West Coast,Melbourne,4.51,-17,199
+2018,685,Brisbane Lions,West Coast,-10.04,-26,170
+2018,670,Carlton,Adelaide,-31.55,-104,226
+2018,689,Fremantle,Collingwood,-26.54,-9,143
+2018,671,Geelong,Gold Coast,57.6,102,182
+2018,687,Melbourne,Greater Western Sydney,13.96,45,159
+2018,688,Port Adelaide,Essendon,5.13,-22,200
+2018,683,Richmond,Western Bulldogs,42.4,3,193
+2018,686,St Kilda,North Melbourne,-11.59,-23,211
+2018,684,Sydney,Hawthorn,2.42,-9,157
+2018,2953,Melbourne,Geelong,5.92,29,121
+2018,2952,Richmond,Hawthorn,13.37,31,159
+2018,2954,Sydney,Greater Western Sydney,-2.5,-49,109
+2018,2955,West Coast,Collingwood,7.21,16,156
+2018,2961,Collingwood,Greater Western Sydney,6.65,10,128
+2018,2960,Hawthorn,Melbourne,-12.46,-33,175
+2018,2998,Richmond,Collingwood,12.59,-39,155
+2018,2999,West Coast,Melbourne,-2.09,66,176
+2018,3048,West Coast,Collingwood,-6.89,5,153
+2019,3056,Adelaide,Hawthorn,11.32,-32,142
+2019,3058,Brisbane Lions,West Coast,-9.22,44,160
+2019,3049,Carlton,Richmond,-45.55,-33,161
+2019,3050,Collingwood,Geelong,5.81,-7,137
+2019,3061,Fremantle,North Melbourne,-10.3,82,200
+2019,3060,Greater Western Sydney,Essendon,4.62,72,152
+2019,3055,Melbourne,Port Adelaide,24.62,-26,148
+2019,3059,St Kilda,Gold Coast,25.03,1,169
+2019,3057,Western Bulldogs,Sydney,-6.59,17,147
+2019,3064,Essendon,St Kilda,16.94,-11,141
+2019,3066,Geelong,Melbourne,8.89,80,172
+2019,3087,Gold Coast,Fremantle,-9.94,3,119
+2019,3069,Hawthorn,Western Bulldogs,19.61,-19,193
+2019,3068,North Melbourne,Brisbane Lions,4.21,-20,194
+2019,3065,Port Adelaide,Carlton,42.0,16,160
+2019,3062,Richmond,Collingwood,5.55,-44,176
+2019,3063,Sydney,Adelaide,4.3,-26,150
+2019,3067,West Coast,Greater Western Sydney,6.17,52,156
+2019,3088,Adelaide,Geelong,-5.41,-24,174
+2019,3101,Brisbane Lions,Port Adelaide,2.77,17,197
+2019,3099,Carlton,Sydney,-17.02,-19,167
+2019,3102,Collingwood,West Coast,14.29,-22,174
+2019,3105,Fremantle,St Kilda,10.02,5,137
+2019,3100,Greater Western Sydney,Richmond,8.66,49,201
+2019,3104,Hawthorn,North Melbourne,15.64,16,158
+2019,3089,Melbourne,Essendon,9.33,-18,242
+2019,3103,Western Bulldogs,Gold Coast,29.25,-5,141
+2019,3107,Collingwood,Western Bulldogs,18.55,14,142
+2019,3109,Essendon,Brisbane Lions,7.88,47,177
+2019,3108,Geelong,Greater Western Sydney,14.52,-4,154
+2019,3117,Gold Coast,Carlton,10.48,2,116
+2019,3115,North Melbourne,Adelaide,-1.61,12,130
+2019,3114,Port Adelaide,Richmond,11.04,-7,191
+2019,3118,St Kilda,Hawthorn,-15.25,5,143
+2019,3106,Sydney,Melbourne,1.46,-22,178
+2019,3116,West Coast,Fremantle,29.4,13,125
+2019,3126,Adelaide,Gold Coast,30.71,73,165
+2019,3119,Brisbane Lions,Collingwood,-6.23,-62,184
+2019,3122,Greater Western Sydney,Fremantle,29.33,-24,188
+2019,3127,Hawthorn,Geelong,-10.27,-23,203
+2019,3123,Melbourne,St Kilda,14.98,-40,150
+2019,3120,North Melbourne,Essendon,-5.96,-58,174
+2019,3124,Richmond,Sydney,17.03,22,156
+2019,3121,West Coast,Port Adelaide,18.33,-42,148
+2019,3125,Western Bulldogs,Carlton,21.02,-44,158
+2019,3129,Essendon,Collingwood,-7.81,-4,142
+2019,3144,Fremantle,Western Bulldogs,12.75,19,157
+2019,3146,Geelong,West Coast,25.56,58,150
+2019,3141,Gold Coast,Brisbane Lions,-17.14,-49,173
+2019,3145,Hawthorn,Carlton,25.55,5,181
+2019,3140,Port Adelaide,North Melbourne,29.45,16,160
+2019,3128,Richmond,Melbourne,8.26,43,127
+2019,3142,St Kilda,Adelaide,0.2,-29,165
+2019,3143,Sydney,Greater Western Sydney,-16.29,-41,199
+2019,3158,Adelaide,Fremantle,21.1,17,85
+2019,3153,Brisbane Lions,Sydney,15.18,22,184
+2019,3156,Carlton,North Melbourne,-11.6,-58,182
+2019,3147,Collingwood,Port Adelaide,17.32,39,177
+2019,3157,Geelong,Essendon,14.95,32,140
+2019,3149,Greater Western Sydney,St Kilda,24.88,44,184
+2019,3148,Melbourne,Hawthorn,-5.14,5,153
+2019,3155,West Coast,Gold Coast,35.73,23,137
+2019,3154,Western Bulldogs,Richmond,-16.57,47,151
+2019,3161,Carlton,Collingwood,-35.62,-19,193
+2019,3167,Fremantle,Richmond,0.98,-25,197
+2019,3162,Gold Coast,Melbourne,-16.24,-1,121
+2019,3166,Hawthorn,Greater Western Sydney,-5.86,33,109
+2019,3165,North Melbourne,Geelong,-26.08,-24,184
+2019,3164,Port Adelaide,Adelaide,-2.36,-20,156
+2019,3163,St Kilda,West Coast,-1.37,-18,158
+2019,3159,Sydney,Essendon,-10.66,5,149
+2019,3160,Western Bulldogs,Brisbane Lions,4.48,16,168
+2019,3181,Brisbane Lions,Adelaide,-0.32,1,185
+2019,3169,Collingwood,St Kilda,27.71,41,183
+2019,3183,Essendon,Fremantle,17.39,7,113
+2019,3182,Geelong,Western Bulldogs,30.57,44,222
+2019,3187,Greater Western Sydney,Carlton,38.21,93,183
+2019,3184,North Melbourne,Sydney,13.96,-5,149
+2019,3185,Port Adelaide,Gold Coast,33.24,38,140
+2019,3186,Richmond,Hawthorn,6.27,36,154
+2019,3168,West Coast,Melbourne,17.27,16,154
+2019,3195,Adelaide,West Coast,11.74,-12,158
+2019,3200,Fremantle,Brisbane Lions,6.88,1,145
+2019,3196,Gold Coast,Geelong,-35.85,-27,155
+2019,3189,Hawthorn,Port Adelaide,3.77,31,129
+2019,3198,Melbourne,Greater Western Sydney,-10.84,-26,162
+2019,3197,Richmond,Essendon,7.22,23,123
+2019,3199,St Kilda,Carlton,16.14,13,123
+2019,3188,Sydney,Collingwood,-16.98,-7,153
+2019,3194,Western Bulldogs,North Melbourne,7.81,-25,205
+2019,3205,Brisbane Lions,Hawthorn,4.36,19,151
+2019,3202,Collingwood,Fremantle,32.69,-4,154
+2019,3208,Essendon,Carlton,24.24,41,107
+2019,3204,Geelong,Sydney,36.6,22,148
+2019,3203,Greater Western Sydney,Gold Coast,48.39,83,169
+2019,3206,Melbourne,Adelaide,-8.65,-2,178
+2019,3201,North Melbourne,Richmond,-11.54,37,161
+2019,3207,St Kilda,Port Adelaide,-12.68,-70,208
+2019,3209,West Coast,Western Bulldogs,19.7,61,205
+2019,3222,Adelaide,Greater Western Sydney,-2.9,21,143
+2019,3220,Carlton,Brisbane Lions,-16.45,15,141
+2019,3224,Collingwood,Melbourne,17.36,41,155
+2019,3221,Gold Coast,North Melbourne,-16.95,-27,171
+2019,3219,Richmond,Geelong,-11.16,-67,141
+2019,3223,Sydney,West Coast,-3.17,45,187
+2019,3225,Adelaide,Richmond,15.93,33,169
+2019,3229,Carlton,Western Bulldogs,-13.26,-3,203
+2019,3226,Essendon,Hawthorn,5.16,19,173
+2019,3228,Fremantle,Port Adelaide,-0.4,21,179
+2019,3227,Gold Coast,St Kilda,-11.4,-4,156
+2019,3240,North Melbourne,Greater Western Sydney,-8.57,-23,159
+2019,3243,Melbourne,Fremantle,6.56,14,156
+2019,3245,Port Adelaide,Geelong,-11.59,11,123
+2019,3244,St Kilda,Brisbane Lions,-0.86,-56,174
+2019,3242,Sydney,Hawthorn,4.71,19,145
+2019,3241,West Coast,Essendon,10.72,35,177
+2019,3246,Western Bulldogs,Collingwood,-21.06,-9,155
+2019,3263,Brisbane Lions,Melbourne,12.02,33,181
+2019,3260,Collingwood,North Melbourne,17.79,-44,118
+2019,3247,Essendon,Greater Western Sydney,-6.57,6,148
+2019,3264,Fremantle,Carlton,27.93,-4,154
+2019,3248,Geelong,Adelaide,26.96,27,165
+2019,3249,Hawthorn,West Coast,0.22,-6,148
+2019,3261,Port Adelaide,Western Bulldogs,20.99,-25,107
+2019,3262,St Kilda,Richmond,-15.27,-33,173
+2019,3259,Sydney,Gold Coast,32.18,42,144
+2019,3268,Adelaide,Port Adelaide,4.46,-57,145
+2019,3284,Carlton,Melbourne,-11.21,-5,205
+2019,3266,Essendon,Sydney,11.86,10,142
+2019,3283,Fremantle,West Coast,-9.84,-91,153
+2019,3267,Gold Coast,Richmond,-22.56,-92,208
+2019,3286,Greater Western Sydney,Brisbane Lions,20.97,-20,168
+2019,3265,Hawthorn,Collingwood,-8.27,4,130
+2019,3285,North Melbourne,St Kilda,24.24,39,185
+2019,3269,Western Bulldogs,Geelong,-21.65,16,126
+2019,3293,Essendon,North Melbourne,-0.34,5,167
+2019,3295,Geelong,St Kilda,41.42,27,141
+2019,3294,Gold Coast,Adelaide,-26.13,-95,207
+2019,3289,Hawthorn,Fremantle,14.09,31,137
+2019,3298,Port Adelaide,Brisbane Lions,13.74,-48,146
+2019,3296,Richmond,Greater Western Sydney,5.89,27,161
+2019,3288,Sydney,Carlton,24.31,-7,131
+2019,3287,West Coast,Collingwood,15.5,-1,155
+2019,3297,Western Bulldogs,Melbourne,5.74,8,140
+2019,3299,Adelaide,Essendon,14.3,-21,171
+2019,3303,Brisbane Lions,North Melbourne,12.91,12,162
+2019,3301,Carlton,Gold Coast,28.68,24,174
+2019,3304,Fremantle,Sydney,4.03,1,103
+2019,3305,Geelong,Hawthorn,17.54,-24,146
+2019,3302,Greater Western Sydney,Collingwood,5.02,47,197
+2019,3306,Melbourne,West Coast,-9.82,-13,169
+2019,3300,Richmond,Port Adelaide,14.17,38,164
+2019,3307,St Kilda,Western Bulldogs,-14.45,27,205
+2019,3321,Carlton,Adelaide,-10.2,27,147
+2019,3308,Collingwood,Richmond,-3.03,-32,164
+2019,3327,Gold Coast,Essendon,-27.47,-10,202
+2019,3309,Hawthorn,Brisbane Lions,3.39,-27,147
+2019,3324,Port Adelaide,Greater Western Sydney,-1.06,-1,111
+2019,3323,St Kilda,Melbourne,-4.33,19,189
+2019,3326,Sydney,Geelong,-11.41,-27,187
+2019,3322,West Coast,North Melbourne,14.15,49,193
+2019,3325,Western Bulldogs,Fremantle,13.39,47,179
+2019,3337,Adelaide,St Kilda,22.07,22,162
+2019,3340,Brisbane Lions,Western Bulldogs,20.44,18,178
+2019,3339,Carlton,West Coast,-15.51,-24,174
+2019,3338,Collingwood,Gold Coast,42.23,69,171
+2019,3329,Essendon,Port Adelaide,9.14,-59,193
+2019,3335,Fremantle,Geelong,-19.61,34,156
+2019,3334,Greater Western Sydney,Sydney,17.15,2,164
+2019,3336,Melbourne,Richmond,-18.47,-33,153
+2019,3328,North Melbourne,Hawthorn,1.42,22,150
+2019,3344,Brisbane Lions,Gold Coast,47.25,91,197
+2019,3345,Essendon,Western Bulldogs,2.61,-104,170
+2019,3346,Geelong,North Melbourne,16.79,55,83
+2019,3341,Greater Western Sydney,Hawthorn,15.0,-56,114
+2019,3342,Melbourne,Collingwood,-13.91,-17,123
+2019,3343,Port Adelaide,Sydney,17.55,47,159
+2019,3348,Richmond,Carlton,27.19,28,118
+2019,3347,St Kilda,Fremantle,7.41,3,141
+2019,3349,West Coast,Adelaide,20.29,10,170
+2019,3362,Adelaide,Collingwood,3.24,-66,162
+2019,3361,Brisbane Lions,Geelong,6.21,1,149
+2019,3360,Carlton,St Kilda,0.81,10,146
+2019,3364,Fremantle,Essendon,6.45,-32,142
+2019,3366,Greater Western Sydney,Western Bulldogs,9.2,-61,191
+2019,3367,Hawthorn,Gold Coast,47.41,70,166
+2019,3359,Melbourne,Sydney,4.55,-53,137
+2019,3363,North Melbourne,Port Adelaide,-1.59,86,202
+2019,3365,Richmond,West Coast,11.79,6,170
+2019,3384,Collingwood,Essendon,18.94,11,141
+2019,3383,Geelong,Carlton,33.31,68,190
+2019,3381,Gold Coast,Greater Western Sydney,-28.59,-72,182
+2019,3380,North Melbourne,Melbourne,19.46,5,171
+2019,3382,Port Adelaide,Fremantle,23.9,43,177
+2019,3368,Richmond,Brisbane Lions,13.85,27,137
+2019,3386,Sydney,St Kilda,16.73,45,173
+2019,3369,West Coast,Hawthorn,14.86,-38,172
+2019,3385,Western Bulldogs,Adelaide,13.45,34,208
+2019,3390,Brisbane Lions,Richmond,2.46,-47,177
+2019,3388,Geelong,Collingwood,6.47,-10,112
+2019,3389,Greater Western Sydney,Western Bulldogs,4.2,58,168
+2019,3387,West Coast,Essendon,22.13,55,177
+2019,3968,Brisbane Lions,Greater Western Sydney,10.03,-3,163
+2019,3967,Geelong,West Coast,12.94,20,156
+2019,4081,Collingwood,Greater Western Sydney,15.48,-4,108
+2019,4052,Richmond,Geelong,7.64,19,151
+2019,4320,Richmond,Greater Western Sydney,16.92,89,139
+2020,4401,Adelaide,Sydney,2.63,-3,145
+2020,4400,Essendon,Fremantle,11.16,6,120
+2020,4403,Gold Coast,Port Adelaide,-24.22,-47,105
+2020,4402,Greater Western Sydney,Geelong,-0.32,32,178
+2020,4412,Hawthorn,Brisbane Lions,7.64,28,152
+2020,4404,North Melbourne,St Kilda,11.67,2,110
+2020,4396,Richmond,Carlton,25.37,24,186
+2020,4413,West Coast,Melbourne,22.22,27,129
+2020,4397,Western Bulldogs,Collingwood,-1.57,-52,120
+2020,4746,Brisbane Lions,Fremantle,18.74,12,150
+2020,4747,Carlton,Melbourne,1.03,-1,107
+2020,4744,Collingwood,Richmond,-4.33,0,72
+2020,4745,Geelong,Hawthorn,6.44,61,155
+2020,4748,Gold Coast,West Coast,-32.7,44,136
+2020,4750,Greater Western Sydney,North Melbourne,13.29,-20,140
+2020,4749,Port Adelaide,Adelaide,12.85,75,145
+2020,4752,St Kilda,Western Bulldogs,-8.45,39,137
+2020,4751,Sydney,Essendon,9.01,-6,152
+2020,4757,Brisbane Lions,West Coast,7.06,30,118
+2020,4756,Collingwood,St Kilda,19.43,44,118
+2020,4761,Fremantle,Port Adelaide,-18.68,-29,111
+2020,4758,Geelong,Carlton,29.51,-2,156
+2020,4759,Gold Coast,Adelaide,-8.62,53,111
+2020,4755,North Melbourne,Sydney,9.39,-11,131
+2020,4753,Richmond,Hawthorn,12.16,-32,110
+2020,4754,Western Bulldogs,Greater Western Sydney,1.12,24,90
+2020,4768,Brisbane Lions,Adelaide,28.11,37,129
+2020,4766,Essendon,Carlton,5.81,-1,103
+2020,4767,Gold Coast,Fremantle,-3.52,13,115
+2020,4763,Greater Western Sydney,Collingwood,-7.24,2,130
+2020,4770,Hawthorn,North Melbourne,8.2,4,112
+2020,4769,Melbourne,Geelong,-18.46,-3,91
+2020,4764,Port Adelaide,West Coast,14.53,48,130
+2020,4765,St Kilda,Richmond,-18.72,26,160
+2020,4762,Sydney,Western Bulldogs,6.39,-28,106
+2020,4777,Adelaide,Fremantle,-5.12,-20,88
+2020,4776,Brisbane Lions,Port Adelaide,-1.87,37,133
+2020,4773,Carlton,St Kilda,-1.45,-18,128
+2020,4772,Collingwood,Essendon,19.78,-15,111
+2020,4774,Geelong,Gold Coast,33.55,37,141
+2020,4779,Greater Western Sydney,Hawthorn,-0.3,34,132
+2020,5098,Melbourne,Richmond,-15.79,-27,131
+2020,5097,West Coast,Sydney,0.68,34,120
+2020,4775,Western Bulldogs,North Melbourne,1.36,49,125
+2020,5198,Carlton,Western Bulldogs,-11.3,52,154
+2020,5191,Collingwood,Hawthorn,5.54,32,86
+2020,5195,Essendon,North Melbourne,3.76,14,120
+2020,5192,Fremantle,St Kilda,-4.81,6,152
+2020,5190,Geelong,Brisbane Lions,0.55,27,119
+2020,5194,Melbourne,Gold Coast,11.07,17,143
+2020,5196,Port Adelaide,Greater Western Sydney,8.86,17,109
+2020,5197,Richmond,Sydney,13.63,8,60
+2020,5193,West Coast,Adelaide,19.67,33,101
+2020,5207,Adelaide,St Kilda,-11.06,-23,133
+2020,5204,Carlton,Port Adelaide,-14.29,-3,125
+2020,5200,Essendon,Western Bulldogs,-1.7,-42,144
+2020,5206,Fremantle,West Coast,-9.22,-30,94
+2020,5199,Geelong,Collingwood,-1.24,-22,92
+2020,5201,Greater Western Sydney,Brisbane Lions,1.52,-20,156
+2020,5205,Hawthorn,Melbourne,11.4,-43,139
+2020,5203,Richmond,North Melbourne,12.01,54,100
+2020,5202,Sydney,Gold Coast,16.17,-32,152
+2020,5304,Adelaide,Essendon,-10.93,-3,121
+2020,5307,Fremantle,Geelong,-9.95,-32,64
+2020,5299,Gold Coast,Western Bulldogs,-9.78,-5,97
+2020,5300,Greater Western Sydney,Richmond,0.23,12,112
+2020,5306,Melbourne,Brisbane Lions,-15.38,-4,102
+2020,5301,North Melbourne,Carlton,-5.68,-7,121
+2020,5303,Port Adelaide,St Kilda,20.91,-29,117
+2020,5302,Sydney,Hawthorn,-3.03,7,113
+2020,5305,West Coast,Collingwood,-2.72,66,156
+2020,5391,Carlton,Hawthorn,0.15,-31,147
+2020,5393,Essendon,Brisbane Lions,-14.81,-63,119
+2020,5398,Fremantle,Collingwood,-13.4,12,110
+2020,5397,Gold Coast,Greater Western Sydney,-8.9,-26,96
+2020,5392,Melbourne,Port Adelaide,-9.41,-51,115
+2020,5394,North Melbourne,Adelaide,12.78,69,169
+2020,5395,St Kilda,Sydney,9.89,53,149
+2020,5396,West Coast,Geelong,4.96,9,137
+2020,5390,Western Bulldogs,Richmond,-3.1,-41,139
+2020,5402,Adelaide,Melbourne,-11.32,-51,125
+2020,5403,Collingwood,Sydney,19.48,9,91
+2020,5405,Essendon,Greater Western Sydney,-8.12,-4,114
+2020,5401,Geelong,North Melbourne,15.26,33,147
+2020,5404,Gold Coast,St Kilda,-9.41,-4,152
+2020,5399,Port Adelaide,Western Bulldogs,16.72,13,97
+2020,5400,Richmond,Brisbane Lions,-1.24,41,123
+2020,5412,Adelaide,Collingwood,-24.52,-24,100
+2020,5407,Brisbane Lions,Western Bulldogs,14.71,24,168
+2020,5411,Fremantle,Hawthorn,-3.14,16,80
+2020,5413,Gold Coast,Essendon,-0.65,0,146
+2020,5409,Melbourne,North Melbourne,1.78,57,127
+2020,5406,Port Adelaide,Richmond,4.6,21,165
+2020,5410,St Kilda,Geelong,-11.92,-59,127
+2020,5408,West Coast,Carlton,18.88,22,122
+2020,5418,Fremantle,Carlton,3.18,-4,76
+2020,5415,Geelong,Port Adelaide,3.1,60,122
+2020,5417,Melbourne,Collingwood,-4.76,56,144
+2020,5416,North Melbourne,Brisbane Lions,-22.88,-1,105
+2020,5422,Richmond,Gold Coast,23.41,21,85
+2020,5420,St Kilda,Essendon,8.06,35,101
+2020,5414,Sydney,Greater Western Sydney,-14.19,41,91
+2020,5421,West Coast,Hawthorn,16.86,32,130
+2020,5419,Western Bulldogs,Adelaide,25.91,57,165
+2020,5477,Adelaide,Geelong,-38.27,-28,102
+2020,5478,Brisbane Lions,St Kilda,13.27,2,98
+2020,5480,Collingwood,North Melbourne,13.04,30,100
+2020,5475,Essendon,Richmond,-18.94,-12,134
+2020,5476,Fremantle,Sydney,5.84,31,69
+2020,5472,Gold Coast,Carlton,-9.46,-33,87
+2020,5474,Port Adelaide,Hawthorn,20.29,10,126
+2020,5479,West Coast,Greater Western Sydney,16.61,12,110
+2020,5473,Western Bulldogs,Melbourne,0.9,28,132
+2020,5567,Carlton,Collingwood,-3.56,-24,120
+2020,5565,Fremantle,Greater Western Sydney,0.58,-38,144
+2020,5568,Gold Coast,North Melbourne,-0.94,63,119
+2020,5561,Hawthorn,Essendon,6.76,-16,158
+2020,5566,Melbourne,St Kilda,0.93,3,101
+2020,5564,Port Adelaide,Sydney,24.37,26,120
+2020,5562,Richmond,West Coast,8.02,27,149
+2020,5563,Western Bulldogs,Geelong,-11.85,-11,133
+2020,5574,Brisbane Lions,Collingwood,8.53,8,76
+2020,5573,Greater Western Sydney,Carlton,5.03,9,87
+2020,5569,Hawthorn,Adelaide,17.3,-35,131
+2020,5571,Richmond,Fremantle,23.55,27,85
+2020,5572,Sydney,Melbourne,-11.55,21,113
+2020,5570,West Coast,Essendon,11.8,15,105
+2020,5580,Adelaide,Greater Western Sydney,-17.13,12,106
+2020,5582,Brisbane Lions,Gold Coast,21.49,45,131
+2020,5581,Carlton,Sydney,6.1,5,109
+2020,5577,Geelong,Essendon,23.38,66,150
+2020,5579,Melbourne,Fremantle,11.39,-14,80
+2020,5575,North Melbourne,Port Adelaide,-20.52,-36,120
+2020,5576,St Kilda,Hawthorn,12.34,14,146
+2020,5578,Western Bulldogs,West Coast,2.68,2,96
+2020,5588,Carlton,Adelaide,19.17,-16,128
+2020,5591,Collingwood,Gold Coast,17.48,22,114
+2020,5584,Geelong,Richmond,5.1,-26,88
+2020,5587,Greater Western Sydney,Melbourne,2.75,-5,153
+2020,5589,Hawthorn,Western Bulldogs,-11.77,-36,116
+2020,5585,North Melbourne,Fremantle,-5.16,-64,134
+2020,5586,Port Adelaide,Essendon,25.65,50,108
+2020,5583,St Kilda,West Coast,1.41,-15,115
+2020,5590,Sydney,Brisbane Lions,-15.7,-32,114
+2020,5592,Adelaide,Richmond,-23.54,-44,110
+2020,5593,Brisbane Lions,Carlton,20.82,17,139
+2020,5594,Collingwood,Port Adelaide,-2.55,-16,106
+2020,5595,Essendon,Melbourne,-9.27,-19,117
+2020,5596,Fremantle,Western Bulldogs,-11.82,-30,118
+2020,5597,Hawthorn,Gold Coast,3.12,51,165
+2020,5598,North Melbourne,West Coast,-21.7,-15,83
+2020,5599,St Kilda,Greater Western Sydney,2.32,52,112
+2020,5600,Sydney,Geelong,-24.61,-6,132
+2020,5755,Brisbane Lions,Richmond,-1.25,15,123
+2020,5754,Port Adelaide,Geelong,2.9,16,100
+2020,5756,St Kilda,Western Bulldogs,-2.58,3,131
+2020,5757,West Coast,Collingwood,10.8,-1,151
+2020,5916,Geelong,Collingwood,10.27,68,132
+2020,5915,Richmond,St Kilda,14.75,31,129
+2020,6077,Brisbane Lions,Geelong,-1.88,-40,124
+2020,6076,Port Adelaide,Richmond,4.26,-6,86
+2020,6239,Richmond,Geelong,-5.06,31,131
+2021,6243,Adelaide,Geelong,-28.46,12,194
+2021,6245,Brisbane Lions,Sydney,24.61,-31,219
+2021,6241,Collingwood,Western Bulldogs,-1.1,-16,122
+2021,6244,Essendon,Hawthorn,-0.64,-1,183
+2021,6247,Greater Western Sydney,St Kilda,1.97,-8,164
+2021,6242,Melbourne,Fremantle,14.96,22,138
+2021,6246,North Melbourne,Port Adelaide,-23.14,-52,182
+2021,6240,Richmond,Carlton,24.01,25,185
+2021,6248,West Coast,Gold Coast,25.22,25,141
+2021,6249,Carlton,Collingwood,-1.95,-21,191
+2021,6257,Fremantle,Greater Western Sydney,3.98,31,143
+2021,6250,Geelong,Brisbane Lions,16.14,1,161
+2021,6254,Gold Coast,North Melbourne,16.74,59,137
+2021,6255,Hawthorn,Richmond,-24.97,-29,127
+2021,6252,Port Adelaide,Essendon,32.53,54,184
+2021,6253,St Kilda,Melbourne,4.93,-18,164
+2021,6251,Sydney,Adelaide,20.16,33,209
+2021,6256,Western Bulldogs,West Coast,10.6,7,193
+2021,6260,Adelaide,Gold Coast,1.57,10,180
+2021,6264,Carlton,Fremantle,7.33,45,173
+2021,6258,Collingwood,Brisbane Lions,2.51,-1,145
+2021,6262,Essendon,St Kilda,-12.78,75,211
+2021,6266,Geelong,Hawthorn,21.92,5,133
+2021,6265,Greater Western Sydney,Melbourne,-7.65,-34,170
+2021,6259,North Melbourne,Western Bulldogs,-31.12,-128,206
+2021,6261,Richmond,Sydney,28.65,-45,189
+2021,6263,West Coast,Port Adelaide,-0.34,37,179
+2021,6272,Collingwood,Greater Western Sydney,19.91,-30,150
+2021,6275,Fremantle,Hawthorn,8.52,15,177
+2021,6271,Gold Coast,Carlton,0.91,-11,129
+2021,6274,Melbourne,Geelong,0.14,25,145
+2021,6273,North Melbourne,Adelaide,-10.73,-41,177
+2021,6268,Port Adelaide,Richmond,8.08,2,156
+2021,6270,St Kilda,West Coast,-5.72,20,184
+2021,6267,Sydney,Essendon,18.45,3,163
+2021,6269,Western Bulldogs,Brisbane Lions,11.09,19,127
+2021,6282,Adelaide,Fremantle,2.3,-12,156
+2021,6281,Brisbane Lions,Essendon,20.23,57,147
+2021,6280,Carlton,Port Adelaide,-2.76,-28,164
+2021,6284,Geelong,North Melbourne,46.13,30,124
+2021,6283,Hawthorn,Melbourne,-15.76,-50,158
+2021,6276,St Kilda,Richmond,-12.46,-86,182
+2021,6279,Sydney,Greater Western Sydney,10.51,-2,140
+2021,6277,West Coast,Collingwood,16.26,27,179
+2021,6278,Western Bulldogs,Gold Coast,34.1,62,174
+2021,6288,Carlton,Brisbane Lions,-3.51,-18,188
+2021,6292,Collingwood,Essendon,6.97,-24,194
+2021,6290,Fremantle,North Melbourne,35.44,51,147
+2021,6286,Geelong,West Coast,11.77,97,175
+2021,6287,Gold Coast,Sydney,-7.36,40,160
+2021,6285,Greater Western Sydney,Western Bulldogs,-16.73,-39,169
+2021,6291,Hawthorn,Adelaide,7.74,3,201
+2021,6289,Melbourne,Richmond,-4.23,34,130
+2021,6293,Port Adelaide,St Kilda,25.49,54,132
+2021,6301,Adelaide,Greater Western Sydney,-0.4,-67,145
+2021,6294,Brisbane Lions,Port Adelaide,2.21,49,137
+2021,6295,Collingwood,Gold Coast,12.83,-24,134
+2021,6296,Essendon,Carlton,-1.51,-16,230
+2021,6297,North Melbourne,Melbourne,-44.73,-30,176
+2021,6298,Richmond,Western Bulldogs,-4.69,22,132
+2021,6299,St Kilda,Hawthorn,5.57,69,187
+2021,6300,Sydney,Geelong,-8.82,2,178
+2021,6302,West Coast,Fremantle,6.15,59,205
+2021,6311,Brisbane Lions,Fremantle,25.96,24,166
+2021,6303,Gold Coast,St Kilda,3.6,-9,117
+2021,6304,Greater Western Sydney,Essendon,13.53,2,212
+2021,6305,Hawthorn,West Coast,-9.36,-38,158
+2021,6306,Melbourne,Sydney,22.96,9,125
+2021,6307,North Melbourne,Collingwood,-20.95,-18,170
+2021,6310,Port Adelaide,Adelaide,28.79,49,125
+2021,6308,Richmond,Geelong,8.13,-63,189
+2021,6309,Western Bulldogs,Carlton,20.29,16,198
+2021,6312,Essendon,Fremantle,6.76,7,129
+2021,6313,Gold Coast,Brisbane Lions,-17.8,-73,175
+2021,6314,Hawthorn,North Melbourne,19.33,-7,167
+2021,6315,Melbourne,Carlton,16.78,26,162
+2021,6319,Port Adelaide,Western Bulldogs,5.86,-19,173
+2021,6316,Richmond,Greater Western Sydney,18.61,4,170
+2021,6317,St Kilda,Geelong,-15.41,-21,115
+2021,6318,Sydney,Collingwood,16.21,30,114
+2021,6320,West Coast,Adelaide,34.79,30,182
+2021,6328,Adelaide,Melbourne,-22.0,1,191
+2021,6321,Brisbane Lions,Richmond,13.42,28,176
+2021,6322,Carlton,Hawthorn,17.01,23,149
+2021,6323,Collingwood,Port Adelaide,-12.46,-1,117
+2021,6324,Essendon,North Melbourne,22.22,72,210
+2021,6329,Fremantle,Sydney,1.13,2,170
+2021,6325,Geelong,Gold Coast,36.81,34,148
+2021,6326,Greater Western Sydney,West Coast,-0.49,16,170
+2021,6327,Western Bulldogs,St Kilda,22.9,111,177
+2021,6330,Brisbane Lions,Greater Western Sydney,24.16,64,194
+2021,6331,Collingwood,Geelong,-19.39,-10,112
+2021,6336,Gold Coast,Hawthorn,10.47,37,189
+2021,6337,Port Adelaide,Fremantle,23.27,46,184
+2021,6332,Richmond,Adelaide,25.7,28,194
+2021,6333,St Kilda,North Melbourne,24.08,20,156
+2021,6334,Sydney,Carlton,10.09,22,178
+2021,6338,West Coast,Essendon,18.01,-16,158
+2021,6335,Western Bulldogs,Melbourne,13.23,-28,146
+2021,6342,Adelaide,Collingwood,3.91,-5,151
+2021,6339,Carlton,West Coast,1.65,-22,168
+2021,6340,Essendon,Richmond,-9.93,-39,207
+2021,6344,Fremantle,Western Bulldogs,-16.51,-28,158
+2021,6343,Melbourne,Brisbane Lions,-3.27,22,172
+2021,6341,Sydney,St Kilda,15.19,9,175
+2021,6350,Fremantle,Gold Coast,7.92,27,125
+2021,6345,Melbourne,Collingwood,26.88,-17,143
+2021,6346,North Melbourne,Greater Western Sydney,-24.14,0,188
+2021,6349,Port Adelaide,Geelong,2.98,-21,203
+2021,6347,St Kilda,Adelaide,7.39,-6,126
+2021,6348,Sydney,Hawthorn,27.77,-38,140
+2021,6356,West Coast,Richmond,0.34,4,166
+2021,6351,Geelong,Western Bulldogs,3.0,5,161
+2021,6352,Gold Coast,Port Adelaide,-10.41,-50,112
+2021,6353,Greater Western Sydney,Carlton,10.06,36,168
+2021,6354,Hawthorn,Essendon,-8.57,-13,159
+2021,6355,North Melbourne,Brisbane Lions,-36.66,-23,113
+2021,6357,Brisbane Lions,Geelong,8.25,44,144
+2021,6358,Carlton,Adelaide,13.63,10,156
+2021,6359,Collingwood,Fremantle,7.44,-12,170
+2021,6360,Essendon,Melbourne,-16.41,-11,125
+2021,6361,Greater Western Sydney,Hawthorn,11.84,-18,162
+2021,6362,North Melbourne,Gold Coast,-8.65,9,135
+2021,6364,Port Adelaide,Sydney,20.67,10,152
+2021,6363,Richmond,St Kilda,20.84,-40,84
+2021,6365,West Coast,Western Bulldogs,-4.22,-55,141
+2021,6373,Adelaide,Brisbane Lions,-22.73,-52,170
+2021,6366,Collingwood,St Kilda,1.33,-9,131
+2021,6374,Fremantle,Carlton,0.07,-16,144
+2021,6367,Geelong,Essendon,22.06,41,155
+2021,6368,Gold Coast,Richmond,-21.63,10,144
+2021,6369,Hawthorn,Port Adelaide,-17.37,-34,140
+2021,6370,Melbourne,Greater Western Sydney,25.44,-9,119
+2021,6371,Sydney,West Coast,1.44,92,144
+2021,6372,Western Bulldogs,North Melbourne,47.8,29,187
+2021,6375,Brisbane Lions,St Kilda,29.78,-32,158
+2021,6376,Carlton,Geelong,-15.95,-26,114
+2021,6377,Essendon,Adelaide,19.06,63,105
+2021,6378,Greater Western Sydney,Gold Coast,11.68,-1,129
+2021,6379,Hawthorn,Fremantle,-6.91,-62,154
+2021,6382,Port Adelaide,Melbourne,7.56,-31,141
+2021,6380,Richmond,Collingwood,9.42,-16,158
+2021,6383,West Coast,North Melbourne,28.32,-10,130
+2021,6381,Western Bulldogs,Sydney,24.65,-19,139
+2021,6391,Adelaide,West Coast,-1.02,-42,154
+2021,6384,Collingwood,Carlton,2.05,-29,153
+2021,6392,Fremantle,Geelong,-7.09,-69,131
+2021,6385,Gold Coast,Western Bulldogs,-21.59,-11,169
+2021,6386,Greater Western Sydney,Sydney,-8.72,-26,170
+2021,6387,Melbourne,Hawthorn,35.24,0,158
+2021,6388,North Melbourne,Essendon,-18.97,-18,166
+2021,6389,Richmond,Brisbane Lions,-16.65,20,192
+2021,6390,St Kilda,Port Adelaide,-0.43,-13,135
+2021,6409,Adelaide,Hawthorn,-6.71,19,185
+2021,6402,Brisbane Lions,Gold Coast,26.12,49,191
+2021,6393,Carlton,North Melbourne,16.27,-39,193
+2021,6394,Essendon,Greater Western Sydney,8.1,-13,119
+2021,6395,Geelong,Richmond,16.2,38,152
+2021,6406,Melbourne,Western Bulldogs,-1.11,-20,150
+2021,6400,Port Adelaide,Collingwood,17.26,28,166
+2021,6398,Sydney,Fremantle,15.47,40,156
+2021,6401,West Coast,St Kilda,7.56,8,180
+2021,6403,Collingwood,West Coast,2.16,45,135
+2021,6404,Essendon,Sydney,-6.54,-7,211
+2021,6410,Fremantle,Richmond,-2.9,4,106
+2021,6396,Gold Coast,Melbourne,-23.94,-98,158
+2021,6405,Greater Western Sydney,Port Adelaide,-11.99,-27,173
+2021,6397,Hawthorn,Brisbane Lions,-26.41,12,172
+2021,6407,North Melbourne,Geelong,-31.9,-20,104
+2021,6408,St Kilda,Carlton,7.32,-31,193
+2021,6399,Western Bulldogs,Adelaide,38.75,49,161
+2021,6418,Adelaide,Port Adelaide,-28.54,-4,106
+2021,6412,Carlton,Gold Coast,17.89,-19,133
+2021,6411,Fremantle,Brisbane Lions,-10.46,-64,172
+2021,6413,Geelong,Greater Western Sydney,32.78,-19,149
+2021,6414,Hawthorn,Collingwood,-8.31,19,175
+2021,6415,Richmond,North Melbourne,17.86,33,145
+2021,6416,St Kilda,Sydney,-9.8,29,157
+2021,6419,West Coast,Melbourne,-14.02,-9,135
+2021,6417,Western Bulldogs,Essendon,22.54,-13,181
+2021,6420,Brisbane Lions,Collingwood,31.01,85,199
+2021,6428,Fremantle,West Coast,-4.99,15,143
+2021,6421,Geelong,St Kilda,22.09,14,156
+2021,6422,Gold Coast,Essendon,-13.65,-68,128
+2021,6423,Greater Western Sydney,Richmond,-3.42,39,173
+2021,6424,Hawthorn,Western Bulldogs,-27.98,27,101
+2021,6425,Melbourne,Adelaide,39.18,41,167
+2021,6426,North Melbourne,Sydney,-17.15,-14,168
+2021,6427,Port Adelaide,Carlton,27.88,95,185
+2021,6437,Adelaide,North Melbourne,6.33,44,152
+2021,6429,Brisbane Lions,West Coast,35.13,38,212
+2021,6430,Carlton,Greater Western Sydney,-7.32,-14,164
+2021,6431,Essendon,Collingwood,16.7,38,166
+2021,6432,Geelong,Melbourne,4.53,-4,158
+2021,6433,Richmond,Hawthorn,3.43,0,166
+2021,6434,St Kilda,Fremantle,8.71,58,156
+2021,6435,Sydney,Gold Coast,25.12,87,185
+2021,6436,Western Bulldogs,Port Adelaide,6.05,-2,130
+2021,6440,Melbourne,Brisbane Lions,0.77,33,153
+2021,6441,Port Adelaide,Geelong,7.67,43,129
+2021,6439,Sydney,Greater Western Sydney,8.37,-1,147
+2021,6438,Western Bulldogs,Essendon,8.54,49,121
+2021,6442,Brisbane Lions,Western Bulldogs,10.7,-1,157
+2021,6443,Geelong,Greater Western Sydney,13.13,35,171
+2021,6444,Melbourne,Geelong,6.32,83,167
+2021,6445,Port Adelaide,Western Bulldogs,12.07,-71,161
+2021,6446,Melbourne,Western Bulldogs,4.94,74,206
+2022,8669,Adelaide,Fremantle,4.24,-1,165
+2022,8667,Brisbane Lions,Port Adelaide,11.35,11,149
+2022,8663,Carlton,Richmond,-8.14,25,177
+2022,8665,Geelong,Essendon,7.52,66,210
+2022,8666,Greater Western Sydney,Sydney,-3.98,-20,204
+2022,8668,Hawthorn,North Melbourne,10.96,20,136
+2022,8662,Melbourne,Western Bulldogs,10.24,26,168
+2022,8664,St Kilda,Collingwood,10.74,-17,187
+2022,8670,West Coast,Gold Coast,12.14,-27,187
+2022,8673,Collingwood,Adelaide,15.08,42,158
+2022,8674,Essendon,Brisbane Lions,-8.04,-22,172
+2022,8679,Fremantle,St Kilda,1.81,-10,120
+2022,8676,Gold Coast,Melbourne,-24.29,-13,151
+2022,8677,North Melbourne,West Coast,4.82,15,133
+2022,8675,Port Adelaide,Hawthorn,20.43,-64,176
+2022,8678,Richmond,Greater Western Sydney,-0.04,36,182
+2022,8672,Sydney,Geelong,2.25,30,184
+2022,8671,Western Bulldogs,Carlton,17.41,-12,192
+2022,8682,Adelaide,Port Adelaide,-15.38,4,188
+2022,8685,Brisbane Lions,North Melbourne,38.24,108,204
+2022,8686,Carlton,Hawthorn,-0.41,1,147
+2022,8684,Collingwood,Geelong,-11.1,-13,195
+2022,8683,Greater Western Sydney,Gold Coast,12.76,26,140
+2022,8681,Melbourne,Essendon,25.7,29,169
+2022,8687,St Kilda,Richmond,4.9,33,201
+2022,8688,West Coast,Fremantle,-0.46,-55,149
+2022,8680,Western Bulldogs,Sydney,4.69,11,131
+2022,8692,Collingwood,West Coast,20.31,-13,161
+2022,8695,Essendon,Adelaide,14.66,4,202
+2022,8694,Fremantle,Greater Western Sydney,5.16,34,142
+2022,8690,Geelong,Brisbane Lions,2.33,10,150
+2022,8697,Gold Coast,Carlton,-1.89,30,154
+2022,8696,Hawthorn,St Kilda,-0.82,-69,215
+2022,8689,Port Adelaide,Melbourne,-13.75,-32,104
+2022,8693,Richmond,Western Bulldogs,-12.38,38,160
+2022,8691,Sydney,North Melbourne,36.58,11,161
+2022,8702,Adelaide,Richmond,-4.33,19,183
+2022,8698,Brisbane Lions,Collingwood,28.18,7,189
+2022,8704,Carlton,Port Adelaide,4.72,3,185
+2022,8705,Essendon,Fremantle,4.25,-48,166
+2022,8706,Hawthorn,Geelong,-15.3,12,172
+2022,8703,Melbourne,Greater Western Sydney,34.05,67,173
+2022,8699,North Melbourne,Western Bulldogs,-24.94,-68,210
+2022,8701,St Kilda,Gold Coast,21.38,26,148
+2022,8700,West Coast,Sydney,-11.99,-63,179
+2022,8715,Essendon,Collingwood,-4.48,-11,175
+2022,8710,Fremantle,Carlton,13.22,35,159
+2022,8712,Gold Coast,Brisbane Lions,-19.65,-52,212
+2022,8707,Greater Western Sydney,St Kilda,-5.62,-17,137
+2022,8714,Hawthorn,Sydney,-8.58,-41,177
+2022,8711,North Melbourne,Geelong,-27.74,-60,182
+2022,8709,Port Adelaide,West Coast,26.05,84,150
+2022,8713,Richmond,Melbourne,-25.12,-22,130
+2022,8708,Western Bulldogs,Adelaide,23.92,-1,125
+2022,8718,Adelaide,Greater Western Sydney,6.88,-59,167
+2022,8721,Carlton,North Melbourne,19.74,50,178
+2022,8722,Collingwood,Gold Coast,14.14,25,205
+2022,8717,Geelong,Fremantle,19.66,-3,135
+2022,8719,Melbourne,Hawthorn,29.91,10,172
+2022,8720,St Kilda,Port Adelaide,5.12,-1,85
+2022,8724,Sydney,Brisbane Lions,5.45,-24,202
+2022,8716,West Coast,Richmond,-9.76,-109,221
+2022,8723,Western Bulldogs,Essendon,16.51,32,174
+2022,8731,Brisbane Lions,West Coast,53.19,75,135
+2022,8733,Carlton,Adelaide,15.46,48,184
+2022,8730,Essendon,Hawthorn,-5.39,27,189
+2022,8726,Fremantle,North Melbourne,37.73,78,126
+2022,8729,Greater Western Sydney,Geelong,-5.38,-53,123
+2022,8732,Melbourne,St Kilda,18.28,38,148
+2022,8725,Port Adelaide,Western Bulldogs,6.42,17,155
+2022,8727,Richmond,Collingwood,7.25,27,199
+2022,8728,Sydney,Gold Coast,29.32,-14,136
+2022,8739,Adelaide,Brisbane Lions,-24.35,-36,168
+2022,8734,Collingwood,Western Bulldogs,-8.92,-48,150
+2022,8740,Gold Coast,Fremantle,-7.36,36,102
+2022,8741,Greater Western Sydney,Carlton,2.43,-30,180
+2022,8735,Hawthorn,Richmond,-10.27,-23,211
+2022,8736,North Melbourne,Port Adelaide,-29.88,-69,161
+2022,8737,St Kilda,Geelong,-4.91,10,170
+2022,8738,Sydney,Essendon,22.31,58,152
+2022,8742,West Coast,Melbourne,-47.17,-74,150
+2022,8750,Adelaide,St Kilda,-13.63,-21,159
+2022,8743,Carlton,Sydney,-3.6,15,189
+2022,8751,Fremantle,Collingwood,19.76,-36,124
+2022,8744,Geelong,Port Adelaide,13.36,35,129
+2022,8745,Greater Western Sydney,West Coast,28.91,52,224
+2022,8746,Hawthorn,Brisbane Lions,-20.91,5,229
+2022,8747,North Melbourne,Melbourne,-53.19,-47,153
+2022,8748,Richmond,Essendon,18.51,32,128
+2022,8749,Western Bulldogs,Gold Coast,17.77,19,193
+2022,8752,Brisbane Lions,Greater Western Sydney,32.26,14,206
+2022,8753,Collingwood,Carlton,-4.03,4,154
+2022,8754,Geelong,Adelaide,36.67,42,152
+2022,8758,Gold Coast,Hawthorn,2.56,67,175
+2022,8755,Melbourne,Fremantle,31.23,-38,150
+2022,8759,Port Adelaide,Essendon,26.1,16,116
+2022,8756,St Kilda,North Melbourne,38.27,53,153
+2022,8757,Sydney,Richmond,8.54,6,206
+2022,8760,West Coast,Western Bulldogs,-32.79,-101,221
+2022,8764,Adelaide,West Coast,30.29,31,145
+2022,8766,Fremantle,Brisbane Lions,-2.41,14,184
+2022,8765,Gold Coast,North Melbourne,32.58,62,156
+2022,8761,Hawthorn,Collingwood,-7.7,-4,140
+2022,8762,Melbourne,Sydney,21.34,-12,134
+2022,8763,Western Bulldogs,Geelong,1.77,-13,153
+2022,8767,Brisbane Lions,St Kilda,16.06,21,135
+2022,8768,Collingwood,Melbourne,-17.31,26,138
+2022,8769,Essendon,Carlton,-10.58,-26,134
+2022,8772,Fremantle,Hawthorn,26.38,13,177
+2022,8770,North Melbourne,Greater Western Sydney,-20.8,-49,155
+2022,8771,Richmond,Port Adelaide,9.05,12,142
+2022,8773,Gold Coast,Adelaide,23.15,43,189
+2022,8774,Greater Western Sydney,Western Bulldogs,-7.28,-20,230
+2022,8777,Port Adelaide,Sydney,-1.8,23,141
+2022,8775,Richmond,Carlton,7.3,15,147
+2022,8776,St Kilda,Essendon,19.92,-35,179
+2022,8778,West Coast,Geelong,-40.44,-18,144
+2022,8779,Carlton,Fremantle,2.3,31,131
+2022,8780,Collingwood,Greater Western Sydney,14.38,11,165
+2022,8781,Geelong,Richmond,4.48,3,175
+2022,8782,Melbourne,Brisbane Lions,9.58,64,170
+2022,8783,North Melbourne,Adelaide,-15.76,-57,173
+2022,8786,Port Adelaide,Gold Coast,10.19,2,184
+2022,8784,Sydney,St Kilda,13.43,51,115
+2022,8787,West Coast,Essendon,-17.0,10,204
+2022,8785,Western Bulldogs,Hawthorn,21.59,42,208
+2022,8795,Adelaide,Melbourne,-22.58,-29,159
+2022,8788,Brisbane Lions,Western Bulldogs,10.6,41,175
+2022,8789,Carlton,St Kilda,3.39,-15,171
+2022,8790,Essendon,Sydney,-13.88,9,181
+2022,8796,Fremantle,Port Adelaide,9.35,8,190
+2022,8791,Geelong,North Melbourne,55.52,112,176
+2022,8792,Gold Coast,Collingwood,7.5,-5,129
+2022,8793,Greater Western Sydney,Hawthorn,11.34,22,122
+2022,8794,Richmond,West Coast,45.3,35,221
+2022,8797,Brisbane Lions,Essendon,28.49,-10,190
+2022,8798,Collingwood,North Melbourne,45.73,7,169
+2022,8799,Geelong,Melbourne,2.16,28,154
+2022,8800,Gold Coast,Richmond,3.71,2,186
+2022,8801,Hawthorn,Adelaide,8.79,32,140
+2022,8804,Port Adelaide,Greater Western Sydney,17.1,55,113
+2022,8802,St Kilda,Fremantle,3.72,-41,181
+2022,8803,Sydney,Western Bulldogs,7.47,53,187
+2022,8805,West Coast,Carlton,-23.94,-63,169
+2022,8812,Adelaide,Collingwood,-7.87,-5,177
+2022,8806,Carlton,Geelong,-9.76,-30,140
+2022,8807,Essendon,Gold Coast,0.17,48,158
+2022,8814,Fremantle,Sydney,3.55,-17,147
+2022,8808,Greater Western Sydney,Brisbane Lions,-10.82,-40,158
+2022,8809,Hawthorn,West Coast,31.36,25,179
+2022,8813,Melbourne,Port Adelaide,10.72,14,152
+2022,8810,North Melbourne,Richmond,-43.08,4,180
+2022,8811,Western Bulldogs,St Kilda,10.83,28,140
+2022,8815,Brisbane Lions,Gold Coast,19.88,17,203
+2022,8816,Carlton,Greater Western Sydney,22.03,36,144
+2022,8817,Collingwood,Essendon,6.27,4,156
+2022,8818,North Melbourne,Hawthorn,-23.22,-46,196
+2022,8822,Port Adelaide,Geelong,-5.57,-12,200
+2022,8819,Richmond,Fremantle,5.91,0,104
+2022,8820,Sydney,Adelaide,36.07,33,203
+2022,8823,West Coast,St Kilda,-20.86,-28,152
+2022,8821,Western Bulldogs,Melbourne,-7.07,10,210
+2022,8831,Adelaide,Carlton,-12.08,29,139
+2022,8824,Collingwood,Port Adelaide,5.29,6,170
+2022,8825,Essendon,North Melbourne,35.14,48,180
+2022,8832,Fremantle,Melbourne,-1.32,-46,124
+2022,8826,Geelong,Western Bulldogs,17.39,28,160
+2022,8827,Gold Coast,West Coast,36.49,3,211
+2022,8828,Richmond,Brisbane Lions,1.65,7,201
+2022,8829,St Kilda,Hawthorn,8.27,12,138
+2022,8830,Sydney,Greater Western Sydney,26.88,73,151
+2022,8833,Brisbane Lions,Carlton,19.43,33,195
+2022,8834,Geelong,St Kilda,26.88,45,175
+2022,8835,Greater Western Sydney,Essendon,-3.64,27,165
+2022,8836,Hawthorn,Gold Coast,0.13,7,133
+2022,8837,Melbourne,Collingwood,17.53,-7,185
+2022,8838,North Melbourne,Sydney,-44.65,-38,214
+2022,8840,Port Adelaide,Richmond,8.25,-38,180
+2022,8841,West Coast,Adelaide,-9.28,-16,188
+2022,8839,Western Bulldogs,Fremantle,13.5,-17,173
+2022,8849,Adelaide,North Melbourne,32.31,29,177
+2022,8842,Essendon,Port Adelaide,3.94,-84,208
+2022,8850,Fremantle,West Coast,36.68,24,118
+2022,8843,Gold Coast,Geelong,-18.25,-60,178
+2022,8844,Melbourne,Carlton,17.92,5,153
+2022,8845,Richmond,Hawthorn,18.01,61,195
+2022,8846,St Kilda,Brisbane Lions,-8.47,-15,147
+2022,8847,Sydney,Collingwood,21.45,27,127
+2022,8848,Western Bulldogs,Greater Western Sydney,26.66,5,119
+2022,8851,Brisbane Lions,Melbourne,6.38,-58,172
+2022,8852,Carlton,Collingwood,-0.46,-1,149
+2022,8853,Essendon,Richmond,-16.96,-66,216
+2022,8854,Geelong,West Coast,62.46,85,177
+2022,8855,Greater Western Sydney,Fremantle,-8.83,-20,158
+2022,8856,Hawthorn,Western Bulldogs,-12.41,-23,151
+2022,8857,North Melbourne,Gold Coast,-20.21,-67,161
+2022,8859,Port Adelaide,Adelaide,18.86,56,166
+2022,8858,St Kilda,Sydney,-14.74,-14,162
+2022,10906,Brisbane Lions,Richmond,3.51,2,210
+2022,10905,Fremantle,Western Bulldogs,8.29,13,133
+2022,10907,Geelong,Collingwood,22.64,6,150
+2022,10908,Melbourne,Sydney,9.04,-22,160
+2022,10909,Collingwood,Fremantle,5.66,20,138
+2022,10910,Melbourne,Brisbane Lions,16.27,-13,171
+2022,10911,Geelong,Brisbane Lions,19.96,71,169
+2022,10912,Sydney,Collingwood,22.03,1,189
+2022,10913,Geelong,Sydney,15.33,81,185
+2023,34261,Geelong,Collingwood,19.3,-22,228
+2023,34265,Gold Coast,Sydney,-9.06,-49,171
+2023,34266,Greater Western Sydney,Adelaide,9.31,16,196
+2023,34267,Hawthorn,Essendon,0.53,-59,189
+2023,34264,Melbourne,Western Bulldogs,6.97,50,180
+2023,34262,North Melbourne,West Coast,1.82,5,169
+2023,34263,Port Adelaide,Brisbane Lions,6.6,54,198
+2023,34260,Richmond,Carlton,11.1,0,116
+2023,34268,St Kilda,Fremantle,-3.13,15,119
+2023,34272,Adelaide,Richmond,-12.35,-32,184
+2023,34270,Brisbane Lions,Melbourne,-3.67,11,175
+2023,34269,Carlton,Geelong,-13.76,8,172
+2023,34271,Collingwood,Port Adelaide,5.22,71,199
+2023,34276,Essendon,Gold Coast,11.48,28,188
+2023,34274,Fremantle,North Melbourne,39.79,-1,145
+2023,34275,Sydney,Hawthorn,36.25,81,155
+2023,34277,West Coast,Greater Western Sydney,-8.36,19,181
+2023,34273,Western Bulldogs,St Kilda,6.33,-51,133
+2023,34279,Collingwood,Richmond,6.55,14,112
+2023,34286,Fremantle,West Coast,23.19,41,175
+2023,34284,Gold Coast,Geelong,-17.81,19,127
+2023,34281,Greater Western Sydney,Carlton,-8.42,-10,138
+2023,34280,Hawthorn,North Melbourne,12.05,19,141
+2023,34285,Melbourne,Sydney,2.83,50,218
+2023,34283,Port Adelaide,Adelaide,21.55,-31,203
+2023,34282,St Kilda,Essendon,2.57,18,166
+2023,34278,Western Bulldogs,Brisbane Lions,1.42,14,120
+2023,34289,Adelaide,Fremantle,1.89,39,183
+2023,34287,Brisbane Lions,Collingwood,-1.8,33,199
+2023,34293,Essendon,Greater Western Sydney,15.46,13,163
+2023,34295,Geelong,Hawthorn,29.96,82,172
+2023,34288,North Melbourne,Carlton,-31.01,-23,191
+2023,34290,Richmond,Western Bulldogs,9.88,-5,173
+2023,34291,St Kilda,Gold Coast,15.86,53,173
+2023,34292,Sydney,Port Adelaide,19.01,-2,130
+2023,34294,West Coast,Melbourne,-36.69,-63,189
+2023,34296,Adelaide,Carlton,-1.54,56,180
+2023,34506,Brisbane Lions,North Melbourne,33.13,75,229
+2023,34511,Collingwood,St Kilda,8.83,6,134
+2023,34300,Essendon,Melbourne,-18.78,27,181
+2023,34297,Fremantle,Gold Coast,6.4,10,190
+2023,34302,Geelong,West Coast,49.51,47,225
+2023,34510,Greater Western Sydney,Hawthorn,8.54,2,152
+2023,34301,Port Adelaide,Western Bulldogs,11.94,14,126
+2023,34505,Richmond,Sydney,-4.7,-44,200
+2023,34310,Carlton,St Kilda,-5.68,-22,142
+2023,34313,Collingwood,Essendon,13.21,13,167
+2023,34305,Fremantle,Western Bulldogs,4.57,-49,187
+2023,34308,Geelong,Sydney,12.43,93,167
+2023,34311,Gold Coast,North Melbourne,29.67,43,151
+2023,34307,Greater Western Sydney,Brisbane Lions,-15.66,-21,195
+2023,34309,Hawthorn,Adelaide,-14.57,-3,155
+2023,34312,Melbourne,Richmond,14.17,18,174
+2023,34306,Port Adelaide,West Coast,42.57,40,178
+2023,34322,Adelaide,Collingwood,-4.5,-1,117
+2023,34315,Brisbane Lions,Fremantle,26.08,48,182
+2023,34320,Essendon,Geelong,-16.64,-28,236
+2023,34318,Melbourne,North Melbourne,47.06,90,188
+2023,34321,Richmond,Gold Coast,18.63,-24,120
+2023,34314,St Kilda,Port Adelaide,10.95,-7,159
+2023,34316,Sydney,Greater Western Sydney,24.44,-1,213
+2023,34319,West Coast,Carlton,-20.41,-108,196
+2023,34317,Western Bulldogs,Hawthorn,23.76,29,159
+2023,34323,Carlton,Brisbane Lions,2.23,-26,174
+2023,34330,Collingwood,Sydney,11.54,29,125
+2023,34328,Fremantle,Hawthorn,17.94,69,165
+2023,34325,Geelong,Adelaide,30.23,26,170
+2023,34326,Gold Coast,Melbourne,-17.35,-5,175
+2023,34327,Greater Western Sydney,Western Bulldogs,-11.85,-15,157
+2023,34331,North Melbourne,St Kilda,-36.61,-30,98
+2023,34329,Port Adelaide,Essendon,14.08,5,179
+2023,34324,Richmond,West Coast,41.33,46,162
+2023,34339,Adelaide,St Kilda,3.72,52,190
+2023,34337,Brisbane Lions,Essendon,24.22,42,132
+2023,34338,Carlton,Western Bulldogs,-0.82,-20,138
+2023,34340,Collingwood,Greater Western Sydney,34.09,65,175
+2023,34336,Hawthorn,Melbourne,-38.12,-54,152
+2023,34335,North Melbourne,Port Adelaide,-30.79,-70,200
+2023,34332,Richmond,Geelong,-14.54,24,180
+2023,34334,Sydney,Fremantle,20.07,-17,189
+2023,34333,West Coast,Gold Coast,-17.78,-70,156
+2023,34345,Brisbane Lions,Gold Coast,20.4,43,171
+2023,34348,Carlton,Collingwood,-14.92,-28,142
+2023,34346,Essendon,Richmond,-7.94,1,141
+2023,34344,Fremantle,Geelong,-12.37,29,183
+2023,34349,Greater Western Sydney,St Kilda,-9.01,-12,172
+2023,34347,Hawthorn,West Coast,19.8,116,168
+2023,34342,North Melbourne,Sydney,-31.08,-3,183
+2023,34341,Port Adelaide,Melbourne,-2.93,4,156
+2023,34343,Western Bulldogs,Adelaide,10.77,45,125
+2023,34358,Adelaide,Brisbane Lions,-8.38,17,173
+2023,34357,Collingwood,North Melbourne,49.31,35,175
+2023,34353,Geelong,Greater Western Sydney,40.88,-7,155
+2023,34354,Gold Coast,Western Bulldogs,-11.01,7,161
+2023,34352,Melbourne,Fremantle,23.05,-7,151
+2023,34356,Richmond,Port Adelaide,3.95,-10,144
+2023,34351,St Kilda,Hawthorn,23.76,-10,166
+2023,34350,Sydney,Carlton,9.19,26,128
+2023,34355,West Coast,Essendon,-31.78,-50,142
+2023,34365,Essendon,North Melbourne,31.58,6,204
+2023,34363,Gold Coast,Adelaide,-2.51,25,199
+2023,34364,Greater Western Sydney,Richmond,-4.83,-6,214
+2023,34359,Melbourne,Carlton,16.67,17,105
+2023,34360,Port Adelaide,Hawthorn,33.26,55,247
+2023,34361,West Coast,Collingwood,-49.3,-63,177
+2023,34362,Western Bulldogs,Geelong,1.34,-22,172
+2023,34369,Adelaide,West Coast,52.54,122,226
+2023,34372,Carlton,Essendon,1.01,-34,138
+2023,34370,Fremantle,Richmond,6.0,-15,155
+2023,34368,Hawthorn,Brisbane Lions,-20.67,25,171
+2023,34373,Melbourne,Collingwood,0.66,4,128
+2023,34371,North Melbourne,Greater Western Sydney,-13.03,-28,178
+2023,34366,Sydney,St Kilda,10.23,-14,146
+2023,34367,Western Bulldogs,Port Adelaide,1.34,-22,192
+2023,34375,Brisbane Lions,Sydney,19.76,16,178
+2023,34378,Carlton,Gold Coast,5.35,59,181
+2023,34376,Greater Western Sydney,Fremantle,0.88,70,142
+2023,34379,North Melbourne,Western Bulldogs,-33.62,-21,189
+2023,34374,Port Adelaide,Geelong,8.8,38,182
+2023,34377,Richmond,St Kilda,4.78,20,160
+2023,34384,Collingwood,Adelaide,19.14,2,162
+2023,34383,Fremantle,Essendon,5.14,32,154
+2023,34380,Geelong,Melbourne,2.8,15,141
+2023,34385,Gold Coast,Hawthorn,17.56,67,135
+2023,34381,St Kilda,Brisbane Lions,-3.61,-28,140
+2023,34382,Sydney,West Coast,56.13,171,239
+2023,34392,Adelaide,North Melbourne,41.56,66,210
+2023,34386,Brisbane Lions,Richmond,17.21,81,187
+2023,34387,Essendon,Port Adelaide,-10.55,-4,152
+2023,34388,Gold Coast,Collingwood,-4.67,-78,162
+2023,34389,Hawthorn,Carlton,-13.9,-60,164
+2023,34393,Melbourne,Greater Western Sydney,20.75,-2,92
+2023,34390,Sydney,Geelong,1.8,0,108
+2023,34394,West Coast,St Kilda,-40.76,-8,162
+2023,34391,Western Bulldogs,Fremantle,13.89,29,175
+2023,34395,Brisbane Lions,West Coast,73.79,81,151
+2023,34396,Essendon,Adelaide,1.76,18,212
+2023,34403,Fremantle,Carlton,2.49,-53,143
+2023,34397,Geelong,North Melbourne,49.65,62,188
+2023,34398,Greater Western Sydney,Hawthorn,24.82,13,157
+2023,34402,Port Adelaide,Gold Coast,28.94,33,179
+2023,34399,Richmond,Sydney,2.7,13,163
+2023,34400,St Kilda,Melbourne,-14.01,-21,137
+2023,34401,Western Bulldogs,Collingwood,-9.0,-12,166
+2023,34411,Adelaide,Greater Western Sydney,18.43,-14,128
+2023,34404,Carlton,Port Adelaide,-2.94,50,194
+2023,34405,Collingwood,Fremantle,37.76,46,180
+2023,34406,Geelong,Essendon,18.89,77,167
+2023,34407,Gold Coast,St Kilda,7.59,26,128
+2023,34408,Melbourne,Brisbane Lions,2.86,1,209
+2023,34409,North Melbourne,Hawthorn,-14.65,-48,128
+2023,34410,Sydney,Western Bulldogs,7.74,2,154
+2023,34412,West Coast,Richmond,-44.01,-38,158
+2023,34413,Brisbane Lions,Geelong,11.25,11,117
+2023,34414,Carlton,West Coast,61.66,71,209
+2023,34415,Essendon,Western Bulldogs,-7.35,-41,139
+2023,34421,Fremantle,Sydney,-6.71,-29,181
+2023,34416,Greater Western Sydney,Gold Coast,7.28,40,166
+2023,34417,Melbourne,Adelaide,20.07,4,190
+2023,34420,Port Adelaide,Collingwood,3.34,-2,168
+2023,34418,Richmond,Hawthorn,17.99,1,191
+2023,34419,St Kilda,North Melbourne,31.72,8,130
+2023,34429,Adelaide,Port Adelaide,-10.0,47,177
+2023,34422,Collingwood,Carlton,12.58,-17,169
+2023,34423,Essendon,Sydney,-5.88,-2,200
+2023,34424,Geelong,Fremantle,37.23,-7,135
+2023,34425,Gold Coast,Brisbane Lions,-17.56,41,151
+2023,34426,Hawthorn,St Kilda,-7.52,-29,215
+2023,34427,Richmond,Melbourne,-7.73,-32,228
+2023,34430,West Coast,North Melbourne,-7.58,5,139
+2023,34428,Western Bulldogs,Greater Western Sydney,11.87,-5,151
+2023,34438,Adelaide,Gold Coast,17.95,28,150
+2023,34431,Essendon,West Coast,50.04,1,145
+2023,34439,Fremantle,Brisbane Lions,-11.49,-3,151
+2023,34432,Geelong,Port Adelaide,15.46,12,182
+2023,34433,Greater Western Sydney,Sydney,1.13,-11,181
+2023,34434,Hawthorn,Collingwood,-30.62,32,178
+2023,34435,North Melbourne,Melbourne,-43.44,-32,174
+2023,34436,St Kilda,Carlton,-10.28,-19,127
+2023,34437,Western Bulldogs,Richmond,8.54,55,197
+2023,34441,Brisbane Lions,Adelaide,16.83,6,192
+2023,34440,Carlton,Melbourne,-4.92,4,116
+2023,34442,Collingwood,Geelong,3.16,8,210
+2023,34443,Hawthorn,Western Bulldogs,-15.17,3,131
+2023,34444,North Melbourne,Essendon,-23.26,-9,163
+2023,34447,Port Adelaide,Greater Western Sydney,15.02,51,221
+2023,34445,St Kilda,Richmond,0.21,36,150
+2023,34446,Sydney,Gold Coast,18.52,24,204
+2023,34448,West Coast,Fremantle,-35.74,-101,167
+2023,34456,Adelaide,Sydney,10.59,-1,147
+2023,34449,Collingwood,Brisbane Lions,4.53,-24,224
+2023,34457,Fremantle,Port Adelaide,-6.49,-16,132
+2023,34450,Gold Coast,Carlton,-4.18,-4,178
+2023,34451,Greater Western Sydney,Essendon,17.38,126,198
+2023,34452,Melbourne,Hawthorn,24.25,27,147
+2023,34453,Richmond,North Melbourne,33.01,29,173
+2023,34454,St Kilda,Geelong,-9.01,33,143
+2023,34455,Western Bulldogs,West Coast,61.73,-7,177
+2023,34458,Brisbane Lions,St Kilda,23.54,12,132
+2023,34459,Carlton,Greater Western Sydney,11.0,-32,178
+2023,34460,Essendon,Collingwood,-24.34,-70,132
+2023,34461,Geelong,Western Bulldogs,3.99,-25,183
+2023,34462,Hawthorn,Fremantle,5.43,-37,149
+2023,34463,North Melbourne,Gold Coast,-24.63,35,229
+2023,34465,Port Adelaide,Richmond,26.72,31,157
+2023,34464,Sydney,Melbourne,2.46,-21,133
+2023,34466,West Coast,Adelaide,-39.32,-45,201
+2023,34677,Brisbane Lions,Port Adelaide,12.41,48,198
+2023,34674,Carlton,Sydney,8.63,6,142
+2023,34676,Collingwood,Melbourne,-0.86,7,113
+2023,34675,St Kilda,Greater Western Sydney,-2.21,-24,178
+2023,34678,Melbourne,Carlton,7.02,-2,144
+2023,34679,Port Adelaide,Greater Western Sydney,7.15,-23,163
+2023,35046,Brisbane Lions,Carlton,17.35,16,142
+2023,35045,Collingwood,Greater Western Sydney,6.34,1,115
+2023,34682,Collingwood,Brisbane Lions,4.55,4,176
+2024,35701,Brisbane Lions,Carlton,14.68,-1,171
+2024,35702,Gold Coast,Richmond,7.6,39,159
+2024,35703,Greater Western Sydney,Collingwood,5.82,32,196
+2024,35700,Sydney,Melbourne,4.14,22,150
+2024,35704,Carlton,Richmond,11.45,5,167
+2024,35705,Collingwood,Sydney,9.53,-33,171
+2024,35706,Essendon,Hawthorn,-1.44,24,190
+2024,35712,Fremantle,Brisbane Lions,-3.33,23,163
+2024,35708,Geelong,St Kilda,13.88,8,144
+2024,35709,Gold Coast,Adelaide,1.9,6,114
+2024,35707,Greater Western Sydney,North Melbourne,45.17,39,203
+2024,35710,Melbourne,Western Bulldogs,7.8,45,173
+2024,35711,Port Adelaide,West Coast,49.33,50,190
+2024,35714,Adelaide,Geelong,11.39,-19,173
+2024,35716,Hawthorn,Melbourne,-19.16,-55,131
+2024,35715,North Melbourne,Fremantle,-16.38,-26,178
+2024,35719,Richmond,Port Adelaide,-8.76,-30,214
+2024,35713,St Kilda,Collingwood,-7.49,15,173
+2024,35717,Sydney,Essendon,28.19,30,232
+2024,35720,West Coast,Greater Western Sydney,-37.04,-65,151
+2024,35718,Western Bulldogs,Gold Coast,8.8,48,182
+2024,35721,Brisbane Lions,Collingwood,13.12,-20,164
+2024,35724,Essendon,St Kilda,-5.75,4,138
+2024,35723,Fremantle,Adelaide,6.13,35,103
+2024,35728,Hawthorn,Geelong,-13.91,-36,176
+2024,35722,North Melbourne,Carlton,-28.97,-56,218
+2024,35725,Port Adelaide,Melbourne,5.43,-7,185
+2024,35727,Richmond,Sydney,-14.39,5,159
+2024,35726,Western Bulldogs,West Coast,47.52,76,136
+2024,35729,Adelaide,Melbourne,-6.09,-15,141
+2024,35730,Brisbane Lions,North Melbourne,33.67,70,154
+2024,35737,Collingwood,Hawthorn,19.8,5,149
+2024,35733,Fremantle,Carlton,-3.37,-10,136
+2024,35735,Gold Coast,Greater Western Sydney,-15.81,-28,206
+2024,35731,Port Adelaide,Essendon,25.34,69,153
+2024,35736,Richmond,St Kilda,-6.74,-7,127
+2024,35732,West Coast,Sydney,-45.28,-26,182
+2024,35734,Western Bulldogs,Geelong,-1.06,-4,186
+2024,35741,Carlton,Adelaide,17.7,-2,198
+2024,35744,Geelong,North Melbourne,45.54,75,203
+2024,35742,Gold Coast,Hawthorn,15.37,53,165
+2024,35740,Greater Western Sydney,St Kilda,19.2,1,159
+2024,35738,Melbourne,Brisbane Lions,13.21,-22,142
+2024,35743,Port Adelaide,Fremantle,19.66,3,129
+2024,35745,West Coast,Richmond,-16.16,39,179
+2024,35739,Western Bulldogs,Essendon,17.68,-29,163
+2024,35747,Adelaide,Essendon,16.87,-3,153
+2024,35750,Brisbane Lions,Geelong,9.61,-26,100
+2024,35749,Carlton,Greater Western Sydney,3.22,19,215
+2024,35748,Collingwood,Port Adelaide,4.39,42,204
+2024,35753,North Melbourne,Hawthorn,-16.57,-45,181
+2024,35746,St Kilda,Western Bulldogs,-0.14,-60,188
+2024,35752,Sydney,Gold Coast,19.11,53,167
+2024,35751,West Coast,Fremantle,-30.39,37,173
+2024,35755,Essendon,Collingwood,-14.59,0,170
+2024,35760,Fremantle,Western Bulldogs,-0.32,24,166
+2024,35759,Geelong,Carlton,5.24,13,223
+2024,35761,Gold Coast,West Coast,29.91,37,187
+2024,35756,Greater Western Sydney,Brisbane Lions,5.91,54,172
+2024,35762,Hawthorn,Sydney,-15.48,-76,160
+2024,35758,North Melbourne,Adelaide,-24.84,-57,219
+2024,35757,Port Adelaide,St Kilda,20.44,10,154
+2024,35754,Richmond,Melbourne,-22.92,-43,127
+2024,35763,Adelaide,Port Adelaide,-7.07,30,126
+2024,35771,Brisbane Lions,Gold Coast,11.33,34,124
+2024,35764,Carlton,Collingwood,5.22,-6,164
+2024,35767,Melbourne,Geelong,1.03,8,140
+2024,35769,Richmond,Fremantle,-6.59,-54,152
+2024,35766,St Kilda,North Melbourne,33.19,38,168
+2024,35765,Sydney,Greater Western Sydney,2.14,29,167
+2024,35768,West Coast,Essendon,-11.48,-6,148
+2024,35770,Western Bulldogs,Hawthorn,20.75,-7,189
+2024,35780,Adelaide,Brisbane Lions,2.91,0,180
+2024,35772,Carlton,Melbourne,-3.42,1,153
+2024,35779,Collingwood,West Coast,39.71,66,140
+2024,35776,Essendon,Greater Western Sydney,-10.89,20,144
+2024,35774,Fremantle,Sydney,-3.65,-48,126
+2024,35773,Geelong,Port Adelaide,16.03,-6,196
+2024,35778,Gold Coast,North Melbourne,34.67,68,172
+2024,35775,Hawthorn,St Kilda,-5.7,5,111
+2024,35777,Richmond,Western Bulldogs,-15.34,-91,175
+2024,35786,Brisbane Lions,Richmond,40.27,119,207
+2024,35783,Collingwood,Adelaide,17.03,4,152
+2024,35787,Essendon,North Melbourne,38.19,40,172
+2024,35781,Gold Coast,Geelong,-8.56,64,264
+2024,35784,Greater Western Sydney,Western Bulldogs,10.02,-27,113
+2024,35788,Port Adelaide,Hawthorn,28.16,1,159
+2024,35785,St Kilda,Fremantle,3.93,-17,127
+2024,35782,Sydney,Carlton,17.23,52,182
+2024,35789,West Coast,Melbourne,-31.75,35,175
+2024,35798,Adelaide,West Coast,29.18,99,175
+2024,35793,Carlton,Gold Coast,12.42,29,175
+2024,35791,Fremantle,Collingwood,6.41,0,150
+2024,35794,Geelong,Greater Western Sydney,10.92,-4,152
+2024,35796,Hawthorn,Brisbane Lions,-12.22,25,175
+2024,35797,Melbourne,St Kilda,16.07,38,162
+2024,35792,North Melbourne,Port Adelaide,-41.43,-59,155
+2024,35795,Richmond,Essendon,-22.86,-12,160
+2024,35790,Western Bulldogs,Sydney,-2.12,-14,190
+2024,35800,Collingwood,Western Bulldogs,-0.19,-18,182
+2024,35803,Geelong,Richmond,36.54,30,168
+2024,35805,Gold Coast,Essendon,9.59,11,171
+2024,35801,Hawthorn,Adelaide,-2.79,27,187
+2024,35804,Melbourne,Fremantle,10.09,-92,190
+2024,35799,Port Adelaide,Carlton,9.12,-36,178
+2024,35802,West Coast,St Kilda,-8.04,-14,150
+2024,35806,Adelaide,Richmond,29.65,-8,150
+2024,35813,Collingwood,Melbourne,3.73,38,140
+2024,35812,Essendon,Carlton,-10.39,-26,166
+2024,35808,Hawthorn,Greater Western Sydney,-1.25,6,164
+2024,35810,St Kilda,Gold Coast,3.65,3,99
+2024,35811,Sydney,Geelong,23.47,30,194
+2024,35809,West Coast,North Melbourne,24.66,-9,139
+2024,35807,Western Bulldogs,Brisbane Lions,8.51,-43,185
+2024,35817,Adelaide,Sydney,-14.64,-42,176
+2024,35814,Brisbane Lions,St Kilda,28.54,20,232
+2024,35819,Greater Western Sydney,Port Adelaide,9.38,22,124
+2024,35818,North Melbourne,Collingwood,-42.76,-1,237
+2024,35816,Richmond,Hawthorn,-16.29,-48,146
+2024,35815,Western Bulldogs,Fremantle,6.79,67,231
+2024,35820,Carlton,Geelong,7.55,63,213
+2024,35824,Essendon,West Coast,32.92,30,214
+2024,35825,Fremantle,Gold Coast,14.5,20,150
+2024,35822,Greater Western Sydney,Sydney,-14.29,-27,177
+2024,35823,Melbourne,North Melbourne,36.67,3,137
+2024,35821,Port Adelaide,Brisbane Lions,-3.44,-79,225
+2024,35833,Adelaide,Greater Western Sydney,-1.46,16,172
+2024,35826,Brisbane Lions,Melbourne,26.56,5,167
+2024,35827,Geelong,Essendon,-0.54,45,165
+2024,35828,Gold Coast,Collingwood,-1.9,11,191
+2024,35829,North Melbourne,Western Bulldogs,-43.49,-17,137
+2024,35830,Richmond,Carlton,-35.91,-61,201
+2024,35831,St Kilda,Port Adelaide,5.2,-2,122
+2024,35832,Sydney,Fremantle,25.23,-1,197
+2024,35834,West Coast,Hawthorn,-12.62,-61,127
+2024,35835,Brisbane Lions,Adelaide,25.88,11,183
+2024,35836,Collingwood,Essendon,12.33,-12,172
+2024,35843,Fremantle,Richmond,41.98,51,159
+2024,35837,Geelong,Hawthorn,7.17,51,169
+2024,35838,Greater Western Sydney,Carlton,-5.64,12,220
+2024,35839,Melbourne,West Coast,35.63,54,170
+2024,35840,North Melbourne,Gold Coast,-22.71,4,170
+2024,35842,Port Adelaide,Western Bulldogs,-2.88,48,156
+2024,35841,St Kilda,Sydney,-20.3,2,166
+2024,35851,Adelaide,St Kilda,11.23,32,110
+2024,35844,Collingwood,Geelong,-0.28,-20,162
+2024,35845,Gold Coast,Port Adelaide,0.72,14,178
+2024,35846,Hawthorn,Fremantle,-0.89,13,161
+2024,35847,Melbourne,Essendon,1.17,17,151
+2024,35848,Richmond,Greater Western Sydney,-20.65,-24,192
+2024,35849,Sydney,North Melbourne,58.0,79,197
+2024,35852,West Coast,Brisbane Lions,-35.1,-13,199
+2024,35850,Western Bulldogs,Carlton,-5.9,14,186
+2024,35853,Brisbane Lions,Sydney,0.83,2,156
+2024,35854,Carlton,North Melbourne,43.0,19,195
+2024,35855,Essendon,Adelaide,8.04,-2,228
+2024,35861,Fremantle,Melbourne,15.98,50,182
+2024,35856,Geelong,Western Bulldogs,5.91,-47,143
+2024,35857,Greater Western Sydney,Gold Coast,12.85,39,139
+2024,35858,Hawthorn,Collingwood,-1.25,66,200
+2024,35860,Port Adelaide,Richmond,37.93,41,191
+2024,35859,St Kilda,West Coast,31.5,72,154
+2024,35869,Adelaide,Hawthorn,2.58,-66,182
+2024,35862,Carlton,Port Adelaide,12.87,-14,144
+2024,35863,Collingwood,Richmond,26.03,26,160
+2024,35870,Fremantle,West Coast,40.99,35,185
+2024,35864,Gold Coast,Brisbane Lions,-9.54,-28,158
+2024,35865,Melbourne,Greater Western Sydney,1.99,-2,168
+2024,35866,North Melbourne,Geelong,-27.6,-40,172
+2024,35867,St Kilda,Essendon,-2.44,53,163
+2024,35868,Sydney,Western Bulldogs,14.85,-39,135
+2024,35871,Collingwood,Carlton,-8.59,3,165
+2024,35872,Essendon,Fremantle,-7.56,1,179
+2024,35873,Geelong,Adelaide,17.71,5,175
+2024,35874,Greater Western Sydney,Hawthorn,1.18,2,166
+2024,35875,North Melbourne,Richmond,-6.33,13,167
+2024,35878,Port Adelaide,Sydney,-2.75,112,184
+2024,35876,St Kilda,Brisbane Lions,-8.3,-85,163
+2024,35879,West Coast,Gold Coast,-18.86,10,184
+2024,35877,Western Bulldogs,Melbourne,21.06,51,169
+2024,35887,Adelaide,Western Bulldogs,-13.21,39,183
+2024,35880,Brisbane Lions,Greater Western Sydney,22.47,-18,146
+2024,35881,Carlton,Hawthorn,1.63,-74,150
+2024,35882,Essendon,Gold Coast,7.06,-1,173
+2024,35888,Fremantle,Geelong,9.32,-11,135
+2024,35883,Melbourne,Port Adelaide,-10.69,-2,104
+2024,35884,North Melbourne,West Coast,2.92,-5,199
+2024,35885,Richmond,St Kilda,-19.27,-48,150
+2024,35886,Sydney,Collingwood,20.64,3,175
+2024,35889,Collingwood,Brisbane Lions,-10.44,1,157
+2024,35890,Essendon,Sydney,-4.93,-39,157
+2024,35891,Gold Coast,Melbourne,11.3,-54,180
+2024,35892,Greater Western Sydney,Fremantle,13.45,9,193
+2024,35893,Hawthorn,Richmond,38.55,63,199
+2024,35896,Port Adelaide,Adelaide,15.35,22,138
+2024,35894,St Kilda,Geelong,-6.95,18,196
+2024,35897,West Coast,Carlton,-12.83,-65,133
+2024,35895,Western Bulldogs,North Melbourne,48.65,96,180
+2024,35898,Brisbane Lions,Essendon,30.43,20,154
+2024,35899,Carlton,St Kilda,4.0,-2,150
+2024,35906,Fremantle,Port Adelaide,0.22,-20,154
+2024,35900,Geelong,West Coast,48.5,93,243
+2024,35901,Hawthorn,North Melbourne,50.45,124,216
+2024,35902,Melbourne,Collingwood,-1.68,-46,160
+2024,35903,Richmond,Gold Coast,-11.2,-28,160
+2024,35904,Sydney,Adelaide,20.56,31,211
+2024,35905,Western Bulldogs,Greater Western Sydney,18.76,37,159
+2024,35907,Brisbane Lions,Carlton,19.49,28,170
+2024,35910,Port Adelaide,Geelong,12.86,-84,192
+2024,35909,Sydney,Greater Western Sydney,9.08,6,170
+2024,35908,Western Bulldogs,Hawthorn,6.56,-37,161
+2024,35911,Greater Western Sydney,Brisbane Lions,-4.01,-5,205
+2024,35912,Port Adelaide,Hawthorn,-7.29,3,147
+2024,36463,Geelong,Brisbane Lions,-0.1,-10,180
+2024,36462,Sydney,Port Adelaide,11.21,36,154
+2024,35915,Sydney,Brisbane Lions,-3.05,-60,180
+2025,37093,Greater Western Sydney,Collingwood,4.71,52,156
+2025,37091,Sydney,Hawthorn,-2.15,-20,172
+2025,37100,Adelaide,St Kilda,15.52,63,207
+2025,37099,Collingwood,Port Adelaide,6.57,91,181
+2025,37096,Geelong,Fremantle,16.69,78,216
+2025,37095,Hawthorn,Essendon,25.53,26,196
+2025,37101,Melbourne,Greater Western Sydney,-3.29,-3,151
+2025,37094,Richmond,Carlton,-29.0,13,151
+2025,37097,Sydney,Brisbane Lions,-6.5,-4,168
+2025,37102,West Coast,Gold Coast,-13.59,-87,185
+2025,37098,Western Bulldogs,North Melbourne,35.2,16,210
+2025,37108,Brisbane Lions,West Coast,56.91,19,169
+2025,37103,Carlton,Hawthorn,-13.28,-20,140
+2025,37105,Essendon,Adelaide,-6.19,-61,261
+2025,37110,Fremantle,Sydney,3.29,-3,133
+2025,37109,North Melbourne,Melbourne,-16.37,59,191
+2025,37106,Port Adelaide,Richmond,32.84,72,208
+2025,37107,St Kilda,Geelong,-15.56,7,189
+2025,37104,Western Bulldogs,Collingwood,-1.52,-6,146
+2025,37116,Adelaide,North Melbourne,35.25,36,192
+2025,37090,Brisbane Lions,Geelong,11.48,9,131
+2025,37112,Carlton,Western Bulldogs,-2.9,-8,158
+2025,37111,Essendon,Port Adelaide,-4.19,12,132
+2025,37115,Hawthorn,Greater Western Sydney,11.89,12,140
+2025,37113,Melbourne,Gold Coast,-4.43,-58,182
+2025,37114,St Kilda,Richmond,24.36,82,188
+2025,37117,West Coast,Fremantle,-22.15,-38,174
+2025,37118,Collingwood,Carlton,12.79,17,109
+2025,37125,Fremantle,Western Bulldogs,1.06,16,178
+2025,37119,Geelong,Melbourne,29.62,39,131
+2025,37120,Gold Coast,Adelaide,6.72,1,181
+2025,37123,Greater Western Sydney,West Coast,48.26,81,183
+2025,37122,North Melbourne,Sydney,-14.28,-65,169
+2025,37124,Port Adelaide,St Kilda,9.71,-17,161
+2025,37121,Richmond,Brisbane Lions,-36.81,-28,208
+2025,37126,Adelaide,Geelong,4.26,-19,219
+2025,37129,Carlton,West Coast,34.76,71,171
+2025,37127,Collingwood,Sydney,2.74,31,187
+2025,37131,Melbourne,Essendon,-1.99,-39,153
+2025,37128,North Melbourne,Gold Coast,-27.71,-52,230
+2025,37134,Port Adelaide,Hawthorn,-11.96,30,212
+2025,37132,Richmond,Fremantle,-29.91,-61,155
+2025,37133,St Kilda,Greater Western Sydney,-5.32,-28,192
+2025,37130,Western Bulldogs,Brisbane Lions,-7.62,-21,215
+2025,37139,Adelaide,Greater Western Sydney,5.05,18,86
+2025,37135,Brisbane Lions,Collingwood,11.12,-52,158
+2025,37143,Geelong,Hawthorn,1.97,7,165
+2025,37138,Melbourne,Fremantle,-13.21,10,204
+2025,37136,North Melbourne,Carlton,-21.93,-82,224
+2025,37140,Richmond,Gold Coast,-32.76,11,149
+2025,37141,Sydney,Port Adelaide,10.9,-8,162
+2025,37137,West Coast,Essendon,-20.11,-2,152
+2025,37142,Western Bulldogs,St Kilda,9.61,71,183
+2025,37151,Carlton,Geelong,-5.41,18,170
+2025,37145,Collingwood,Essendon,24.09,41,173
+2025,37146,Fremantle,Adelaide,3.19,18,152
+2025,37150,Gold Coast,Sydney,9.65,38,196
+2025,37149,Greater Western Sydney,Western Bulldogs,4.2,-32,194
+2025,37152,Hawthorn,West Coast,51.53,50,198
+2025,37144,Melbourne,Richmond,17.39,20,146
+2025,37148,Port Adelaide,North Melbourne,37.76,9,185
+2025,37147,St Kilda,Brisbane Lions,-9.56,-45,191
+2025,37156,Adelaide,Carlton,6.12,60,160
+2025,37161,Brisbane Lions,Gold Coast,10.32,17,115
+2025,37157,Collingwood,Geelong,9.29,-3,177
+2025,37153,Essendon,North Melbourne,19.11,3,127
+2025,37160,Hawthorn,Richmond,39.46,65,153
+2025,37154,St Kilda,Fremantle,-4.32,61,127
+2025,37159,Sydney,Greater Western Sydney,-0.83,14,160
+2025,37158,West Coast,Melbourne,-12.17,-32,184
+2025,37155,Western Bulldogs,Port Adelaide,21.39,90,172
+2025,37165,Essendon,Sydney,-6.02,8,134
+2025,37162,Fremantle,Collingwood,-8.78,-14,180
+2025,37169,Geelong,Greater Western Sydney,17.19,-4,206
+2025,37166,Gold Coast,Western Bulldogs,-5.51,10,202
+2025,37164,Melbourne,Hawthorn,-21.77,-35,147
+2025,37170,North Melbourne,Brisbane Lions,-34.71,0,142
+2025,37167,Port Adelaide,Adelaide,-12.92,-5,173
+2025,37168,Richmond,West Coast,13.25,2,160
+2025,37163,St Kilda,Carlton,-5.54,-15,139
+2025,37178,Brisbane Lions,Melbourne,30.79,-11,187
+2025,37173,Collingwood,Adelaide,14.29,10,146
+2025,37171,Gold Coast,Hawthorn,0.3,8,200
+2025,37175,Greater Western Sydney,Fremantle,18.23,-34,156
+2025,37174,Port Adelaide,Geelong,-8.69,-76,154
+2025,37177,Richmond,North Melbourne,-4.83,-4,152
+2025,37172,Sydney,Carlton,8.46,16,140
+2025,37179,West Coast,St Kilda,-19.93,28,188
+2025,37176,Western Bulldogs,Essendon,25.15,91,163
+2025,37186,Adelaide,West Coast,46.23,66,190
+2025,37182,Carlton,Greater Western Sydney,8.4,-28,192
+2025,37181,Essendon,Richmond,19.73,23,139
+2025,37185,Fremantle,Port Adelaide,17.74,49,151
+2025,37180,Geelong,Western Bulldogs,2.77,14,240
+2025,37183,Hawthorn,Brisbane Lions,14.51,-33,153
+2025,37187,Melbourne,Sydney,-4.39,53,209
+2025,37184,North Melbourne,Collingwood,-29.79,-45,171
+2025,37188,St Kilda,Gold Coast,-10.85,-19,141
+2025,37189,Brisbane Lions,Essendon,33.51,18,162
+2025,37190,Collingwood,Hawthorn,6.97,51,163
+2025,37191,Gold Coast,Fremantle,15.13,-11,139
+2025,37192,Greater Western Sydney,Richmond,41.45,3,157
+2025,37194,Melbourne,St Kilda,7.22,-28,154
+2025,37193,Sydney,Adelaide,-1.98,-90,172
+2025,37195,West Coast,Geelong,-39.41,-43,189
+2025,37197,Adelaide,Brisbane Lions,11.97,5,131
+2025,37202,Carlton,Essendon,15.39,8,148
+2025,37199,Geelong,Gold Coast,18.61,24,98
+2025,37200,Greater Western Sydney,Port Adelaide,16.1,-16,116
+2025,37203,Melbourne,Collingwood,-20.14,-1,143
+2025,37201,North Melbourne,West Coast,6.86,10,114
+2025,37198,Richmond,Sydney,-13.34,-44,116
+2025,37196,Western Bulldogs,Hawthorn,18.31,-22,140
+2025,37206,Brisbane Lions,Greater Western Sydney,22.25,-11,203
+2025,37207,Essendon,Geelong,-30.66,-95,207
+2025,37205,Hawthorn,Adelaide,0.35,3,91
+2025,37208,North Melbourne,Fremantle,-30.31,-6,140
+2025,37209,Port Adelaide,Melbourne,1.39,25,161
+2025,37204,St Kilda,Western Bulldogs,-22.57,-72,192
+2025,37210,West Coast,Carlton,-23.09,-34,138
+2025,37213,Carlton,North Melbourne,25.94,-11,157
+2025,37215,Collingwood,St Kilda,26.03,34,182
+2025,37211,Fremantle,Essendon,29.35,41,167
+2025,37212,Geelong,Brisbane Lions,20.0,-41,143
+2025,37216,Greater Western Sydney,Gold Coast,-0.77,7,205
+2025,37214,Port Adelaide,Sydney,1.8,-19,123
+2025,37217,Western Bulldogs,Richmond,51.89,79,191
+2025,37218,Collingwood,West Coast,55.37,29,147
+2025,37224,Fremantle,St Kilda,20.8,12,150
+2025,37220,Gold Coast,Melbourne,18.95,19,189
+2025,37222,Hawthorn,North Melbourne,31.02,85,215
+2025,37223,Port Adelaide,Carlton,0.19,50,170
+2025,37219,Richmond,Adelaide,-33.35,-68,176
+2025,37221,Sydney,Western Bulldogs,-11.97,-9,201
+2025,37232,Adelaide,Melbourne,25.33,13,167
+2025,37231,Brisbane Lions,Port Adelaide,26.38,28,212
+2025,37229,Carlton,Collingwood,-19.73,-56,174
+2025,37228,Essendon,Gold Coast,-16.35,-41,189
+2025,37225,Geelong,Richmond,53.48,72,176
+2025,37227,North Melbourne,Western Bulldogs,-43.23,-49,219
+2025,37226,St Kilda,Hawthorn,-16.6,-20,168
+2025,37230,Sydney,Fremantle,5.71,11,177
+2025,37233,West Coast,Greater Western Sydney,-19.4,-59,163
+2025,37237,Carlton,Brisbane Lions,-15.35,-37,169
+2025,37242,Fremantle,Hawthorn,2.26,13,141
+2025,37240,Gold Coast,Collingwood,-2.47,6,132
+2025,37234,Greater Western Sydney,Geelong,-7.26,26,196
+2025,37238,Melbourne,North Melbourne,25.62,36,202
+2025,37241,Port Adelaide,West Coast,35.68,26,148
+2025,37239,Richmond,Essendon,-11.27,9,83
+2025,37236,St Kilda,Sydney,-2.85,-5,179
+2025,37235,Western Bulldogs,Adelaide,13.39,-11,207
+2025,37250,Adelaide,Gold Coast,19.98,61,153
+2025,37248,Brisbane Lions,Western Bulldogs,1.86,10,162
+2025,37245,Carlton,Melbourne,-7.25,8,148
+2025,37246,Collingwood,Fremantle,17.39,-1,157
+2025,37244,Essendon,Greater Western Sydney,-19.67,-48,160
+2025,37243,Geelong,St Kilda,32.14,31,195
+2025,37249,Hawthorn,Port Adelaide,23.3,38,136
+2025,37247,Sydney,North Melbourne,32.63,31,137
+2025,37251,West Coast,Richmond,6.41,-49,161
+2025,37259,Adelaide,Port Adelaide,26.98,98,168
+2025,37255,Essendon,Western Bulldogs,-38.71,-93,193
+2025,37260,Fremantle,West Coast,42.01,49,203
+2025,37258,Gold Coast,Brisbane Lions,-8.18,66,194
+2025,37252,Greater Western Sydney,Sydney,10.68,44,160
+2025,37257,Hawthorn,Carlton,19.52,24,146
+2025,37253,North Melbourne,Geelong,-39.0,-101,199
+2025,37256,Richmond,Collingwood,-41.88,-36,150
+2025,37254,St Kilda,Melbourne,-4.29,6,186
+2025,37268,Adelaide,Hawthorn,15.36,14,188
+2025,37265,Collingwood,Brisbane Lions,13.34,-27,157
+2025,37269,Fremantle,Carlton,24.6,27,161
+2025,37261,Geelong,Port Adelaide,45.64,88,218
+2025,37266,Gold Coast,Richmond,45.84,84,130
+2025,37263,Melbourne,West Coast,42.12,83,195
+2025,37262,St Kilda,North Melbourne,22.59,9,147
+2025,37267,Sydney,Essendon,30.37,14,122
+2025,37264,Western Bulldogs,Greater Western Sydney,19.91,88,176
+2025,37276,Brisbane Lions,Sydney,21.03,-2,182
+2025,37272,Carlton,Gold Coast,-17.49,-19,167
+2025,37270,Geelong,Essendon,52.36,44,174
+2025,37271,Greater Western Sydney,North Melbourne,36.0,54,212
+2025,37275,Hawthorn,Collingwood,-3.42,64,156
+2025,37274,Melbourne,Western Bulldogs,-21.15,-6,204
+2025,37277,Port Adelaide,Fremantle,-13.9,-6,178
+2025,37273,Richmond,St Kilda,-16.66,-4,108
+2025,37278,West Coast,Adelaide,-50.52,-9,165
+2025,37286,Adelaide,Collingwood,16.2,3,115
+2025,37282,Carlton,Port Adelaide,13.16,54,182
+2025,37280,Essendon,St Kilda,-17.09,-2,152
+2025,37287,Fremantle,Brisbane Lions,4.17,-57,145
+2025,37284,Gold Coast,Greater Western Sydney,15.73,-35,187
+2025,37283,Hawthorn,Melbourne,15.69,36,148
+2025,37279,North Melbourne,Richmond,3.92,48,222
+2025,37285,Sydney,Geelong,-17.81,-43,179
+2025,37281,Western Bulldogs,West Coast,67.78,94,158
+2025,37294,Brisbane Lions,Hawthorn,4.88,10,168
+2025,37291,Collingwood,Melbourne,13.79,6,158
+2025,37293,Essendon,Carlton,-14.25,-34,146
+2025,37092,Gold Coast,Essendon,41.97,95,211
+2025,37288,Greater Western Sydney,St Kilda,25.37,11,197
+2025,37289,North Melbourne,Adelaide,-32.44,-13,213
+2025,37295,Port Adelaide,Gold Coast,-19.88,4,138
+2025,37292,Richmond,Geelong,-49.58,-39,167
+2025,37296,West Coast,Sydney,-29.34,-67,169
+2025,37290,Western Bulldogs,Fremantle,26.8,-15,209
+2025,37317,Adelaide,Collingwood,11.2,-24,134
+2025,37316,Fremantle,Gold Coast,1.32,-1,159
+2025,37318,Geelong,Brisbane Lions,12.27,38,186
+2025,37315,Greater Western Sydney,Hawthorn,1.5,-19,195
+2025,37319,Adelaide,Hawthorn,4.39,-34,168
+2025,37320,Brisbane Lions,Gold Coast,5.42,53,147
+2025,37863,Collingwood,Brisbane Lions,4.74,-29,171
+2025,37862,Geelong,Hawthorn,6.85,30,200
+2025,37323,Geelong,Brisbane Lions,13.28,-47,197
+2026,38497,Brisbane Lions,Western Bulldogs,12.25,-5,217
+2026,38495,Gold Coast,Geelong,-2.82,56,194
+2026,38496,Greater Western Sydney,Hawthorn,-3.91,27,217
+2026,38498,St Kilda,Collingwood,-13.39,-12,144
+2026,38494,Sydney,Carlton,13.59,63,201
+2026,38499,Carlton,Richmond,18.72,4,146
+2026,38504,Collingwood,Adelaide,9.03,-14,172
+2026,38500,Essendon,Hawthorn,-33.55,-62,228
+2026,38502,Geelong,Fremantle,21.03,10,210
+2026,38507,Gold Coast,West Coast,52.15,59,203
+2026,38506,Melbourne,St Kilda,2.72,13,227
+2026,38505,North Melbourne,Port Adelaide,1.98,46,180
+2026,38503,Sydney,Brisbane Lions,-1.16,44,164
+2026,38501,Western Bulldogs,Greater Western Sydney,20.56,81,187
+2026,38509,Adelaide,Western Bulldogs,-2.04,-6,182
+2026,38512,Fremantle,Melbourne,16.06,48,188
+2026,38511,Greater Western Sydney,St Kilda,15.5,-4,152
+2026,38508,Hawthorn,Sydney,18.41,17,181
+2026,38513,Port Adelaide,Essendon,14.93,63,203
+2026,38510,Richmond,Gold Coast,-28.12,-68,188
+2026,38514,West Coast,North Melbourne,-8.8,17,205
+2026,38521,Carlton,Melbourne,-1.78,-23,177
+2026,38516,Collingwood,Greater Western Sydney,12.33,33,141
+2026,38519,Essendon,North Melbourne,-10.11,-12,150
+2026,38518,Fremantle,Richmond,45.78,60,146
+2026,38515,Geelong,Adelaide,17.33,8,128
+2026,38520,Port Adelaide,West Coast,23.46,-2,182
+2026,38517,St Kilda,Brisbane Lions,-12.45,-33,193
+2026,38524,Adelaide,Fremantle,6.93,-2,154
+2026,38522,Brisbane Lions,Collingwood,16.47,54,184
+2026,38529,Hawthorn,Geelong,3.73,1,183
+2026,38527,Melbourne,Gold Coast,-10.39,20,198
+2026,38523,North Melbourne,Carlton,-6.41,10,182
+2026,38525,Richmond,Port Adelaide,-9.24,-42,138
+2026,38526,West Coast,Sydney,-26.87,-128,198
+2026,38528,Western Bulldogs,Essendon,48.96,34,164
+2026,38530,Adelaide,Carlton,29.62,28,200
+2026,38531,Collingwood,Fremantle,-5.59,-6,84
+2026,38533,Essendon,Melbourne,-24.71,45,181
+2026,38536,Geelong,West Coast,49.67,46,198
+2026,38537,Greater Western Sydney,Richmond,35.52,56,206
+2026,38535,Hawthorn,Western Bulldogs,2.51,40,168
+2026,38532,North Melbourne,Brisbane Lions,-35.91,-26,158
+2026,38538,Port Adelaide,St Kilda,-0.81,-14,148
+2026,38534,Sydney,Gold Coast,2.14,32,168
+2026,38544,Adelaide,St Kilda,17.3,1,205
+2026,38539,Carlton,Collingwood,-12.33,-5,171
+2026,38540,Geelong,Western Bulldogs,5.05,75,187
+2026,38542,Gold Coast,Essendon,37.06,9,229
+2026,38543,Hawthorn,Port Adelaide,38.5,3,175
+2026,38546,Melbourne,Brisbane Lions,-20.57,2,206
+2026,38545,North Melbourne,Richmond,23.12,75,185
+2026,38541,Sydney,Greater Western Sydney,20.47,41,173
+2026,38547,West Coast,Fremantle,-42.68,-56,138
+2026,38555,Brisbane Lions,Adelaide,19.65,52,202
+2026,38551,Essendon,Collingwood,-22.87,-77,197
+2026,38553,Fremantle,Carlton,32.43,14,192
+2026,38556,Greater Western Sydney,North Melbourne,18.31,7,203
+2026,38550,Hawthorn,Gold Coast,14.76,49,175
+2026,38552,Port Adelaide,Geelong,-25.23,30,160
+2026,38549,Richmond,Melbourne,-29.47,-54,198
+2026,38554,St Kilda,West Coast,36.38,101,185
+2026,38548,Western Bulldogs,Sydney,0.84,-66,186
+2026,38559,Adelaide,Port Adelaide,13.27,1,151
+2026,38563,Carlton,St Kilda,-5.64,-39,177
+2026,38557,Collingwood,Hawthorn,-14.26,0,186
+2026,38560,Essendon,Brisbane Lions,-39.19,-64,222
+2026,38562,Geelong,North Melbourne,33.05,49,221
+2026,38565,Gold Coast,Greater Western Sydney,9.45,20,146
+2026,38564,Sydney,Melbourne,34.16,17,245
+2026,38561,West Coast,Richmond,12.17,-11,187
+2026,38558,Western Bulldogs,Fremantle,1.58,-12,216
+2026,38567,Brisbane Lions,Carlton,38.37,11,189
+2026,38566,Fremantle,Hawthorn,1.53,15,161
+2026,38572,Geelong,Collingwood,7.54,54,190
+2026,38571,Gold Coast,St Kilda,11.29,29,149
+2026,38570,Greater Western Sydney,Essendon,34.77,14,192
+2026,38573,Melbourne,West Coast,40.02,32,166
+2026,38569,North Melbourne,Sydney,-26.13,-8,202
+2026,38568,Port Adelaide,Western Bulldogs,-1.18,-2,146
+2026,38574,Richmond,Adelaide,-34.91,-37,159
+2026,38578,Adelaide,North Melbourne,21.7,68,198
+2026,38575,Brisbane Lions,Geelong,9.17,-41,193
+2026,38580,Carlton,Western Bulldogs,-12.31,12,136
+2026,38581,Essendon,Fremantle,-25.39,-43,165
+2026,38577,Gold Coast,Port Adelaide,20.5,25,171
+2026,38579,Melbourne,Hawthorn,-16.78,39,201
+2026,38582,St Kilda,Richmond,40.12,36,182
+2026,38576,Sydney,Collingwood,26.38,6,156
+2026,38583,West Coast,Greater Western Sydney,-28.8,17,159
+2026,38589,Collingwood,West Coast,47.06,10,174
+2026,38586,Fremantle,St Kilda,21.46,30,178
+2026,38588,Geelong,Sydney,12.53,27,187
+2026,38591,Greater Western Sydney,Brisbane Lions,-9.67,78,254
+2026,38584,Hawthorn,Adelaide,12.07,9,141
+2026,38587,North Melbourne,Gold Coast,-14.14,6,216
+2026,38590,Port Adelaide,Carlton,9.82,-34,150
+2026,38585,Richmond,Essendon,-13.01,18,130
+2026,38592,Western Bulldogs,Melbourne,4.74,3,183
+2026,38596,Brisbane Lions,Fremantle,7.68,-25,181
+2026,38594,Carlton,Geelong,-23.31,4,172
+2026,38598,Melbourne,Greater Western Sydney,2.21,-49,189
+2026,38593,St Kilda,Hawthorn,-14.7,-52,186
+2026,38595,Sydney,Richmond,55.94,114,226
+2026,38599,West Coast,Essendon,5.41,30,140
+2026,38597,Western Bulldogs,Collingwood,2.43,4,190
+2026,38600,Adelaide,Geelong,-6.98,1,149
+2026,38607,Collingwood,Melbourne,5.29,-8,158
+2026,38606,Essendon,Carlton,-27.06,-5,139
+2026,38603,Gold Coast,Brisbane Lions,5.75,-31,181
+2026,38601,Hawthorn,Western Bulldogs,14.1,-6,148
+2026,38602,North Melbourne,Fremantle,-24.83,-124,186
+2026,38605,Sydney,St Kilda,32.07,2,206
+2026,38604,West Coast,Port Adelaide,-9.2,-6,148
+2026,38609,Geelong,Gold Coast,25.34,45,165
+2026,38610,Melbourne,Essendon,29.34,45,145
+2026,38611,North Melbourne,West Coast,9.91,1,147
+2026,38612,Port Adelaide,Sydney,-18.24,-3,183
+2026,38613,Richmond,Brisbane Lions,-44.52,-35,195
+2026,38614,St Kilda,Greater Western Sydney,0.82,8,184
+2026,38608,Western Bulldogs,Adelaide,5.67,-57,185
+2026,38617,Adelaide,Melbourne,17.66,17,141
+2026,38619,Collingwood,Port Adelaide,16.84,26,130
+2026,38615,Fremantle,Geelong,12.28,9,189
+2026,38616,Gold Coast,Hawthorn,-5.81,-16,210
+2026,38618,Greater Western Sydney,Carlton,15.02,-23,153
+2026,38620,Richmond,North Melbourne,-18.25,-25,121
+2026,38621,St Kilda,Western Bulldogs,0.49,-22,144
+2026,38622,Brisbane Lions,Sydney,0.17,43,209
+2026,38623,Carlton,West Coast,34.56,53,181
+2026,38624,Collingwood,Richmond,38.69,34,178
+2026,38628,Fremantle,Gold Coast,28.97,51,109
+2026,38625,Hawthorn,Greater Western Sydney,20.01,14,178
+2026,38626,North Melbourne,Essendon,11.93,14,144
+2026,38627,Port Adelaide,Adelaide,-19.95,26,168
+2026,38629,Essendon,St Kilda,-22.84,-67,167
+2026,38630,Geelong,Brisbane Lions,15.87,-22,224
+2026,38631,Gold Coast,Collingwood,3.26,-6,202
+2026,38632,Greater Western Sydney,Fremantle,-19.49,21,197
+2026,38633,Hawthorn,Melbourne,15.47,-35,215
+2026,38636,Port Adelaide,North Melbourne,17.25,21,125
+2026,38634,Richmond,Carlton,-34.18,-2,146
+2026,38635,Sydney,Western Bulldogs,19.72,35,145
+2026,38637,West Coast,Adelaide,-27.55,-25,173
+2026,38645,Adelaide,Gold Coast,20.0,79,177
+2026,38638,Brisbane Lions,Essendon,55.86,90,208
+2026,38639,Carlton,Hawthorn,-9.49,-64,142
+2026,38640,Collingwood,North Melbourne,20.2,4,174
+2026,38646,Fremantle,Sydney,12.38,38,184
+2026,38641,Greater Western Sydney,Geelong,-6.95,13,159
+2026,38642,Melbourne,Richmond,40.25,46,176
+2026,38643,St Kilda,Port Adelaide,10.58,14,160
+2026,38644,Western Bulldogs,West Coast,36.62,16,156
+2026,38647,Collingwood,Carlton,7.73,21,159
+2026,38648,Essendon,Greater Western Sydney,-30.91,3,131
+2026,38649,Geelong,St Kilda,20.1,27,177
+2026,38650,Gold Coast,Western Bulldogs,3.67,-9,145
+2026,38651,North Melbourne,Melbourne,-17.11,-16,168
+2026,38654,Port Adelaide,Fremantle,-22.36,-28,178
+2026,38652,Richmond,Hawthorn,-46.66,-70,174
+2026,38653,Sydney,Adelaide,11.89,-16,158
+2026,38655,West Coast,Brisbane Lions,-35.88,-24,162
+2026,38663,Adelaide,Collingwood,14.89,-34,182
+2026,38656,Brisbane Lions,Port Adelaide,35.44,59,193
+2026,38657,Carlton,Gold Coast,8.02,13,207
+2026,38664,Fremantle,West Coast,49.78,70,154
+2026,38658,Greater Western Sydney,Sydney,-6.81,-51,227
+2026,38659,Hawthorn,Essendon,52.51,93,171
+2026,38661,Melbourne,Geelong,-4.87,-20,214
+2026,38660,North Melbourne,St Kilda,-13.66,-31,155
+2026,38662,Western Bulldogs,Richmond,38.27,57,153
+2026,38665,Carlton,Brisbane Lions,-15.01,76,232
+2026,38666,Collingwood,Geelong,-3.68,-25,169
+2026,38667,Essendon,Adelaide,-35.32,-72,218
+2026,38673,Fremantle,Western Bulldogs,33.63,37,119
+2026,38668,Gold Coast,Melbourne,-4.23,-9,219
+2026,38669,Hawthorn,North Melbourne,38.4,16,182
+2026,38672,Port Adelaide,Greater Western Sydney,-0.76,-12,138
+2026,38670,Richmond,West Coast,-0.74,11,157
+2026,38671,St Kilda,Sydney,-7.16,-19,195
+2026,38681,Adelaide,Richmond,52.67,9,117
+2026,38674,Brisbane Lions,Hawthorn,1.75,67,183
+2026,38675,Geelong,Essendon,57.28,67,167
+2026,38676,Greater Western Sydney,Gold Coast,13.58,-2,156
+2026,38677,Melbourne,Fremantle,-10.05,4,222
+2026,38678,St Kilda,Carlton,0.6,-44,168
+2026,38679,Sydney,Port Adelaide,35.27,97,237
+2026,38682,West Coast,Collingwood,-21.07,-19,215
+2026,38680,Western Bulldogs,North Melbourne,16.71,-23,177
+2026,38683,Brisbane Lions,Gold Coast,26.97,42,148
+2026,38684,Essendon,Sydney,-49.02,-36,188
+2026,38691,Fremantle,Adelaide,22.8,24,200
+2026,38685,Greater Western Sydney,West Coast,35.42,54,168
+2026,38686,Hawthorn,Collingwood,12.12,0,184
+2026,38687,North Melbourne,Geelong,-22.4,-15,235
+2026,38690,Port Adelaide,Melbourne,-14.54,-76,188
+2026,38688,Richmond,St Kilda,-25.9,-49,139
+2026,38689,Western Bulldogs,Carlton,-9.79,0,164
+2026,38699,Adelaide,Greater Western Sydney,16.22,56,258
+2026,38693,Carlton,Fremantle,-10.38,37,201
+2026,38692,Collingwood,Brisbane Lions,-5.37,-63,255
+2026,38694,Essendon,Port Adelaide,-10.16,-9,199
+2026,38695,Geelong,Richmond,58.21,57,209
+2026,38696,Melbourne,Western Bulldogs,16.48,-21,195
+2026,38697,St Kilda,Gold Coast,13.36,-23,183
+2026,38698,Sydney,North Melbourne,31.31,53,193
+2026,38700,West Coast,Hawthorn,-34.69,-62,152
+2026,38719,Melbourne,Carlton,4.07,-19,129
+2026,38720,Western Bulldogs,Collingwood,-3.21,3,189
+2026,38722,Adelaide,Western Bulldogs,16.6,22,158
+2026,38723,Fremantle,Hawthorn,14.1,-32,112
+2026,38721,Geelong,Carlton,10.57,33,181
+2026,38724,Sydney,Brisbane Lions,0.53,53,229
+2026,38726,Brisbane Lions,Adelaide,17.73,53,235
+2026,38725,Fremantle,Geelong,7.94,14,226
+2026,38727,Hawthorn,Brisbane Lions,4.7,-9,253
+2026,38728,Sydney,Fremantle,7.71,-12,154
+2026,38729,Fremantle,Brisbane Lions,-1.84,-7,185

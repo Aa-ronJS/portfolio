@@ -1,0 +1,9 @@
+[{"id":"x1","sport_key":"aussierules_afl","commence_time":"2027-03-20T08:40:00Z","home_team":"Carlton","away_team":"Richmond",
+  "bookmakers":[
+   {"key":"a","title":"Book A","markets":[{"key":"spreads","outcomes":[{"name":"Carlton","price":1.9,"point":-9.5},{"name":"Richmond","price":1.9,"point":9.5}]},
+                                           {"key":"totals","outcomes":[{"name":"Over","price":1.9,"point":165.5},{"name":"Under","price":1.9,"point":165.5}]}]},
+   {"key":"b","title":"Book B","markets":[{"key":"spreads","outcomes":[{"name":"Carlton","price":1.9,"point":-15.5},{"name":"Richmond","price":1.92,"point":15.5}]},
+                                           {"key":"totals","outcomes":[{"name":"Over","price":1.9,"point":170.5},{"name":"Under","price":1.88,"point":170.5}]}]},
+   {"key":"c","title":"Book C","markets":[{"key":"spreads","outcomes":[{"name":"Carlton","price":1.9},{"name":"Richmond","price":"n/a","point":12.5}]}]}
+  ]},
+ {"id":"x2","sport_key":"rugbyleague_nrl","commence_time":null,"home_team":"Storm","away_team":"Broncos","bookmakers":[]}]
