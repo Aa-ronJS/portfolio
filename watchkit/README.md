@@ -31,6 +31,11 @@ sweeps do.
 
 Settings and their defaults are at the top of `watch.py`.
 
+Wanted ads are also tallied in `demand.json`: anything asked for more
+than once is the in-demand list. `page.py W` builds the page from
+`W/data` and packs `W/tools` and `W/data` into it, so the published page
+is the backup (`page.py --restore page.html W` puts them back).
+
 ## Sources
 
 | Source   | What it reads                                  | State        |
