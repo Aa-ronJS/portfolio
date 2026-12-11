@@ -259,6 +259,7 @@ def run(store, quiet=False):
     prices = store.load('prices.json', {})
     wants = store.load('wants.json', [])
     leads = store.load('leads.json', [])
+    demand = store.load('demand.json', {})
     problems, fresh = [], []
     cache = {}
 
@@ -285,12 +286,24 @@ def run(store, quiet=False):
             wants.append(dict(id=it['id'], title=it['title'], words=words, max=it.get('max') or it.get('price'),
                               where=it.get('where', ''), url=it.get('url', ''), since=TODAY))
             known.add(it['id'])
+            # The running tally of what people ask for: the in-demand list.
+            d = demand.setdefault(' '.join(sorted(words)), dict(what=it.get('what') or it['title'], n=0,
+                                                                first=TODAY, pays=[], ads=[]))
+            d['n'] += 1
+            d['last'] = TODAY
+            if it.get('max') or it.get('price'):
+                d['pays'] = (d['pays'] + [it.get('max') or it.get('price')])[-20:]
+            d['ads'] = (d['ads'] + [dict(url=it.get('url', ''), where=it.get('where', ''), on=TODAY)])[-8:]
     cutoff = (datetime.date.today() - datetime.timedelta(days=S['want_days'])).isoformat()
     wants = [w for w in wants if w['since'] >= cutoff and not w.get('done')]
 
     # 2. Every watch: pull, match, learn the going rate, judge.
     default_sources = cfg.get('sources', [{'type': 'inbox'}])
     all_sale = {}
+    for spec in default_sources:   # wants are answered even when no watch is set
+        for it in pull(spec, {}):
+            if it['kind'] == 'sale':
+                all_sale[it['src'] + ':' + it['id']] = it
     for w in watches:
         hist = prices.setdefault(w['id'], [])
         hits = []
@@ -344,6 +357,7 @@ def run(store, quiet=False):
     store.save('seen.json', seen)
     store.save('prices.json', prices)
     store.save('wants.json', wants)
+    store.save('demand.json', demand)
     store.save('leads.json', leads)
     store.save('last.json', dict(date=TODAY, fresh=[f['key'] for f in fresh], problems=problems,
                                  watches=[dict(id=w['id'], name=w['name'], hits=w['_hits'], rate=w['_rate'],
@@ -352,7 +366,7 @@ def run(store, quiet=False):
     for f in fresh[:S['max_alerts']]:
         head = ('MATCH ' if f['kind'] == 'match' else 'CHEAP ') + f['watch']
         ntfy(S['ntfy_topic'], head, '%s\n$%d%s. %s.%s' % (
-            f['title'], f['price'], f.get('post') and ' + $%d post' % f['post'] or '', f['why'].capitalize(),
+            f['title'], f['price'], f.get('post') and ' + $%d post' % f['post'] or '', f['why'][:1].upper() + f['why'][1:],
             f['profit'] is not None and ' About $%d in it.' % f['profit'] or ''), click=f['url'])
     if len(fresh) > S['max_alerts']:
         ntfy(S['ntfy_topic'], '%d more leads on the list' % (len(fresh) - S['max_alerts']), 'Open the page.')

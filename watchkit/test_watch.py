@@ -28,4 +28,6 @@ assert not any(x['watch'] == 'Anything Makita' for x in fresh), got  # mixed pri
 last = st.load('last.json', {})
 assert 'too mixed' in [w for w in last['watches'] if w['id'] == 'mixed'][0]['how']
 assert watch.run(st, quiet=True) == []                              # nothing is reported twice
+dem = st.load('demand.json', {})
+assert dem['3200 bbq weber']['n'] == 1 and dem['3200 bbq weber']['pays'] == [400], dem
 print('ok')
