@@ -112,3 +112,12 @@ Aaron wants ideas with some excitement in them, not only tidy fixes for
 small annoyances. Lead with the ones people would want to own or show a
 friend (`licensing/play/`), and say plainly when an idea is merely
 useful.
+
+## Broking
+
+Aaron's broking work (building a large book of home-loan trail clients)
+lives in `reports/Trail book playbook.md` and
+`reports/Fast growing broker trail books.md`, with the source notes
+under `research_notes/`. When he says "the broking conversation", read
+both reports first and carry on from the playbook's open questions; do
+not ask him where it is.
