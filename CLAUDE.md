@@ -122,3 +122,9 @@ lives in `reports/Trail book playbook.md`,
 with costs), with the source notes under `research_notes/`. When he says "the broking conversation", read
 all three reports first and carry on from the playbook's open questions; do
 not ask him where it is.
+
+His own starting notes are `broking.md` in the private `houseboat-plan`
+repo (on his PC at `personal\houseboat\broking.md`). Cloud sessions on
+this repo cannot read it, and a git fetch here will show nothing new:
+ask him to paste or attach it. Keep personal details and third-party
+names from it out of this public repo.
