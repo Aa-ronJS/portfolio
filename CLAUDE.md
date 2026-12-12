@@ -71,6 +71,21 @@ When he questions the quality of work ("is that the best you can do?"),
 that is a request to go and do better, not to critique what was done.
 Do the improved work in the same reply.
 
+His life plan is deliberately a stack of options (licences, side
+earners, income streams), not a schedule where everything must happen.
+Never answer an idea with "you can't do all of it" or "it doesn't fit
+the plan". Judge each option on its own: cost to get, cost to keep
+warm, how fast it switches on, what it can earn, and whether it fails
+at the same time as his other options.
+
+His broking goal is a large book of trail clients. Judge any broking side
+idea (membership, insurance, asset finance, content) only by how many
+home-loan clients it brings in; everything else is a nice-to-have.
+
+Don't pad answers with generic advice on things he already does well
+(his contracting career, client relationships, his own plan). Answer
+what was asked; add only what he couldn't have known.
+
 When something keeps failing, don't report the failure and stop. Work
 out why the method failed, change the method, record the lesson where
 the next session will read it, and rerun.
