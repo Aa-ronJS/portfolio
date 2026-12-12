@@ -100,4 +100,4 @@ Ranked by speed to a large book per dollar and hour invested. Buying ranks first
 - Referral fee norms and what a small brokerage group keeps are unsourced or single-example.
 - The course and mentoring costs and the Recludo price were seen only in search summaries.
 
-Whether a non-broker can receive trail, the tax treatment of a purchase price, GST and change-of-control clauses are unresolved in the sources. Confirm them with a credit lawyer and an accountant before paying anything.
+Whether a non-broker can receive trail, the tax treatment of a purchase price, GST and change-of-control clauses are unresolved in the sources. Confirm them with a credit lawyer and an accountant before paying anything. `Broking setup.md` records what later research found on each, and corrects the year-one cost in the table above to about $10,000–$15,000.

@@ -116,8 +116,9 @@ useful.
 ## Broking
 
 Aaron's broking work (building a large book of home-loan trail clients)
-lives in `reports/Trail book playbook.md` and
-`reports/Fast growing broker trail books.md`, with the source notes
-under `research_notes/`. When he says "the broking conversation", read
-both reports first and carry on from the playbook's open questions; do
+lives in `reports/Trail book playbook.md`,
+`reports/Fast growing broker trail books.md` and
+`reports/Broking setup.md` (the decisions made for getting started,
+with costs), with the source notes under `research_notes/`. When he says "the broking conversation", read
+all three reports first and carry on from the playbook's open questions; do
 not ask him where it is.
