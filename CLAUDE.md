@@ -123,8 +123,9 @@ with costs), with the source notes under `research_notes/`. When he says "the br
 all three reports first and carry on from the playbook's open questions; do
 not ask him where it is.
 
-His own starting notes are `broking.md` in the private `houseboat-plan`
-repo (on his PC at `personal\houseboat\broking.md`). Cloud sessions on
-this repo cannot read it, and a git fetch here will show nothing new:
-ask him to paste or attach it. Keep personal details and third-party
-names from it out of this public repo.
+The working copy of all of this, plus his own starting notes
+(`broking.md`), now lives in the `broking/` folder of the private
+`Aa-ronJS/experiments` repo. Attach that repo and start from its
+`broking/README.md`; put new broking work there, not here. The copies
+in this repo are frozen. Keep personal details and third-party names
+out of this public repo.
