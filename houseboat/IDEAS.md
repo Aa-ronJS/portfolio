@@ -2,163 +2,202 @@
 
 ## What the channel is
 
-**A bloke moves onto a houseboat where Australia's biggest river meets
-the sea, and shows what it really costs and what really breaks.**
+**One bloke tries to get a houseboat at the mouth of the Murray as close
+to self-sufficient as it will go, and keeps score.**
 
-The videos that travel in this genre are not the pretty ones. Across
-liveaboard, narrowboat and van channels the reliable performers are
-tours, honest money breakdowns, things going wrong, weather, and
-pros-and-cons verdicts; routine "day in my life" vlogs trail well behind.
-So every video here answers a question a stranger already has, or has
-something at stake.
+Power from the sun, water from the roof and the river, food from the
+water and the deck, waste dealt with on board. Each video moves one of
+those numbers, or shows what happened when it didn't.
+
+Why this works better than "I live on a boat":
+
+- **It has a finish line.** Viewers come back to see the score move. A
+  lifestyle vlog has no reason to watch episode 9 after episode 8.
+- **Every project is a searchable question.** "Can you drink river
+  water", "how much solar to run a fridge", "composting toilet on a
+  boat" all get typed into YouTube daily.
+- **Failure is content.** The batteries dying at 3am is a better episode
+  than the install.
+
+### The score (the thing only you would do)
+
+You analyse systems for a living. Run the boat like one. Four numbers,
+measured, on screen at the end of every video and in full once a month:
+
+| | what it measures | how to measure it |
+|---|---|---|
+| **Power** | % of electricity from own solar | battery monitor / shore meter |
+| **Water** | % of water not from town supply | tank gauges, a tally |
+| **Food** | % of meals caught, grown or foraged | a tick sheet on the fridge |
+| **Money** | $ a week the boat costs to live on | bank export |
+
+Start by measuring where it is today, before changing anything. A bad
+day-one score is the best possible opening: "My houseboat is 6%
+self-sufficient. The goal is 90."
+
+Other self-sufficiency channels show the garden. Almost none show the
+data. The spreadsheet is the hook, and the monthly score video is the
+one people share.
 
 Format: one main video a week (6 to 12 minutes, YouTube), two to four
-shorts cut from the same footage (YouTube Shorts, Instagram, TikTok). One
-shoot feeds a week.
+shorts cut from the same footage (Shorts, Instagram, TikTok).
 
-Running threads that make people come back:
+## First twelve main videos
 
-- **The money.** Every month, every bill, on screen. Nobody else on the
-  Murray is publishing this.
-- **The count.** "Day 12", "Week 6". A number in the title tells a new
-  viewer there is a story to catch up on.
-- **The question.** End each video on the next unknown ("the slip is
-  booked for Tuesday and I have no idea what's under there").
+The first two set up the series. After that, film whatever project is
+actually happening; the order below is roughly cheapest and quickest
+wins first.
 
-## First ten main videos
+### 1. My houseboat is X% self-sufficient. The goal is 90.
+The pilot: tour the boat through the lens of the four numbers. Where
+power, water, food and waste come from today, and the plan.
+- **Hook (to camera):** "Everything on this boat comes from somewhere
+  else. Power from a cable, water from a hose, food from Woolies. I want
+  to cut all three. Today's score is X."
+- **Shots:** the shore power lead; the hose; the shopping bags; each
+  system as it is now, wide then close; the whiteboard or spreadsheet
+  with the four numbers; the boat from the bank at sunrise.
+- **Titles:** Making My Houseboat Self-Sufficient: Day 1 / Can a
+  Houseboat Run With No Power, Water or Shops?
+- **Thumbnail:** you on deck holding a whiteboard with the score. "6%"
 
-Order matters for the first three; after that, film whichever is
-actually happening.
+### 2. I unplugged my houseboat for 48 hours to see what dies first
+The baseline test, before any upgrades. Pull the shore lead and the
+hose and live on what's aboard. Whatever fails first is the next video.
+- **Shots:** unplugging, close; battery voltage every few hours; the
+  fridge thermometer; the tap running dry; the night; the moment it
+  gives out and your face; plugging back in.
+- **Titles:** I Unplugged My Houseboat for 48 Hours / How Long Can a
+  Houseboat Last Off-Grid?
+- **Thumbnail:** your hand pulling the plug. "48 HOURS"
 
-### 1. I moved onto a houseboat at the end of the Murray
-The pilot. Why, what it is, full tour.
-- **Hook (say to camera):** "This is my house. It floats, it cost less
-  than a deposit on a unit, and I have no idea what I'm doing."
-- **Shots:** boat from the bank, wide; walking aboard; every room wide
-  then one detail each; helm; engine bay; roof; the view at sunrise and
-  sunset; you carrying the first box on; the first night's dinner.
-- **Titles:** I Moved Onto a Houseboat (Full Tour) / I Live on a
-  Houseboat at the Mouth of the Murray Now
-- **Thumbnail:** you on the deck arms out, boat behind. "I LIVE HERE NOW"
+### 3. Solar: how much does a houseboat actually need?
+Measure real usage first, size from that, install, then show the first
+week of numbers. The audit is the part other channels skip.
+- **Shots:** plug-in meter on each appliance; the usage table; panels
+  going on the roof (before, during, after); cable runs; first reading
+  in sun; first reading on a grey day.
+- **Titles:** Solar on a Houseboat: What I Use vs What I Make / I Did
+  the Maths on Houseboat Solar
+- **Thumbnail:** you on the roof with a panel. "FREE POWER?"
 
-### 2. What it costs to live on a houseboat: month one, every dollar
-The money thread starts. Repeat monthly; these compound.
-- **Hook:** "Rent on a one-bedder in Adelaide is about [X] a week. Here
-  is exactly what this cost me in the first month."
-- **Shots:** each bill or receipt, close; the thing it paid for (mooring,
-  fuel bowser, gas bottle, pump-out, insurance papers); you at the table
-  adding it up; the final number said to camera.
-- **Titles:** Houseboat Living: Month 1, Every Dollar / Is a Houseboat
-  Cheaper Than Rent? Month 1 Numbers
-- **Thumbnail:** you holding a receipt, wincing. "$X A WEEK" with the
-  real figure.
+### 4. Drinking the rain: a roof, a gutter and a tank
+A houseboat roof is a ready-made catchment. Guttering, first-flush
+diverter, tank, filter. Work out litres per millimetre of rain on
+screen, then wait for rain.
+- **Shots:** measuring the roof; fitting gutters; the first-flush gunk;
+  the first rain filling the tank, time-lapse; the first glass.
+- **Titles:** Catching Drinking Water off a Houseboat Roof / How Much
+  Rain Does One Person Need?
+- **Thumbnail:** glass of water held to camera, storm behind. "ROOF
+  WATER"
 
-### 3. Everything that broke in my first 30 days
-- **Hook:** the worst failure, mid-failure. Film it when it happens,
-  before fixing it.
-- **Shots:** each fault before, during and after the fix; the part in
-  your hand; the trip to the chandlery; a running tally.
-- **Titles:** Everything That Broke in 30 Days on a Houseboat / My
-  Houseboat Is Trying to Sink Me
-- **Thumbnail:** close on the broken part held to camera. "DAY 9"
+### 5. Can you drink the Murray?
+The river is right there. Test it raw, filter it, test again, show the
+lab or kit results. Also covers salt: Goolwa sits beside the barrages
+and the water isn't always fresh.
+- **Shots:** bucket over the side; the murky jar; test strips or lab
+  sheet; each filter stage with the jar after it; the taste.
+- **Titles:** I Tested the Murray River Before and After Filtering / Can
+  You Drink River Water on a Houseboat?
+- **Thumbnail:** two jars side by side, brown and clear. "SAME WATER"
 
-### 4. Where does the toilet go? Power, water, sewage, internet
-The question every single commenter asks. Evergreen search traffic.
-- **Shots:** follow each system end to end: tank to tap, panel to
-  battery to socket, toilet to tank to pump-out; a speed test on screen;
-  the pump-out itself.
-- **Titles:** How a Houseboat Actually Works (Power, Water, Toilet) /
-  Where Does the Toilet Go on a Houseboat?
-- **Thumbnail:** you pointing at the pump-out hose, grimacing. "WHERE
-  DOES IT GO?"
+### 6. A week eating only what I catch, grow or trade
+The food number's stress test. Honest weigh-in, honest hunger.
+- **Shots:** emptying the cupboard into a box; each catch; each meal,
+  top down; the day it goes badly; the scales at start and end.
+- **Titles:** 7 Days Eating Only What My Houseboat Provides / I Tried to
+  Live Off the River for a Week
+- **Thumbnail:** a sad plate with one small fish. "DAY 4"
 
-### 5. A real work day from a houseboat
-- **Hook:** the call dropping, or the wake that tips the coffee.
-- **Shots:** desk setup; signal bars; time-lapse of the day through the
-  window behind the laptop; the lunchtime swim or fish; the knock-off
-  view.
-- **Titles:** Working Full Time From a Houseboat / My Office Floats
-- **Thumbnail:** laptop on deck, river behind. "MY OFFICE"
+### 7. Carp: turning Australia's worst fish into dinner and fertiliser
+The river is full of an invasive fish most people throw away. Catch
+them, cook one properly, turn the rest into garden feed. Check the
+current PIRSA rules for carp and say them on screen.
+- **Shots:** the catch; filleting, close; the cook; the taste verdict;
+  the bucket of scraps going to the garden.
+- **Titles:** Eating the Fish Nobody Wants / Carp: Free Food and Free
+  Fertiliser
+- **Thumbnail:** you holding a big carp at the lens. "PEST OR DINNER?"
 
-### 6. 40 degrees in a floating tin box
-Summer is now; a heatwave is a free episode. In winter, swap for the
-first big southerly on the lake.
-- **Shots:** thermometer inside and out through the day; every trick
-  tried; the river swim; the forecast screenshot; the night.
-- **Titles:** Surviving a Heatwave on a Houseboat / 43° on a Houseboat
-- **Thumbnail:** thermometer close-up with your red face behind. The
-  number is the text.
+### 8. Growing food on a boat with no dirt
+Roof or deck garden: wicking tubs that water themselves from the rain
+tank, greens, herbs, tomatoes. Wind, salt and weight are the villains.
+Follow-up episodes at 30 and 90 days.
+- **Shots:** empty deck; building one tub start to finish; planting;
+  same angle weekly for a time-lapse; first harvest; what the wind did.
+- **Titles:** I Built a Vegetable Garden on a Houseboat / Can You Grow
+  Your Own Food on a Boat?
+- **Thumbnail:** green tubs on the roof, river behind. "FLOATING FARM"
 
-### 7. I drove my house to the Murray Mouth
-A journey with a destination: through the Goolwa barrage lock and down
-to where the river meets the Southern Ocean. Seals on the barrage,
-pelicans, the dredges. (If the boat can't make it, do it in the tinnie
-and say why.)
-- **Shots:** casting off; the lock filling, time-lapse; chart or map on
-  the phone; seals; the mouth itself, wide; anchor down; tea at the end
-  of the river.
-- **Titles:** I Took My House to the End of the Murray / Driving a
-  Houseboat Through a Lock, Alone
-- **Thumbnail:** boat in the lock, walls towering. "FIRST LOCK"
+### 9. The toilet episode
+Composting toilet in, pump-outs gone. Also greywater: SA requires boats
+to hold or treat it, so show what the boat does and what a treatment
+system costs. Every viewer wants to know and nobody films it honestly.
+- **Shots:** the old system; the install; how it's emptied (yes); the
+  greywater path from sink to tank; one month later.
+- **Titles:** Composting Toilet on a Houseboat: One Month In / Where
+  Does the Waste Go on an Off-Grid Houseboat?
+- **Thumbnail:** you pointing at the toilet, deadpan. "NO PUMP-OUT"
 
-### 8. Dinner from the front deck
-Goolwa cockles off the beach (check the season and bag limit on screen;
-people respect it), a line off the back for bream or mulloway, cook it
-aboard.
-- **Shots:** the cockle shuffle, feet in the wash; the bucket; rigging
-  the line; the bite; cleaning; pan; first mouthful.
-- **Titles:** Catching Dinner From My Houseboat / $0 Dinner: Living Off
-  the River for a Day
-- **Thumbnail:** you holding the catch at arm's length to the lens. "$0
-  DINNER"
+### 10. Yabbies, cockles and a line off the back
+A full day of free protein: yabby nets, Goolwa cockles off the beach,
+bream or mulloway at dusk. Bag limits and seasons on screen.
+- **Shots:** baiting nets; the cockle shuffle; the pull; the bucket; the
+  cook-up; cost per meal on screen.
+- **Titles:** $0 Dinner From a Houseboat / Three Free Meals From One
+  River
+- **Thumbnail:** bucket of yabbies tipped toward the lens. "$0 DINNER"
 
-### 9. Hauling my house out of the water
-Slipping day. Boat channels' most-watched episode type: nobody knows
-what is under there until it comes out.
-- **Shots:** the approach; the cradle; the moment the hull clears the
-  water; the state of it, close; scraping; paint; relaunch; the invoice.
-- **Titles:** What's Under a Houseboat After Years in the Water /
-  Slipping the Houseboat: What It Cost
-- **Thumbnail:** you tiny beside the hull out of water. "UNDERNEATH"
+### 11. Hot water and cooking without gas
+Solar hot water or a black-pipe heater, a solar oven, a small wood
+stove. Cheap builds, measured results.
+- **Shots:** each build; thermometer readings; the first hot shower; a
+  loaf out of the solar oven; the gas bottle gauge not moving.
+- **Titles:** Free Hot Water on a Houseboat / Cooking With the Sun on a
+  Boat
+- **Thumbnail:** thermometer in the shower stream. "62°C, $0"
 
-### 10. 100 days on a houseboat: would I do it again?
-The verdict. Best, worst, total cost, what you'd tell someone about to
-do it. Cut with footage from every earlier episode.
-- **Titles:** 100 Days Living on a Houseboat: The Honest Verdict
-- **Thumbnail:** split frame, day 1 face and day 100 face. "100 DAYS"
+### 12. Month 3 score: how self-sufficient is it now?
+The four numbers, then versus day one, what each change cost and what
+it saved, what failed, what's next. Repeat every month in short form
+and every quarter as a main video.
+- **Titles:** 90 Days Making a Houseboat Self-Sufficient: The Numbers
+- **Thumbnail:** whiteboard, day-one score crossed out, new one beside
+  it. "6% → 58%"
+
+## Later, when they come up
+
+- **Unplugged for 30 days.** The 48-hour test again, after the upgrades.
+- **Slipping the boat.** Hull out of the water; what's under there.
+- **First winter.** Short days, low solar, cold. Does the score hold?
+- **Heatwave / first big southerly.** Weather is free content; film it.
+- **What it cost to get here.** Every upgrade, payback time on each.
+- **Bartering.** Fish for eggs, veg for bread with locals and the marina.
+- **A trip to the Murray Mouth** through the barrage lock, living off
+  the boat's own stores the whole way.
+- **Preserving.** Smoking fish, drying, pickling the garden glut.
 
 ## On the calendar
 
-- **24 to 25 April 2027: SA Wooden Boat Festival, Goolwa wharf.** It is
-  every two years, the 20th one, and themed on 50 years of Storm Boy.
-  The town fills with boats and boat people. Film a main video ("My
-  houseboat vs 200 wooden boats") and collect a month of shorts: one boat,
-  one owner, one question each.
-- **First storm, first flood warning, first frost:** film whatever the
-  weather does. Weather is the genre's best free content.
+- **24 to 25 April 2027: SA Wooden Boat Festival, Goolwa wharf.**
+  Every two years; this is the 20th. The town fills with people who
+  build and fix boats. Ask each one the same question on camera: "what's
+  the most self-reliant thing on your boat?" One main video and a month
+  of shorts.
 
 ## Shorts that need no main video
 
-Film these in under a minute, any day.
-
-- **Day N view.** Ten seconds out the same window every morning, the day
-  number on screen. Becomes a year-long time-lapse later.
-- **Answering one comment.** "Does it rock?" "What about mozzies?" "Can
-  you get mail?" Comment on screen, 20-second answer, show the thing.
-- **One thing nobody tells you about houseboats.**
-- **What this cost.** Hold up one thing, say the price.
-- **Pelican / seal / paddle steamer of the day.** The Oscar W and the
-  Cockle Train going past are free.
-- **Sound only.** Rain on the roof, water on the hull, no talking.
-
-## One thing only you can do
-
-Almost every "I live on a boat" channel is run by someone who can't
-explain the money properly. If you're willing to say on camera what you
-do, "houseboat instead of a mortgage: the numbers, from someone who
-works in home loans" is an angle no one else in the genre has, and the
-housing-cost audience in Australia is far bigger than the boat audience.
-Videos 2 and 10 are where it fits.
+- **Today's score.** Battery %, tank level, what was for dinner. Fifteen
+  seconds, same framing every time.
+- **Day N view.** Ten seconds out the same window; becomes a year-long
+  time-lapse.
+- **Answering one comment.** Comment on screen, 20-second answer, show
+  the thing.
+- **What this saved.** Hold up one thing, say what it cost and what it
+  replaced.
+- **It failed.** One thing that didn't work, in 30 seconds.
+- **Sound only.** Rain filling the tank, water on the hull.
 
 ## Done
 

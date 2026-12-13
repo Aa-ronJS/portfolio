@@ -56,7 +56,9 @@ Four independent things live here:
   thumbnails and titles. Start with `houseboat/README.md` (the loop, the
   tools, and what has and hasn't been tested). "Edit the latest shoot"
   means run `/edit-shoot`. Ideas live in `houseboat/IDEAS.md`. Footage
-  and renders are never committed.
+  and renders are never committed. The channel's subject is getting the
+  boat as close to self-sufficient as possible (power, water, food,
+  waste) and keeping score; pitch ideas to that.
 
 The portfolio site and the pipeline share nothing except
 `public/fonts/satoshi-var.woff2`, which the pipeline ships converted to
@@ -64,7 +66,9 @@ TTF for captions.
 
 ## How to answer Aaron's questions
 
-Aaron is **not a painter or tradie**. Chasem is one project, not who he is.
+Aaron's day job is **business analyst in mining tech**. He is not a
+mortgage broker yet (broking is a goal, below) and he is **not a painter
+or tradie**. Chasem is one project, not who he is.
 When he asks a general question (business ideas, research, strategy,
 "what's out there"), give a **broad, non-tailored answer researched on
 the web**. Don't frame it around this repo, Chasem or painting, and don't
