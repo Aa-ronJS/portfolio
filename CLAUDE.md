@@ -1,6 +1,6 @@
 # portfolio — repo map for Claude sessions
 
-Three independent things live here:
+Four independent things live here:
 
 - **`public/`** — Aaron's portfolio site (one HTML file, no build step),
   deployed to https://aaronsteele.vercel.app via `npx vercel deploy
@@ -50,6 +50,13 @@ Three independent things live here:
   in hand, red when money is overdue. If `pics.js` fails to load,
   every button must still work with its word
   (`tests/apptest/pics.cjs`).
+
+- **`houseboat/`** — Aaron's video channel about living on a houseboat
+  at Goolwa. He films; sessions do the ideas, editing, captions,
+  thumbnails and titles. Start with `houseboat/README.md` (the loop, the
+  tools, and what has and hasn't been tested). "Edit the latest shoot"
+  means run `/edit-shoot`. Ideas live in `houseboat/IDEAS.md`. Footage
+  and renders are never committed.
 
 The portfolio site and the pipeline share nothing except
 `public/fonts/satoshi-var.woff2`, which the pipeline ships converted to
