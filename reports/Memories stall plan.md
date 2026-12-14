@@ -4,6 +4,10 @@ Written 15 December 2026. Prices and market details were checked on the
 web that day; anything marked "estimate" is a judgment, not a sourced
 figure.
 
+> Superseded in part by `Set and forget income due diligence.md`, which
+> corrects the helper cost, drops slides from the launch menu and revises
+> the insurance and equipment figures.
+
 ## The idea in one paragraph
 
 A market stall where people drop off old photos, slides, video tapes
