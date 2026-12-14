@@ -63,6 +63,34 @@ preferred version runs without one.
   listing and two shop counters produce in a town this size. Put the
   listing up first and judge after two months.
 
+## Near-automated version: a paid helper (added 15 December 2026)
+
+Aaron wants his own hours as close to zero as possible and would pay
+for the weekly drops and pickups.
+
+- **Counter drop-off is a proven model.** YesVideo does the digitising
+  behind Walmart and CVS photo counters in the US. In Australia, Tapes
+  to Digital lists 13 drop-off locations including Adelaide (from $24 a
+  tape), and Video Transfers uses some Harvey Norman photo centres. No
+  example was found of an independent small-town shop doing it.
+- **A courier only covers transport.** One-off Victor Harbor to Adelaide
+  jobs on Airtasker ran $60-100; no local rate card was found.
+- **A local helper covers transport and loading.** Pay about $35 an
+  order (estimate) for collection, scanner and tape loading, bagging
+  and return. The gear can live at the helper's home.
+- **Sending everything to an Adelaide lab leaves almost no margin.** No
+  Australian lab advertising trade rates was found; a phone call would
+  confirm.
+
+| With a helper | Low | Base | High |
+|---|---|---|---|
+| Orders a month | 3 | 6 | 12 |
+| Profit before tax | $4,800 | $12,500 | $26,100 |
+| Aaron's hours a week | 0.25 | 0.25 | 0.5 |
+
+Someone else handles customers' originals in this version, so cover
+for goods in care matters more and the helper must be trusted.
+
 ## Has anyone done this before?
 
 **As a market stall: I found no example.** Several searches for
