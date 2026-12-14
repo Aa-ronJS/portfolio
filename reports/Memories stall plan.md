@@ -192,9 +192,9 @@ for a stall like this, because I found no stall like this.
 | Direct costs | $1,900 | $5,100 | $8,900 |
 | Fixed costs | $1,230 | $1,230 | $1,230 |
 | **Profit before tax** | **$5,900** | **$33,900** | **$76,300** |
-| Hours a year | 290 | 760 | 1,330 |
-| Hours a week, averaged | 5.5 | 15 | 26 |
-| Profit per hour | $20 | $44 | $57 |
+| Hours a year | 210 | 430 | 590 |
+| Hours a week, averaged | 4 | 8 | 11 |
+| Profit per hour | $28 | $79 | $129 |
 
 How to read it:
 
@@ -208,10 +208,18 @@ How to read it:
 - **Break-even.** A base market day contributes about $680 after site
   fee, USBs and card fees, so the start-up cost is covered in five to
   six base market days, or about 14 low ones.
-- **Hours.** A market day is counted as 7 hours. Each digitising order
-  is 2-3 hands-on hours, a life story 8 hours, a handwriting book 6, a
-  yearbook 3 and a film 5. These are estimates and the biggest
-  uncertainty in the model after order numbers.
+- **Hours.** A market day is counted as 7 hours. All computer work is
+  assumed to run unattended once the pipeline is built, so only the
+  physical and checking time is counted: 45 minutes for a digitising
+  order, 3 hours for a life story (mostly the recording), 2 for a
+  handwriting book, 45 minutes for a yearbook and 1.5 hours for a film.
+  These are estimates. Every job keeps a short human check.
+- **The stall is most of the time.** In the base case the market days
+  are about two-thirds of all hours and the back-room work is about
+  three hours a week. Drop-off points that take orders without you
+  present are the main way to raise profit per hour.
+- **One-off build.** Allow 20-40 hours up front to build and test the
+  processing pipeline, with AI writing the code.
 - **Tax.** Profit is added to other income and taxed at the marginal
   rate. An accountant should confirm the treatment of equipment.
 
@@ -235,9 +243,11 @@ How to read it:
   material in one locked place, and never post originals. Ask the
   insurer whether customers' goods in your care are covered, because a
   standard public liability policy may exclude them.
-- **Slides are slow.** A dedicated scanner handles perhaps 30-40 an hour
-  (estimate), which is $45-60 an hour at $1.50 each. If slides dominate,
-  a camera-and-lightbox copying rig is the usual faster method.
+- **Slides are the exception to the low hours.** The slide scanner
+  costed here is fed by hand, a few frames at a time, at perhaps 30-40
+  an hour (estimate). Keeping slide orders to minutes of hands-on time
+  needs a batch scanner that takes whole magazines, which might cost
+  $1,000-2,500 more (estimate, not priced).
 - **Tapes fail.** Mouldy or snapped tapes are common. Say up front that
   some cannot be saved and that failed tapes are not charged.
 - **Copyright.** Home recordings only; no copying of commercial tapes
