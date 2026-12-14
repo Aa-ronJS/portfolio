@@ -14,6 +14,55 @@ yearbook. AI does the back-room work (bulk clean-up, sorting, scene
 splitting, transcription, first edits). It never generates pictures or
 invents content. Nothing is sold as "AI art".
 
+## Preferred version: no stall (added 15 December 2026)
+
+Aaron's aim is low-hour, background income, not a weekly stall. The
+stall sections below still stand as an optional booster, but the
+preferred version runs without one.
+
+**How orders arrive**
+
+- A free Google Business Profile. No digitising service turned up in
+  Goolwa or Victor Harbor, so a listing could be the local result.
+- Counter drop-off points in one or two shops (framer, newsagent,
+  pharmacy) for a 10-15% cut, with one collection run a week.
+- A one-page site with prices, what to bring and a booking form.
+- One visit each to referrers: funeral directors, retirement villages,
+  Probus clubs, the historical society.
+- Optionally one stall a year at the Wooden Boat Festival, as
+  advertising.
+
+**Rules that keep the hours low**
+
+- One fixed handover window a week.
+- Minimum order $80.
+- Standard price for loose photos only; albums cost more.
+- Two VCRs, so an evening captures twice as many tapes.
+
+**Financials (models, not sourced takings)**
+
+| | Low | Base | High |
+|---|---|---|---|
+| Orders a month | 3 | 6 | 12 |
+| Average order | $220 | $250 | $250 |
+| Revenue a year | $7,900 | $18,000 | $36,000 |
+| USBs, card fees, shop commission | $900 | $1,900 | $3,900 |
+| Fixed costs | $1,000 | $1,000 | $1,000 |
+| Profit before tax | $6,000 | $15,100 | $31,100 |
+| Hours a week | 1.2 | 2 | 3.3 |
+| Profit per hour | $97 | $154 | $183 |
+
+- Hours assume one hour per order for collecting, loading and handing
+  back, plus half an hour a week of messages. Processing is unattended.
+- Shop commission is taken as 12% on half the orders.
+- Start-up is about $1,900: fast photo scanner $750, VCR and capture
+  $250, backup drives $250, USB sticks $160, insurance $200, counter
+  displays and envelopes $150, sundries $100. Add the slide scanner
+  (about $800) when slides are first asked for.
+- Orders a month is the unproven number. There is no data on what a
+  listing and two shop counters produce in a town this size. Put the
+  listing up first and judge after two months.
+
 ## Has anyone done this before?
 
 **As a market stall: I found no example.** Several searches for
