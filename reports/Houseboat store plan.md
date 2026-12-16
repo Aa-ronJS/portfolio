@@ -23,6 +23,11 @@ Due diligence changed three things from the first sketch:
 3. **Some of the products I listed carry regulatory cost.** Mould-killing claims and
    drinking-water treatment are out for launch (section 4).
 
+**Revision, third pass (section 11):** working out how much one owner actually uses
+showed most caravanners would buy one kit a year, not four. The idea survives but is
+smaller and slower than the first two passes implied. Stop point 2 and the earnings
+table have been changed to match.
+
 The two things that will decide whether it works are the cost of winning a customer
 and whether customers reorder. Both are tested for under $1,500 before any stock is
 bought (section 7).
@@ -164,6 +169,10 @@ so roughly $220 a month. Seven orders a month covers it.
 | 150 | $5,070 | About $3,000–$4,000 |
 | 400 | $13,500 | About $8,000–$10,000 |
 
+At about one kit per customer per year (section 11), 400 orders a month needs
+roughly 5,000 active customers, about 0.5% of registered caravans. Treat that row
+as a three-year figure, and the 50-a-month row as a realistic first year.
+
 ## 7. The plan, with stop points
 
 I dropped the dropshipping test from the first sketch. It would test other people's
@@ -193,8 +202,10 @@ products, and the question that matters is whether this bundle sells.
 4. List on Amazon and eBay.
 
 **Stop point 2, at week 26.** Continue only if:
-- 25% or more of first customers have reordered;
-- the blended cost to win a customer, paid and unpaid together, is under $25;
+- 15% or more of first customers have reordered or are on subscription (lowered from
+  25%, because most owners use one kit a year);
+- the blended cost to win a customer, paid and unpaid together, is under $20
+  (lowered from $25, because the first order has to carry more of the profit);
 - orders are above 50 a month.
 
 **Stage 3: grow (month 7 onward)**
@@ -280,6 +291,198 @@ Extra sources for this section:
 - [YouTube sponsorship rates](https://tryspansa.com/guides/youtube-influencer-sponsorship-rates)
 - [Selling in Facebook groups, Hipcamp](https://support.hipcamp.com/hc/en-us/articles/360057656072)
 - [Melbourne caravan expo site prices](https://www.caravancampingsales.com.au/editorial/details/caravans-return-to-caulfield-racecourse-151675)
+
+## 11. Steps the first two passes skipped
+
+Added 16 December 2026, third pass.
+
+### 11.1 How much does one customer actually use?
+
+I sized the market by counting caravans and never worked out consumption. Done now:
+
+| Fact | Figure |
+|---|---|
+| Caravan and camping trips, 2025 | 17.3 million |
+| Average trip length | About 3.4 nights (over-55s about 4) |
+| Share of trips taken by over-55s | 59% |
+| How long one toilet sachet lasts | About 4 days |
+| Thetford 15-sachet pack | $19–$29 |
+
+A typical trip uses one sachet. A $25 pack lasts the typical owner a year or more.
+Across toilet, laundry, dish and moisture products, my estimate is that an ordinary
+owner spends well under $100 a year. I found no count of full-time travellers.
+
+What this changes:
+
+- The $69 kit is **a season's supply bought once a year** for most owners. Only
+  long-haul travellers, full-timers and liveaboards reorder quarterly, and nobody
+  publishes how many of them there are.
+- Year-one value of a customer is close to one order, about $34. The cost to win a
+  customer therefore has to sit under $20, not $25.
+- Subscription matters less than I said. For the people who do subscribe, 26–28% of
+  consumables subscribers cancel at the first renewal, and 61% of all cancellations
+  happen within the first two.
+- Stage 1 must ask every sign-up one question: how many nights a year do you spend
+  in the van or on the boat? That answer sizes the business.
+
+### 11.2 Is anyone searching and buying online?
+
+- Amazon Australia shows 289 results for "caravan toilet chemicals". Thetford's local
+  listings carry only 4 to 21 ratings each. The top listing (Camco) shows 24,900,
+  which is almost certainly pooled from overseas. Reading: most of this category is
+  still bought in caravan shops, so Amazon is a small channel here, not a large one.
+- I could not get Australian search volumes; no free source publishes them. This is
+  a ten-minute check in Google Keyword Planner and is now step 3 below.
+- Forum threads show owners improvising with vinegar, borax and laundry soaker to
+  save money, and others asking for gentler, eco-friendly products. Manufacturers
+  warn household cleaners damage toilet seals. So buyers are price-aware, and the
+  honest selling points are "safe for seals and tanks" and "less to carry".
+
+### 11.3 Can the demand test reach its own target?
+
+Stop point 1 asks for 30 pre-orders or 300 sign-ups. Working backwards:
+
+- Waiting-list members who go on to pay: 5–25%, so 300 sign-ups gives 15 to 75 buyers.
+- Visitors who sign up on a pre-launch page: 5–10% for mixed traffic.
+- So the test needs **3,000 to 6,000 visitors**. $600 of ads buys perhaps 600
+  *(estimate)*. The rest has to come from groups and creators, which means that
+  outreach starts in week 1, not week 4.
+
+### 11.4 Pre-order law
+
+A business that takes payment must supply within the time it stated, or a
+reasonable time, or refund. The ACCC has taken a retailer to court over this. So:
+collect email sign-ups first, and take money only once a manufacturer has confirmed
+a delivery date. Show the dispatch date at checkout.
+
+### 11.5 Label, name and barcode
+
+- **Label:** household products follow the Poisons Standard, not workplace chemical
+  rules. Some cleaning preparations need set warning statements. Ask the
+  manufacturer to supply compliant label wording with the quote. I did not confirm
+  the net-quantity marking rules.
+- **Name:** search the name in IP Australia's free checker before printing anything.
+  Registering a trade mark costs $250 per class online, or $330 through the
+  pre-assessed route.
+- **Barcodes:** Amazon needs GS1 barcodes. GS1 prices by turnover and has a
+  ten-number tier for businesses under $1 million. I could not find the price.
+
+### 11.6 Does the product work?
+
+Run each sample on the houseboat for four weeks beside the Thetford equivalent
+before ordering stock. Ask the manufacturer for shelf life in heat, because the
+product will sit in a hot van.
+
+### 11.7 Time and exit
+
+- Time *(estimate)*: 8–10 hours a week through stage 1, then 3–5 hours a week at 50
+  orders a month, since the 3PL does the packing.
+- Stopping at stop point 1 costs about $1,500 and leaves an email list and the
+  digital products, which can still be sold.
+- Stopping after stage 2: sell remaining stock through eBay and Amazon. The 3PL has
+  no lock-in.
+
+## 12. Step by step from day one
+
+This replaces the short lists in section 7. The stop points in section 7 still apply.
+
+**Week 1: set up and check demand cheaply**
+
+1. Register the ABN (free). Open a separate bank account.
+2. Pick three candidate names. Check each in IP Australia's checker, the ASIC
+   business name register and as a .com.au domain. Register the winner.
+3. Check monthly searches in Google Keyword Planner for: caravan toilet chemicals,
+   caravan laundry sheets, caravan moisture absorber, boat toilet treatment. Under
+   1,000 a month in total means search will not carry this.
+4. Read the rules of the five biggest caravan groups and two boating groups. Note
+   which allow business posts and on which day.
+5. Send the supplier enquiry (appendix) to the five manufacturers in section 5.
+
+**Weeks 2–3: build the free tools and the page**
+
+6. Build the pre-trip checklist and the payload calculator.
+7. Set up Shopify and an email tool. One page: the kit, the houseboat story, a
+   sign-up form that delivers the checklist and asks nights per year.
+8. Add privacy policy, terms and refund policy pages.
+9. Post in the groups asking what people carry and what annoys them. Share the
+   calculator where rules allow.
+10. Message ten small caravan and boating creators offering the first kits free.
+
+**Weeks 3–6: test samples and gather sign-ups**
+
+11. Test samples on the boat beside the incumbent products. Film it.
+12. Compare quotes: unit cost, minimum run, lead time, label wording, safety data
+    sheet, dangerous-goods status, shelf life.
+13. Spend $600 on ads aimed at the sign-up page only.
+14. Get three product liability quotes.
+
+**Week 6: stop point 1.** Sign-ups, kit cost and first-run cost against the three
+tests in section 7, plus the nights-per-year answers.
+
+**Weeks 7–8: commit**
+
+15. Lock the manufacturer and delivery date. Then open pre-orders to the list with
+    the dispatch date shown.
+16. Finalise the label and file the trade mark.
+17. Buy insurance. Sign the 3PL with no minimum, confirmed in writing.
+18. Join GS1 for barcodes.
+
+**Weeks 9–14: stock and launch**
+
+19. Stock goes from manufacturer to 3PL. Send one test order to yourself.
+20. Ship pre-orders. Send kits to the creators.
+21. Turn on reorder reminder emails timed to each buyer's nights per year.
+22. List on Amazon and eBay.
+
+**Weeks 15–26: learn**
+
+23. Each month, record orders, cost to win a customer by channel, and reorders.
+24. Add the paid digital add-on at checkout and the Etsy listings.
+25. Register for GST if turnover is tracking toward $75,000.
+
+**Week 26: stop point 2.**
+
+## Appendix: supplier enquiry
+
+> Subject: Private label enquiry, small-run household consumables
+>
+> Hello,
+>
+> I am setting up an Australian brand of space-saving consumables for caravans and
+> boats and am looking for a local manufacturer.
+>
+> Products of interest, in dry tablet, sachet or sheet form:
+> 1. Toilet cassette and holding tank treatment (enzyme or probiotic, no formaldehyde)
+> 2. Laundry detergent sheets
+> 3. Dishwashing tablets or sheets
+> 4. Moisture absorber refills
+>
+> For each, could you tell me:
+> - whether you have an existing formulation I can private label
+> - minimum run and unit price at that run, and at 1,000 and 5,000 units
+> - lead time from order to dispatch
+> - whether you supply label wording that meets the Poisons Standard
+> - whether the product is classed as dangerous goods for post, and a safety data sheet
+> - shelf life, including storage in heat
+> - whether samples are available and at what cost
+>
+> Thank you,
+> Aaron
+
+Extra sources for sections 11 and 12:
+- [Caravan and camping trip figures](https://www.thegreynomads.com.au/surge-5/)
+- [Who is driving the caravan boom](https://whatsupdownunder.com.au/plan/holiday-park-travel/whos-driving-australias-caravan-boom/)
+- [Thetford Aqua Kem green sachets](https://www.everythingcaravans.com.au/products/thetford-aqua-kem-green-sachets-12pk)
+- [Amazon Australia, caravan toilet chemicals](https://www.amazon.com.au/caravan-toilet-chemicals/s?k=caravan+toilet+chemicals)
+- [Grey Nomads forum, cassette smells](https://thegreynomads.activeboard.com/t61073933/help-smelly-toilet-cassette-compartment/)
+- [Thetford toilet care](https://www.thetford.com/au/toilet-care/)
+- [Recharge, subscription churn is front-loaded](https://ecommercefastlane.com/subscription-churn-is-front-loaded-the-first-reorder-matters-more-than-acquisition/)
+- [Coming-soon page conversion rates](https://www.seedprod.com/coming-soon-page-conversion-rate/)
+- [Waitlist conversion statistics](https://blog.mean.ceo/startup-waitlist-conversion-statistics/)
+- [ACCC, supplying products that are paid for](https://www.accc.gov.au/business/selling-products-and-services/supplying-products-or-services-that-are-paid-for)
+- [Safe Work Australia, consumer product labelling exemption](https://www.safeworkaustralia.gov.au/safety-topic/hazards/chemicals/labelling-hazardous-chemicals/hazardous-chemicals-are-exempt-labelling-under-whs-regulations)
+- [IP Australia trade mark fees](https://ipaustralia.gov.au/trade-marks/timeframes-and-fees)
+- [GS1 Australia small business](https://gs1au.org/services/small-business)
 
 ## Sources
 
