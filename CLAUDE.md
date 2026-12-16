@@ -113,6 +113,16 @@ small annoyances. Lead with the ones people would want to own or show a
 friend (`licensing/play/`), and say plainly when an idea is merely
 useful.
 
+## Online store
+
+Aaron's e-commerce store (Goodscoop, a dog supplement sold on subscription)
+lives in `store/`. Start with `store/BOARD.md` for the current state, then
+`store/PLAN.md`. Update the board at the end of any session that touches it.
+He wants paying customers before paperwork: do not lead with entity setup,
+registrations or more research when a sale could be tested instead. The
+product has nothing to do with houseboats or caravans; he only runs it from
+one.
+
 ## Broking
 
 Aaron's broking work (building a large book of home-loan trail clients)

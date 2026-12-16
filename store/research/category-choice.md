@@ -3,13 +3,13 @@
 Researched 16 December 2026. Assumes Australia. Dollar figures are AUD unless marked.
 Figures marked *(estimate)* are mine and need a real quote before money is spent.
 
-This replaces `Houseboat store plan.md`. That plan wrongly tied the product to
+This replaces `superseded-caravan-plan.md`. That plan wrongly tied the product to
 houseboats and caravans. The only real constraints are: run it from a laptop, and
 hold no stock yourself. This version starts from every category and narrows down.
 
 ## 1. Verdict
 
-**Update:** `Online store go file.md` is the execution version. It changes the format
+**Update:** `setup-hoops.md` is the execution version. It changes the format
 from chews to powder and the first run to a 200-tub pilot. Where the two differ,
 the go file is right.
 

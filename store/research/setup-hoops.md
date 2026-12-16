@@ -1,6 +1,6 @@
 # Online store: go file
 
-Researched 16 December 2026. Companion to `Online store plan.md`. That file says why
+Researched 16 December 2026. Companion to `category-choice.md`. That file says why
 a dog supplement; this one says exactly how it gets done, every hoop, who clears it,
 and what happens when you say go. Figures marked *(estimate)* are mine.
 

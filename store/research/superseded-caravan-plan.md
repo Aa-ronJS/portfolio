@@ -1,6 +1,6 @@
 # Houseboat store plan
 
-**Superseded by `Online store plan.md`.** This version wrongly tied the product to
+**Superseded by `category-choice.md`.** This version wrongly tied the product to
 houseboats and caravans. Kept for its research on postage, 3PLs and regulation.
 
 Researched 16 December 2026. Assumes Australia. Dollar figures are AUD unless marked.

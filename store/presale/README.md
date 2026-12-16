@@ -13,7 +13,7 @@ Three fields at the top of `index.html`, in `CONFIG`:
    "Opening soon" and takes no money.
 2. `contact`: an email address buyers can write to.
 
-Then put the folder online: `cd presale && npx vercel deploy --prod`.
+Then put the folder online: `cd store/presale && npx vercel deploy --prod`.
 
 The two versions are `/?v=skin` and `/?v=gut`.
 
