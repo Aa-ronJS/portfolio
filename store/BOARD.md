@@ -2,7 +2,16 @@
 
 Current state of the store. Read this first; update it last. Plan is in `PLAN.md`.
 
-**Phase:** 0, prove someone pays. **Status:** page built, not live.
+**Phase:** 0, prove someone pays. **Status:** page built, not live, parked.
+
+**Assessment, 16 Dec 2026 (Claude's, not yet Aaron's decision):** against "pays really
+well, scalable, customers first", the dog powder is not the best play. Any
+physical own-brand store needs about $1 million of sales to clear $200,000, pays
+nothing in year one, and makes Aaron the legal manufacturer. A digital-product
+store needs roughly a quarter of the sales for the same profit, with no stock,
+postage or product liability. Goodscoop stays as a ready option that costs
+nothing to keep. Next move: find digital products people already pay $50-$300
+for and put buy buttons on them.
 
 ## Waiting on Aaron
 
@@ -44,5 +53,8 @@ Current state of the store. Read this first; update it last. Plan is in `PLAN.md
 
 ## Log
 
+- 16 Dec 2026: Aaron asked whether this is still the best play. Compared own-brand
+  physical, high-ticket dropshipping and digital on sales needed for $200,000
+  profit. See assessment at top.
 - 16 Dec 2026: research, plan, pre-order page built and rendered at desktop and
   phone widths. Numbers modelled in `model.py`.
