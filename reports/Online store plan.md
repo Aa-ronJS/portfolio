@@ -9,6 +9,10 @@ hold no stock yourself. This version starts from every category and narrows down
 
 ## 1. Verdict
 
+**Update:** `Online store go file.md` is the execution version. It changes the format
+from chews to powder and the first run to a 200-tub pilot. Where the two differ,
+the go file is right.
+
 **A single-purpose daily dog supplement, own brand, made in Australia, sold mainly
 on subscription, with stock held by a fulfilment warehouse (3PL).**
 
