@@ -226,6 +226,61 @@ products, and the question that matters is whether this bundle sells.
 
 Stage 1 answers the first four.
 
+## 10. Getting sales, and where digital products fit
+
+Added 16 December 2026 after a second round of research.
+
+**Sales channels, in the order they switch on**
+
+| Order | Channel | What it costs | Evidence |
+|---|---|---|---|
+| 1 | Email list, built with a free digital download | Nothing but time | Sign-up forms with a download convert about twice as well as forms without (4.7–7.7% against 1.8–3.8%, 2024 data) |
+| 2 | Caravan and boating Facebook groups | Nothing | Largest group reported at 230,000+. Many ban promotion, so ask for feedback and use promo threads; do not pitch |
+| 3 | Small caravan video creators | Free kit plus commission first; paid spots A$300–$2,500 | Caravan Adventure Aus has about 55,000 subscribers and promoted one brand 22 times for 1.1 million views |
+| 4 | Amazon and eBay search | Fees only when it sells | Marketplaces are $18.9 billion of online spend |
+| 5 | Reorder emails and subscription | Nothing | Automated emails produce about 41% of email revenue from 5% of sends |
+| 6 | Paid ads | About the margin on a first order | Only for retargeting visitors and the email list |
+| 7 | Caravan shows and stockists | Show sites from $3,360 | Too dear until the kit is proven |
+
+**Digital products**
+
+Technically easy: Shopify's own Digital Downloads app is free and delivers files
+automatically. It is rated about 2.7 out of 5 with reports of files going missing,
+so test it or use a paid alternative at about US$20 a month.
+
+As a standalone earner they are weak. Caravan checklists and planners sell for
+$2.50 to $13 on Etsy, with the dearest bundle around US$35, and the field is
+crowded. Their value here is in selling the kit:
+
+1. **Free download for an email address.** A pre-trip checklist or "what to carry
+   for three months" guide. This is the main way the list gets built.
+2. **Bonus inside every kit.** Adds perceived value with no cost, weight or postage.
+3. **Paid add-on at checkout, $9–$15.** Nearly all margin. If one buyer in five adds
+   a $12 item, that is about $2.30 more per order *(estimate)*.
+4. **A payload and weight calculator.** My search found planners and checklists
+   everywhere but no dedicated caravan weight calculator for sale. A simple web
+   tool here would be the one digital product with a real gap, and a free version
+   is a strong reason for a caravanner to hand over an email address.
+5. **The same files listed on Etsy** as a discovery channel pointing back to the
+   store. Etsy takes 6.5% plus about 3% and 25c per sale, and 20c per listing.
+
+Stage 1 change: build the free checklist and the calculator before running the
+pre-order test, and count email sign-ups through them toward stop point 1.
+
+Extra sources for this section:
+- [Shopify Digital Downloads app](https://apps.shopify.com/digital-downloads)
+- [Etsy caravan planners](https://www.etsy.com/market/caravan_planner)
+- [Etsy caravan checklists](https://www.etsy.com/market/caravan_checklist_printable)
+- [My Rig Adventures packing checklist](https://myrigadventures.com/caravan-packing-list-australia/)
+- [Etsy fees in Australia](https://globalfeecalculator.com/etsy-fee-australia/)
+- [Lead magnet statistics](https://www.mailerlite.com/blog/best-lead-magnet-statistics)
+- [Popup statistics](https://www.crazyegg.com/blog/popup-statistics/)
+- [Klaviyo email benchmarks](https://www.klaviyo.com/marketing-resources/ecommerce-benchmarks)
+- [Australian influencer examples](https://www.modash.io/content-library/country/australian-examples)
+- [YouTube sponsorship rates](https://tryspansa.com/guides/youtube-influencer-sponsorship-rates)
+- [Selling in Facebook groups, Hipcamp](https://support.hipcamp.com/hc/en-us/articles/360057656072)
+- [Melbourne caravan expo site prices](https://www.caravancampingsales.com.au/editorial/details/caravans-return-to-caulfield-racecourse-151675)
+
 ## Sources
 
 - [Australia Post eCommerce reports](https://auspost.com.au/business/grow-your-business/ecommerce-reports)
