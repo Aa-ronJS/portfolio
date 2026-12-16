@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goodscoop: a daily scoop for your dog</title>
+<meta name="description" content="Goodscoop is a daily powder for dogs, made in Australia. Founding batch of 200 tubs, pre-order now.">
+<meta name="robots" content="noindex">
+<script>
+/* ---- The only things to fill in --------------------------------------
+   payLink: one payment link per version (Stripe Payment Link or similar).
+   contact: an email address buyers can write to for a refund.
+   While payLink is empty the button shows "Opening soon" and takes no money.
+   Page versions: /?v=skin (default) and /?v=gut                           */
+var CONFIG = {
+  payLink: { skin: "", gut: "" },
+  contact: "",
+  price: 39, fullPrice: 45, batch: 200,
+  shipBy: "31 March 2027"
+};
+var COPY = {
+  skin: {
+    eyebrow: "For dogs that never stop scratching",
+    h1: "One scoop a day for skin and coat.",
+    lede: "Goodscoop Skin is a daily powder you stir into dinner. It is made to support healthy skin and a soft, full coat, with nothing your dog has to be tricked into eating.",
+    name: "Goodscoop Skin",
+    points: [
+      ["Goes on dinner", "A level scoop over wet or dry food. No tablets, no wrestling."],
+      ["Made in Australia", "This first batch will be blended by an Australian manufacturer."],
+      ["Two months in a tub", "60 scoops. One a day for a small or medium dog, two for a big one."]
+    ]
+  },
+  gut: {
+    eyebrow: "For dogs with touchy stomachs",
+    h1: "One scoop a day for a settled gut.",
+    lede: "Goodscoop Gut is a daily powder you stir into dinner. It is made to help maintain normal digestion, with nothing your dog has to be tricked into eating.",
+    name: "Goodscoop Gut",
+    points: [
+      ["Goes on dinner", "A level scoop over wet or dry food. No tablets, no wrestling."],
+      ["Made in Australia", "This first batch will be blended by an Australian manufacturer."],
+      ["Two months in a tub", "60 scoops. One a day for a small or medium dog, two for a big one."]
+    ]
+  }
+};
+</script>
+<style>
+:root{--ink:#1d2a24;--soft:#5b6b63;--bg:#f6f2ea;--card:#fffdf8;--green:#2f6b4f;--green-d:#24543e;--line:#e4dccd;--gold:#c98a2b}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.02em}
+.logo span{color:var(--green)}
+.tag{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;padding:28px 0 56px}
+.eyebrow{color:var(--gold);font-weight:700;font-size:15px;margin:0 0 10px}
+h1{font-size:clamp(34px,5.4vw,56px);line-height:1.05;letter-spacing:-.03em;margin:0 0 18px}
+.lede{font-size:19px;color:var(--soft);margin:0 0 26px;max-width:34em}
+.buy{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.price{display:flex;align-items:baseline;gap:12px;margin-bottom:4px}
+.price b{font-size:40px;letter-spacing:-.02em}
+.price s{color:var(--soft);font-size:20px}
+.price em{font-style:normal;background:#e6f1ea;color:var(--green-d);font-weight:700;font-size:13px;padding:4px 9px;border-radius:99px}
+.incl{color:var(--soft);font-size:15px;margin:0 0 16px}
+.btn{display:block;width:100%;text-align:center;background:var(--green);color:#fff;font-weight:700;font-size:19px;padding:17px 20px;border-radius:12px;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:var(--green-d)}
+.btn[aria-disabled=true]{background:#a9b5ae;cursor:default}
+.promise{list-style:none;padding:0;margin:16px 0 0;font-size:15px;color:var(--soft)}
+.promise li{padding-left:26px;position:relative;margin:7px 0}
+.promise li:before{content:"";position:absolute;left:2px;top:7px;width:13px;height:7px;border-left:2.5px solid var(--green);border-bottom:2.5px solid var(--green);transform:rotate(-45deg)}
+.art{display:flex;justify-content:center}
+.art svg{width:100%;max-width:380px;height:auto}
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:8px 0 56px}
+.point{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.point h3{margin:0 0 6px;font-size:19px}
+.point p{margin:0;color:var(--soft);font-size:16px}
+.plain{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:52px 0}
+.plain h2{font-size:30px;letter-spacing:-.02em;margin:0 0 8px}
+.plain .sub{color:var(--soft);margin:0 0 26px;max-width:40em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;counter-reset:s}
+.steps div{counter-increment:s}
+.steps div:before{content:counter(s);display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;margin-bottom:10px}
+.steps h3{margin:0 0 4px;font-size:18px}
+.steps p{margin:0;color:var(--soft);font-size:16px}
+.faq{padding:52px 0;max-width:720px}
+.faq h2{font-size:30px;letter-spacing:-.02em;margin:0 0 18px}
+details{border-bottom:1px solid var(--line);padding:15px 0}
+summary{font-weight:650;cursor:pointer;font-size:18px}
+details p{color:var(--soft);margin:10px 0 0}
+.last{text-align:center;padding:10px 0 60px}
+.last .btn{max-width:420px;margin:0 auto}
+footer{color:var(--soft);font-size:14px;padding:26px 0 50px;border-top:1px solid var(--line)}
+footer p{margin:6px 0;max-width:60em}
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr;gap:26px;padding-top:8px}
+  .art{order:-1}.art svg{max-width:230px}
+  .points,.steps{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">good<span>scoop</span></div>
+    <div class="tag">Made in Australia</div>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p class="eyebrow" id="eyebrow"></p>
+      <h1 id="h1"></h1>
+      <p class="lede" id="lede"></p>
+      <div class="buy">
+        <div class="price"><b id="price"></b><s id="full"></s><em>Founding batch</em></div>
+        <p class="incl">One tub, 60 scoops. Delivery in Australia included.</p>
+        <a class="btn" id="buy1" href="#">Pre-order a tub</a>
+        <ul class="promise">
+          <li>Posted by <span class="shipby"></span>, or your money back automatically</li>
+          <li>Cancel for a full refund any time before it is posted</li>
+          <li>Only <span class="batch"></span> tubs in this first batch</li>
+        </ul>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 380 420" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="190" cy="392" rx="130" ry="16" fill="#e4dccd"/>
+        <rect x="70" y="92" width="240" height="290" rx="26" fill="#fffdf8" stroke="#1d2a24" stroke-width="4"/>
+        <rect x="58" y="52" width="264" height="58" rx="16" fill="#2f6b4f" stroke="#1d2a24" stroke-width="4"/>
+        <rect x="70" y="170" width="240" height="138" fill="#2f6b4f"/>
+        <text x="190" y="232" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="38" fill="#fff" letter-spacing="-1">goodscoop</text>
+        <text id="tubname" x="190" y="270" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="20" fill="#f1d9ad"></text>
+        <text x="190" y="346" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12.5" fill="#5b6b63">60 scoops · daily powder for dogs</text>
+        <path d="M300 30c18-14 44-8 50 12 5 18-9 34-27 36l-58 6c-6 1-8-6-3-9z" fill="#c98a2b" stroke="#1d2a24" stroke-width="4" stroke-linejoin="round"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="points" id="points"></section>
+</div>
+
+<section class="plain">
+  <div class="wrap">
+    <h2>This is a pre-order, and here is exactly how it works</h2>
+    <p class="sub">Goodscoop is new. We are making one small batch first, and the people who order now decide whether it gets made.</p>
+    <div class="steps">
+      <div><h3>You order today</h3><p>Your card is charged $<span class="pricen"></span> now. That holds one of the <span class="batch"></span> tubs.</p></div>
+      <div><h3>We make the batch</h3><p>We email you the full ingredient list before it is made. If you do not like it, you get your money back.</p></div>
+      <div><h3>It arrives</h3><p>Posted by <span class="shipby"></span>. If we miss that date, or the batch does not go ahead, you are refunded in full without asking.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="faq">
+    <h2>Questions</h2>
+    <details><summary>What is in it?</summary><p>The recipe is being finalised with an Australian manufacturer from ordinary food-grade ingredients. Everyone who orders gets the complete ingredient list by email before the batch is made, and can cancel for a full refund if it does not suit their dog.</p></details>
+    <details><summary>Is it a medicine?</summary><p>No. Goodscoop is a food supplement. It is not a veterinary medicine and is not intended to treat, cure or prevent any disease. If your dog is unwell, see your vet.</p></details>
+    <details><summary>How do I get a refund?</summary><p id="refund">Reply to your order confirmation email at any time before your tub is posted and you will be refunded in full.</p></details>
+    <details><summary>Why is it cheaper now?</summary><p>The first <span class="batch"></span> tubs are $<span class="pricen"></span> instead of $<span class="fulln"></span> because you are ordering before it exists and waiting for it. That is worth a discount.</p></details>
+    <details><summary>Do you post outside Australia?</summary><p>Not yet.</p></details>
+  </section>
+
+  <section class="last">
+    <a class="btn" id="buy2" href="#">Pre-order a tub</a>
+  </section>
+
+  <footer>
+    <p>Goodscoop is a food supplement for dogs. It is not a veterinary medicine and is not intended to treat, cure or prevent any disease.</p>
+    <p id="contactline"></p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var v = (new URLSearchParams(location.search).get("v") === "gut") ? "gut" : "skin";
+  var c = COPY[v], $ = function(id){return document.getElementById(id)};
+  function all(cls, text){ var n=document.getElementsByClassName(cls); for(var i=0;i<n.length;i++) n[i].textContent=text; }
+  $("eyebrow").textContent=c.eyebrow; $("h1").textContent=c.h1; $("lede").textContent=c.lede;
+  $("tubname").textContent=c.name.replace("Goodscoop ","").toUpperCase();
+  $("price").textContent="$"+CONFIG.price; $("full").textContent="$"+CONFIG.fullPrice;
+  all("shipby",CONFIG.shipBy); all("batch",CONFIG.batch); all("pricen",CONFIG.price); all("fulln",CONFIG.fullPrice);
+  document.title=c.name+": a daily scoop for your dog";
+  var pts=$("points");
+  c.points.forEach(function(p){ var d=document.createElement("div"); d.className="point";
+    var h=document.createElement("h3"); h.textContent=p[0]; var t=document.createElement("p"); t.textContent=p[1];
+    d.appendChild(h); d.appendChild(t); pts.appendChild(d); });
+  var link=CONFIG.payLink[v];
+  ["buy1","buy2"].forEach(function(id){ var b=$(id);
+    if(link){ b.href=link; b.textContent="Pre-order "+c.name+" for $"+CONFIG.price; }
+    else { b.removeAttribute("href"); b.setAttribute("aria-disabled","true"); b.textContent="Opening soon"; } });
+  if(CONFIG.contact){
+    $("contactline").textContent="Questions or refunds: "+CONFIG.contact;
+    $("refund").textContent="Email "+CONFIG.contact+" or reply to your order confirmation at any time before your tub is posted and you will be refunded in full.";
+  }
+})();
+</script>
+</body>
+</html>
