@@ -193,7 +193,8 @@ def answers(want, title):
 
 def want_words(text):
     """The words of a wanted ad that name the thing."""
-    return [w for w in norm(text).split() if w not in STOP and len(w) > 1][:6]
+    # a lone digit is a model number (PlayStation 5), so it stays
+    return [w for w in norm(text).split() if w not in STOP and (len(w) > 1 or w.isdigit())][:6]
 
 
 # ---------------------------------------------------------------- engine
