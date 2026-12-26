@@ -19,7 +19,7 @@ def profit(takings):
     costs = RENT + takings*(UTIL_SHARE+CARD_SHARE) + CLEANER + REPAIRS + INSURANCE + ATTENDANT + OTHER
     return takings - costs          # before reserve, interest, tax
 
-def run(takings, price, debt_share, horizon=12, label=""):
+def run(takings, price, debt_share, horizon=12, label="", contribution=0):
     p = profit(takings)
     pay = lambda L: L*RATE/(1-(1+RATE)**-YEARS)
     loans = []                      # [balance, payment, years_left]
@@ -43,14 +43,14 @@ def run(takings, price, debt_share, horizon=12, label=""):
         wage = 0.0
         if shops >= 2 and free > 0:
             wage = free*0.5; free -= wage
-        cash += free; wages_total += wage
+        cash += free + contribution; wages_total += wage
         need = price*(1-debt_share) + BUY_COSTS
         while cash >= need:
             cash -= need; buy()
         rows.append((y, shops, round(wage), round(cash)))
     print(f"\n{label}: takings ${takings:,}, price ${price:,}, debt {int(debt_share*100)}%")
     print(f"  shop profit before reserve ${p:,.0f}; after reserve ${p-RESERVE:,.0f}; price = {price/(p-RESERVE):.1f}x")
-    print(f"  your cash in at start ${start_cash:,.0f}")
+    print(f"  your cash in at start ${start_cash:,.0f}; added from outside income each year ${contribution:,}")
     print("  year shops wage cash_toward_next")
     for r in rows: print("  %4d %5d %7s %9s" % (r[0], r[1], f"{r[2]:,}", f"{r[3]:,}"))
     print(f"  total wages over {horizon} years ${wages_total:,.0f}")
@@ -61,3 +61,8 @@ if __name__ == "__main__":
     run(200_000, 295_000, 0.7, label="Negotiated to comparable sale, 70% loan")
     run(200_000, 295_000, 0.0, label="Negotiated, no loan")
     run(200_000, 295_000, 0.85, label="Negotiated, 70% loan + 15% seller finance (same terms)")
+    # Outside income added each year toward the next purchase
+    for c in (40_000, 60_000, 80_000, 100_000):
+        run(200_000, 295_000, 0.7, label="Negotiated, 70% loan, outside income", contribution=c)
+    run(150_000, 295_000, 0.7, label="Weak shop, outside income", contribution=80_000)
+    run(250_000, 350_000, 0.7, label="Strong shop, outside income", contribution=80_000)
