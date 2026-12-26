@@ -34,17 +34,20 @@ Then: Backlog. Questions back to the core: resolved.
 | **When** | First, before the price test and before A-02 (core, Order of operation, step 1). Again as each UNKNOWN is answered. Again whenever the service, the place, the client type or the team changes (S-R6). |
 | **What it feeds** | F-02, F-03, F-04, F-05, F-06, SC-01, SC-02, SC-04, and every rule in the core that starts "When S-xx" |
 
-**Before you start. Read these seven rules.**
+**Before you start. Read these ten rules.**
 
 1. One sheet for each field role (S-R1). Two people are one role only if every answer from S-03 to S-21 is the same for both and either could do the other's whole job tomorrow. Start from this blank every time. Do not copy another role's sheet.
 2. Fill the fields in the order printed. Later tests read earlier answers.
 3. Every field is filled by its test. Look at the source the test names. Answer each question yes or no. For a field marked "one value", the first yes fixes the value. For a field marked "multi", tick every test answered yes.
-4. If you cannot answer a question from its source, write UNKNOWN. Not knowing is always UNKNOWN. Never put a guess, the usual answer, or the value marked ▲ in its place. UNKNOWN blocks what the field says it blocks, until you find the fact. SC-04 gives the question to ask and who to ask.
+4. UNKNOWN is for one kind of fact only: an outside answer (a regulator, an insurer, a funder, an adviser) that you do not yet hold in writing. Never put a guess, the usual answer, your own belief about what they would say, or the value marked ▲ in its place. UNKNOWN blocks what the field says it blocks, until you find the fact. SC-04 gives the question to ask and who to ask.
 5. The value marked ▲ is taken in one case only: you answered every question from its source and no value fits, because the service is of a kind the sheet has no value for. Write why in the notes box.
 6. Describe the service as it would run before any control in the playbook is applied. A control you plan to add does not change an answer. Work you have excluded on F-05 part 5 is not described.
-7. "Any job" and "any client" mean it counts: it is on the list of what you sell, or you expect it on at least `[PS-52: ____]` of jobs. Do not weigh how likely or how bad a thing is. No test asks for that.
+7. "Any job" and "any client" mean it counts: it is on the list of what you sell, or you expect it on at least `[PS-52: ____]` of jobs. Do not weigh how likely or how bad a thing is. No test asks for that. Where the plan uses a word and not a share: "usually", "often", "mostly" or "most", said of one case, means that case counts and so does its opposite; "sometimes", "some", "a few", "many" and "occasionally" count; "rarely" and "hardly ever" do not.
+8. Three kinds of fact (S-R12). Each "Look at" line says which the test reads. Yours to decide (what you sell, to whom, booking, price, payment, access, crew, kit, roster): decide it and write it. Yours to find out (job times, training time, how hard people are to find, how they are engaged, the tasks and kit of a job): write what you know now, marked PROVISIONAL, and do the check the test names by the gate it names. An outside answer: UNKNOWN until you hold it in writing.
+9. Two marks (S-R13). OPEN: a fact that is yours to decide or find out, that the plan does not hold and that you cannot yet estimate. Write OPEN against the test and name the missing fact. If you are filling this from someone else's plan, write OPEN wherever the plan does not hold the fact: do not decide it for the owner. PROVISIONAL: a value from your own estimate. Every rule reads it as a value. Both are cleared by the gate after "UNKNOWN blocks" unless the test names an earlier one.
+10. Reading the plan (S-R14) and waiting (S-R15). A thing the plan does not name (a task, an item of kit, a product, a kind of client or site, a way in, a way of paying, a time of day) is not part of the service: answer no, and never tick from what is usual for services of this kind. Where the plan names a thing and not how many, how long, how much, how often or which of two ways, the test is OPEN. Where a test says a word in the plan counts, it does. In Part 5, a condition that reads an UNKNOWN or OPEN test is worked out with that test read as not ticked: write the result and "waits on" and the field.
 
-Words used in the tests. **Practitioner**: a person who does this role for pay today, for someone other than you; "two practitioners" do not work together. **Written source**: a regulator's page saved with its date, or a letter or email from the body named. **Service to a person**: the task is done to or with a person (they are taught, supported, cared for, treated, supervised or transported); work on a person's property is not. **Timed service**: sold as a fixed length of time, not as a finished result. **Present adult**: an adult from the client's side who is on the premises for the whole job and able to notice what the worker does and report it; the person receiving a service to a person does not count where their S-09 group is at CORE_OBSERVED or CORE_ALONE. **Plant**: powered equipment the worker rides in or on, or tows, or that needs its own registration, licence or ticket.
+Words used in the tests. **Practitioner**: a person who does this role for pay today, for someone other than you; "two practitioners" do not work together. **Written source**: a regulator's page saved with its date, or a letter or email from the body named. **Service to a person**: the task is done to or with a person (they are taught, supported, cared for, treated, supervised or transported); work on a person's property is not. **Timed service**: sold as a fixed length of time, not as a finished result. **Present adult**: an adult from the client's side who is on the premises for the whole job and able to notice what the worker does and report it; the person receiving a service to a person does not count where their S-09 group is at CORE_OBSERVED or CORE_ALONE. **Plant**: powered equipment the worker rides in or on, or tows, or that needs its own registration, licence or ticket. **Plan**: what you have written about the service: price list, booking terms, task list, kit list, site list and your notes. **Regulated substance**: a product ticked under HC-05, or a load that REGULATED_LOAD is ticked or UNKNOWN for.
 
 Role sheet number: ____ Date filled: ____ Filled by: ____ This is fill number: ____
 
@@ -61,6 +64,10 @@ Facts gathered for this sheet (write them once; several tests read them):
 | Competing job ads counted as `[PS-59: ____]` says, on (date) | ____ |
 | Of those ads, how many offer employment, and how many ask for a business number | ____ and ____ |
 | Price of an average job | ____ |
+| Going local pay rate for the role, for the rough run of the price test (the middle of the pay shown in the counted ads) | ____ |
+| What the worker holds or spends for the business in a week (parts, stock, materials, fuel card, fees) | ____ |
+| The plan: task list, kit list and site list, in your own words | ____ |
+| Your own estimates, each marked PROVISIONAL (job time, jobs per shift, training time, how hard people are to find, how they are engaged, quiet season) | ____ |
 
 ### Part 1. The role and the place
 
@@ -78,7 +85,7 @@ UNKNOWN when: Cannot be UNKNOWN. If a slot cannot be filled, the service is not 
 
 Look at: A map of where you will work.
 
-Write the name of the jurisdiction sheet in 03 Reference tables for every place where any of these sits: a job site; a depot or other start point; a worker's home base; the registered address of the business.
+Write the place (the state or territory, or the country where you work in one place only) where each of these sits: a job site; a depot or other start point; a worker's home base; the registered address of the business. Each J table in 03 Reference tables has a national row and one row per place: the places written here are the rows you read. Where you do not yet know where workers will live, write the places of the job sites.
 
 Your answer: ____
 
@@ -88,52 +95,52 @@ UNKNOWN when: Cannot be UNKNOWN. UNKNOWN blocks: Cannot be unknown.
 
 **S-03. Client and who sets the rules** (multi: tick every test answered yes). Fill order: 3 of 21.
 
-Look at: Your price list, quote template, contracts, and any scheme or head-contract rules.
+Look at: Your price list, quote template, booking terms, contracts, and any scheme or head-contract rules. Kind of fact: yours to decide (S-R12).
 
 | Tick | Value | Tick when the answer is yes |
 |---|---|---|
 | `[ ]` | HOUSEHOLD | Is any client a private person who buys the service for themselves, their family or their home? A person whose service is paid for by a funder is still a private person. |
 | `[ ]` | BUSINESS | Is any client a business, body corporate, agency or other organisation buying on its own account? |
 | `[ ]` | FUNDED | Does anyone other than you and the client pay any part of the price, or set the price or the rules for the service (a government scheme, an insurer, a head contractor)? |
-| `[ ]` | DIRECTED_BY_CLIENT ▲ | Answer three questions. (a) Does the client, and not you, write the task list for each shift? (b) May the client move the worker to other tasks or sites without asking you? (c) Does the client set the worker's roster? Tick if any answer is yes. A client who chooses among tasks on a plan or job card that you wrote is not directing the worker. |
-| `[ ]` | THIRD_PARTY_SITE | Is any job done on premises controlled by someone who is neither you nor the client who pays (an employer's parking area, shared property of a building, a centre, a school, a staffed facility)? |
+| `[ ]` | DIRECTED_BY_CLIENT ▲ | Answer three questions. (a) Does the client, and not you, write the task list for each shift? (b) May the client move the worker to other tasks or sites without asking you? (c) Does the client set the worker's roster? Tick if any answer is yes. A client who chooses among tasks on a plan or job card that you wrote is not directing the worker. A client who states preferences inside the service you sold (how, in what order, house rules) is not writing the task list: (a) is yes only where the client decides, shift by shift, what kind of work is done. A client who picks the time of their own booking is not setting a roster: (c) is yes only where the client decides the worker's days and hours across the week. |
+| `[ ]` | THIRD_PARTY_SITE | Do your booking terms take jobs on premises controlled by someone who is neither you nor the client who pays (an employer's parking area, shared property of a building, a centre, a school, a staffed facility)? Premises the client owns or rents are the client's. A public road or public land is not a third-party site: A-02.6 covers it. |
 
-`[ ]` UNKNOWN against test: ____
+`[ ]` UNKNOWN or OPEN against test: ____
 
 Tie-break: A client type is ticked only if it counts (Terms: Counts). At least one of the first two must be ticked.
 
-UNKNOWN when: You have no price list or plan that says who you will sell to. UNKNOWN blocks: A-01, A-02.
+UNKNOWN when: Cannot be UNKNOWN: every test is yours to decide. With no price list or plan that says who you will sell to, the field is OPEN: write the plan first. Only the FUNDED test may wait on a funder's written rules; write UNKNOWN against it then. UNKNOWN blocks: A-01 counting run, A-02.
 
 **S-04. Work pattern** (multi: tick every test answered yes). Fill order: 4 of 21.
 
-Look at: Your booking form and terms. For SEASONAL: last year's bookings, or the answers of two practitioners.
+Look at: Your booking form and terms (yours to decide). For SEASONAL: last year's bookings, or the answers of two practitioners, or until you have either, your own estimate (yours to find out, S-R12).
 
 | Tick | Value | Tick when the answer is yes |
 |---|---|---|
-| `[ ]` | FIXED_RECURRING | Does any client hold a standing booking: the same day and time each week, fortnight or month, with no end date? |
+| `[ ]` | FIXED_RECURRING | Does any client hold a standing booking (a place on a round or a run, kept for them without their booking each visit), or a contract for visits at a set interval (each week, fortnight, month, quarter or other fixed gap)? Either is a yes, whatever the interval. A plan that calls clients regular, and names no contract, no round and no held place, is OPEN on this test: decide it. A client whom you remind, and who then books, holds no standing booking. |
 | `[ ]` | BOOKED | Is any job booked as its own appointment, one at a time, for a date and time agreed in advance? |
-| `[ ]` | CALL_OUT ▲ | Do you sell attendance sooner than the line in PS-60, or at hours outside the roster? |
-| `[ ]` | SEASONAL | Do the records, or both practitioners, show booked hours in the quietest part of the year below the line in PS-61, or does the service stop for set weeks each year? |
-| `[ ]` | WEATHER_STOPPED | Is HC-09 ticked on S-14, and is more than half of a job done outdoors? |
+| `[ ]` | CALL_OUT ▲ | Do you sell attendance sooner than the line in PS-60, or at hours outside the roster? Answer from the shortest notice your booking terms accept. Where they state none shorter than that line, answer no. A return visit under the tell-us promise is not a call-out. |
+| `[ ]` | SEASONAL | Do the records, or both practitioners, or until you have either, your own estimate, show booked hours in the quietest part of the year below the line in PS-61, or does the service stop for set weeks each year? An answer from your own estimate is PROVISIONAL. With no records, no practitioner and no estimate, the test is OPEN. |
+| `[ ]` | WEATHER_STOPPED | Is more than half of a job done outdoors, in the open? Work on a vehicle or on the outside of a building is outdoors. This asks where the work is done: whether and when you stop is set by the stop rule (O-01.5). Where the plan names outdoor work and not its share of a job, the test is OPEN. Where it names none, answer no. |
 
-`[ ]` UNKNOWN against test: ____
+`[ ]` UNKNOWN or OPEN against test: ____
 
 Tie-break: Each of the first three is ticked only if it counts. At least one of the first three must be ticked.
 
-UNKNOWN when: For SEASONAL only: you have no records and have not asked two practitioners. Write UNKNOWN against that test. UNKNOWN blocks: A-01, Stage C.
+UNKNOWN when: Cannot be UNKNOWN: no test reads an outside answer. SEASONAL is PROVISIONAL while it rests on your own estimate. Confirm it from records or two practitioners before F-06 is signed. UNKNOWN blocks: A-01 counting run, Stage C.
 
 **S-05. Job shape** (in parts: fill each line). Fill order: 5 of 21.
 
-Look at: Your own timed jobs where you have them. Otherwise the answers of two practitioners: take the longer time per job and the lower number of jobs per shift.
+Look at: Your own timed jobs where you have them. Otherwise the answers of two practitioners. Otherwise your own estimate, marked PROVISIONAL. In each case take the longer time per job and the lower number of jobs per shift. The shifts and the rostered hours are yours to decide. Kind of fact: yours to find out, and yours to decide (S-R12).
 
 | Line | How to fill it | Your answer |
 |---|---|---|
-| Numbers | Write each: paid hours on site per job; paid travel and set-up hours per job; jobs per worker per shift; shifts per worker per week; rostered paid hours per worker per week. For a timed service, also the sold length of a session. | ____ |
+| Numbers | Write each: paid hours on site per job; paid travel and set-up hours per job; jobs per worker per shift; shifts per worker per week; rostered paid hours per worker per week. For a timed service, also the sold length of a session. Where the plan gives a range, write the longer time and the lower count. For CALL_OUT work write jobs per shift as a range, lowest to highest. Where the sold length varies, write the shortest and the longest. A number the plan does not give is OPEN: decide it or estimate it (S-R14). | ____ |
 | Start point | Ask in order. The first yes fixes the value. 1. Is the whole shift at one client site, the same site each rostered day? CLIENT_SITE. 2. Does the worker collect a vehicle, kit or stock from premises the business controls before the first job? DEPOT. 3. Does the worker keep the business's vehicle, or kit the job cannot be done without, at home and leave from there? HOME. 4. Otherwise FIRST_JOB: the worker travels from home, carrying nothing that needs a depot, to a first job that changes from day to day. | ____ |
 
 Tie-break: When paid time starts for each start point is a DV-05 lookup. Until it is read, F-02 counts paid time from the moment the worker leaves the start point with the business's vehicle or kit, and from arrival at the first job otherwise.
 
-UNKNOWN when: You have no timed jobs and have not asked two practitioners. UNKNOWN blocks: A-01.
+UNKNOWN when: Cannot be UNKNOWN. A number that rests on your own estimate is PROVISIONAL: confirm it from timed jobs or two practitioners before the counting run of A-01. UNKNOWN blocks: A-01.
 
 ### Part 3. People, access, hazards and crew
 
@@ -143,7 +150,7 @@ Look at: S-01, S-03 and the kinds of site. Describe the service before any contr
 
 | Line | How to fill it | Your answer |
 |---|---|---|
-| Level for each group | Answer once for each group: CHILD; AGED (a person who receives the service because of a need that comes with age); DISABILITY (a person who receives it because of disability); and any OTHER group J-05 names. Ask in order. The first yes fixes the level for that group. 1. Is the service delivered to people in this group (they are taught, supported, cared for, treated, supervised or transported) anywhere other than a staffed site or a group setting? A private home counts as yes, whoever is usually home, and so does any one-to-one session out of sight of staff. CORE_ALONE ▲. 2. Is the service delivered to people in this group only at a staffed site or in a group setting, where another adult able to observe and report is always in sight or hearing without your arranging it? CORE_OBSERVED. 3. Is any job done in a private home, or at a site where people in this group live, learn or are looked after? INCIDENTAL. 4. Otherwise NONE. | ____ |
+| Level for each group | Answer once for each group: CHILD; AGED (a person who receives the service because of a need that comes with age); DISABILITY (a person who receives it because of disability); and any OTHER group J-05 names (until J-05 is read, leave OTHER blank and write "waits on J-05": it is the one line of this field that may wait). Ask in order. The first yes fixes the level for that group. 1. Is the service delivered to people in this group (they are taught, supported, cared for, treated, supervised or transported) anywhere other than a staffed site or a group setting? A private home counts as yes, whoever is usually home, and so does any one-to-one session out of sight of staff. CORE_ALONE ▲. 2. Is the service delivered to people in this group only at a staffed site or in a group setting, where another adult able to observe and report is always in sight or hearing without your arranging it? CORE_OBSERVED. 3. Is any job done at a private home (inside it or on its land), or at a site where people in this group live, learn or are looked after? INCIDENTAL. 4. Otherwise NONE. | ____ |
 | Highest level | Write the highest level across the groups, in this order: CORE_ALONE, CORE_OBSERVED, INCIDENTAL, NONE. Rules that say "highest S-09 level" read this line. Clearance rules read each group. | ____ |
 
 Tie-break: A sheet where S-03 includes HOUSEHOLD is at least INCIDENTAL for CHILD, AGED and DISABILITY.
@@ -152,112 +159,112 @@ UNKNOWN when: Cannot be UNKNOWN: every test is about your own service. UNKNOWN b
 
 **S-10. Access and custody** (multi: tick every test answered yes). Fill order: 7 of 21.
 
-Look at: Your booking form and how clients give access. "Present adult" is defined in Terms.
+Look at: Your booking form and how clients give access. "Present adult" is defined in Terms. Answer the indoor and the outdoor questions for each kind of job on your price list. Kind of fact: yours to decide (S-R12).
 
 | Tick | Value | Tick when the answer is yes |
 |---|---|---|
 | `[ ]` | NO_ENTRY | Is every job done without setting foot on the client's land or premises? |
-| `[ ]` | GROUNDS | Is any job done outside on the client's land (yard, driveway, roof, parking area) while a present adult is there? |
+| `[ ]` | GROUNDS | Is any job done outdoors at the job site (yard, driveway, roof, parking area, street frontage) while a present adult is there? Work on a vehicle or on the outside of a building is outdoors. |
 | `[ ]` | ENTRY_OBSERVED | Is any job done inside a building while a present adult is there for the whole job? |
 | `[ ]` | ENTRY_UNOBSERVED | Is any job done inside a building with no present adult for any part of the job? |
-| `[ ]` | HOLDS_ACCESS | Does the business or the worker keep, or get told, a key, card, remote, code or alarm code for any client? A key to a vehicle counts. |
-| `[ ]` | CUSTODY ▲ | Does the worker drive or move a client's vehicle, take a client's goods or animal off the premises, or have charge of any of them while no present adult is there? |
-| `[ ]` | GROUNDS_UNOBSERVED | Is any job done outside on the client's land with no present adult there? |
+| `[ ]` | HOLDS_ACCESS | Is the business or the worker handed, told or left a key, card, remote, code or alarm code for any client, for any length of time, one job included? A key to a vehicle counts. A worker who makes or sets a key or code for a client counts. A plan that names no key, card or code is a no. |
+| `[ ]` | CUSTODY ▲ | Does the worker drive or move a client's vehicle, or take a client's goods or animal off the premises? Or does the client hand the worker the keys to, or leave the worker in charge of, a vehicle, goods or an animal, for a kind of job that has its unobserved value ticked (ENTRY_UNOBSERVED or GROUNDS_UNOBSERVED) by the second reading rule in the tie-break? Being inside a building is not charge of its contents, and a person in the worker's care is S-09, not this. |
+| `[ ]` | GROUNDS_UNOBSERVED | Is any job done outdoors at the job site with no present adult there? |
 
-`[ ]` UNKNOWN against test: ____
+`[ ]` UNKNOWN or OPEN against test: ____
 
-Tie-break: Each value is ticked only if it counts. NO_ENTRY is ticked only when no other access value is. Where the highest S-09 level is CORE_ALONE and any job is inside a building, tick ENTRY_UNOBSERVED: an adult you make a condition of booking under O-08.7 is a control, and S-R7 leaves controls out.
+Tie-break: Each value is ticked only if it counts. NO_ENTRY is ticked only when no other access value is. Where the highest S-09 level is CORE_ALONE and any job is inside a building, tick ENTRY_UNOBSERVED: an adult you make a condition of booking under O-08.7 is a control, and S-R7 leaves controls out. How to read the plan on who is there, for each kind of job (indoor, outdoor). First: tick the observed value (GROUNDS, ENTRY_OBSERVED) where the plan says an adult from the client's side is home, present or there during the job. Handing something over at the start, or looking at the result at the end, does not say it. Second: tick the unobserved value (GROUNDS_UNOBSERVED, ENTRY_UNOBSERVED) where the plan says clients may be out, or where the client leaves a key or a code, or hands over the thing worked on, and your booking terms do not require them to stay. Third: where the plan says neither for a kind of job, tick both its values and mark them PROVISIONAL until your booking terms say who must be there.
 
-UNKNOWN when: You have not decided how clients will give access. Decide, then fill. UNKNOWN blocks: F-04, H-01.
+UNKNOWN when: Cannot be UNKNOWN. If you have not decided how clients will give access, the field is OPEN: decide, then fill. UNKNOWN blocks: F-04, H-01.
 
 **S-14. Hazards** (multi: tick every test answered yes). Fill order: 8 of 21.
 
-Look at: The task list in S-01, the kit list, and the sites. The codes are the HC table in 03 Reference tables. List every code that applies. Do not rank them and do not stop at three.
+Look at: The task list in S-01, the kit list, and the sites. The codes are the HC table in 03 Reference tables. List every code that applies. Do not rank them and do not stop at three. Answer each question from the plan as written (S-R14): tick a code only where a word in your task list, kit list or site list is one the question names, or one a definition here brings under it. A task is not an item of kit. The whole field is PROVISIONAL until a practitioner has read your answers against one real job (SC-04 Part 3). Kind of fact: yours to decide, then yours to find out (S-R12).
 
 | Tick | Value | Tick when the answer is yes |
 |---|---|---|
-| `[ ]` | HC-01 | Does the worker lift, carry, push or pull anything heavier than their own kit bag, or bend, reach or repeat one movement for most of a job? |
-| `[ ]` | HC-02 | Does the worker walk on wet, loose, uneven or cluttered surfaces as part of the job? |
-| `[ ]` | HC-03 | Does any task put the worker's feet off the ground (a step, ladder, roof or platform) or beside an edge where a fall could injure? |
-| `[ ]` | HC-04 | Does the worker work on or within reach of fixed wiring or live parts, use powered tools or leads in a wet area, or work within reach of overhead or buried services? |
-| `[ ]` | HC-05 | Does the worker use, mix, carry or apply any product whose label carries a hazard warning, or any fuel or gas? |
-| `[ ]` | HC-06 | Does the worker cut, sand, drill, dry-sweep or disturb building materials, or work in dust, fume or mould? |
-| `[ ]` | HC-07 | Does the worker operate equipment driven by an engine or motor, other than a road vehicle? |
+| `[ ]` | HC-01 | Does the kit list hold anything the worker moves by hand that takes two hands or a trolley (a ladder, a machine, a drum, a hose reel), does the worker lift or shift the thing worked on, or does the task keep the worker bending, kneeling or reaching overhead for most of a job? A machine on the kit list counts unless the plan says it stays fixed in the vehicle. A person who is lifted is HC-19, not this. |
+| `[ ]` | HC-02 | Does the worker walk on wet, loose, uneven or cluttered surfaces as part of the job? Work on a roof, work that puts water on the surface the worker stands on, and work at the edge of water count. |
+| `[ ]` | HC-03 | Does any task put the worker's feet off the ground (a step, ladder, roof or platform) or beside a drop to a lower level where a fall could injure? The edge of water is HC-18, not this. |
+| `[ ]` | HC-04 | Does the worker work on or within reach of fixed wiring or live parts, use powered tools or leads in a wet area, or work within reach of overhead or buried services? An item ticked under HC-07 that is used with water counts, unless the kit list says it has no mains lead. Work on a roof, from a ladder against a building, or in an excavation counts as within reach of services. |
+| `[ ]` | HC-05 | Does the worker use, mix, carry or apply any product whose label carries a hazard warning, or any fuel or gas? A plan that says chemicals, concentrate, solvent, fuel or gas is a yes until the labels are read. A plan that names no product is a no. |
+| `[ ]` | HC-06 | Does the worker cut, sand, drill, dry-sweep or disturb building materials, or work in dust, in mould, or in fume from heat or burning? A liquid product that is applied is HC-05, not this. |
+| `[ ]` | HC-07 | Does the kit list hold equipment driven by an engine or motor, other than a road vehicle? An item counts where the plan names it as a thing carried or used and calls it a pump, a vacuum, a compressor, a blower, a washer, a saw, a drill or a generator, or powered, motorised or electric. A word used only for what the worker does is a task, not an item. |
 | `[ ]` | HC-08 | Does the worker drive in paid time, tow, load a vehicle, or work on or beside a road or a parking area? |
-| `[ ]` | HC-09 | Is any part of most jobs done outdoors, or in a roof space or under a floor? |
-| `[ ]` | HC-10 | Is the worker the only person from the business at a site for any job? |
-| `[ ]` | HC-11 | Is any rostered hour in darkness, or in a span the instrument pays as night work (DV-01)? |
+| `[ ]` | HC-09 | Is any part of most jobs done outdoors in the open, or in a roof space or under a floor? Work on a vehicle or on the outside of a building is outdoors. Where the plan names outdoor work and not on how many jobs, the test is OPEN. Where it names none, answer no. |
+| `[ ]` | HC-10 | Is the worker the only person from the business at a site for any job? Answer from the number you plan to send (S-01). |
+| `[ ]` | HC-11 | Is any rostered hour in darkness: before sunrise or after sunset at any time of the year? A plan that says evening, night, early morning or any hour is a yes. A plan that names none of these is a no. Once S-20 is FOUND, also tick this if any rostered hour falls in a span the instrument pays as night work (DV-01). |
 | `[ ]` | HC-12 | Does the worker meet clients or the public face to face, or enter a private home? |
-| `[ ]` | HC-13 | Are animals handled, or present at sites the worker enters? |
-| `[ ]` | HC-14 | Does the worker touch bodily fluids, sharps, waste or mould, or give close personal help to a person? |
-| `[ ]` | HC-15 | Is any equipment loud enough that a person must raise their voice to be heard at arm's length? |
+| `[ ]` | HC-13 | Are animals handled, or present at sites the worker enters? A creature the service treats or removes counts. A plan that names no animal is a no. |
+| `[ ]` | HC-14 | Does the worker touch bodily fluids, sharps, human or animal waste or remains, or mould, or give close personal help to a person? Care of an infant counts. Plain rubbish, plant matter and debris are HC-21, not this. |
+| `[ ]` | HC-15 | Is any equipment loud enough that a person must raise their voice to be heard at arm's length? With no item ticked under HC-07, answer no. With an item ticked under HC-07 and no test of it yet, the test is OPEN: run it, or read the maker's noise figure. |
 | `[ ]` | HC-16 | Does the worker enter a roof space, an under-floor space, a tank, a pit or a crawl space? |
-| `[ ]` | HC-17 | Does any task use a flame or heat tool, a pressurised system, or battery charging? |
-| `[ ]` | HC-18 | Is any job done over or beside water deep enough to drown in? |
-| `[ ]` | HC-19 | Does the worker help a person to move, transfer, wash or dress? |
+| `[ ]` | HC-17 | Does any task use a flame or heat tool, a pressurised system, or battery charging? A pressurised system is fixed pipework, a vessel or a cylinder that stays under pressure. A tool that pressurises a liquid only while it runs is equipment (HC-07), not this. |
+| `[ ]` | HC-18 | Is any job done in, over or at the edge of water deep enough to drown in? |
+| `[ ]` | HC-19 | Does the worker help a person to move, transfer, wash or dress? Care of an infant counts. |
 | `[ ]` | HC-20 | Is the highest S-09 level CORE_OBSERVED or CORE_ALONE? |
-| `[ ]` | HC-21 | Does the job produce wash water, residue, fuel, waste, dust or noise that can leave the site, or does the worker carry waste away? |
-| `[ ]` | HC-22 | Does the roster include shifts longer than the instrument's ordinary hours, split shifts, or work with people in distress? |
-| `[ ]` | HC-99 ▲ | Is there a way a worker, a bystander or the environment gets hurt that no question above describes? Describe it. It needs a written assessment on P-03 before any work. |
+| `[ ]` | HC-21 | Does any task wash, clean, clear, drain, pump out, strip, sand or demolish, so that what comes off (water, residue, debris, dust, waste) has to go somewhere, or does the worker carry waste or fuel away from the site? A product applied as the service itself is HC-05, not this. |
+| `[ ]` | HC-22 | Does the roster include split shifts, or is the service itself for people in crisis, grief, serious illness or danger? Once S-20 is FOUND, also tick this if any rostered shift is longer than the instrument's ordinary hours. |
+| `[ ]` | HC-99 ▲ | Has a practitioner, a maker's instruction or an incident named a way a worker, a bystander or the environment gets hurt that no question above describes? Describe it. It needs a written assessment on P-03 before any work. Before the practitioner's read, answer no: the PROVISIONAL mark on the field covers it. |
 
-`[ ]` UNKNOWN against test: ____
+`[ ]` UNKNOWN or OPEN against test: ____
 
 Tie-break: If a question is answered "on some jobs", tick it when those jobs count. Fill S-09 before this field: HC-20 reads it.
 
-UNKNOWN when: You cannot list the tasks or the kit. Ask a practitioner to walk you through one job, then fill. UNKNOWN blocks: F-04, P-03, S-06, S-12.
+UNKNOWN when: Cannot be UNKNOWN. If you cannot list the tasks or the kit, the field is OPEN: write the lists, or ask a practitioner to walk you through one job, then fill. The PROVISIONAL mark comes off when a practitioner has read the answers against one real job. It must be off before P-03 is written and before H-01. UNKNOWN blocks: F-04, P-03.
 
 **S-06. Crew** (in parts: fill each line). Fill order: 9 of 21.
 
-Look at: The HC table in 03 Reference tables for the codes ticked on S-14. Any written answer from J-04 or J-10. Fill this field after S-14.
+Look at: Your S-14 answers and your task list. Any written answer from J-04 or J-10. Fill this field after S-14. The "Second person" column of the HC table is not read for this field: test 2 below governs wherever the two differ.
 
 | Line | How to fill it | Your answer |
 |---|---|---|
-| Safe minimum | Ask in order. The first yes fixes the value. 1. Does a law, a licence condition or the instrument require two or more people for any task of this role (J-04, J-10, S-20)? CREW ▲ of that number. 2. Does any HC code ticked on S-14 say "Yes" or "Ask" under "Second person" for a task this role does? The task is the one that cell names. Where it names none, it is the tasks in the entry's "Untested people must not" cell. Skip HC-10, HC-12 and HC-20: O-08.6, R-05 and O-08.7 meet them. Skip any task listed on F-05 part 5 as work this service will not do. "Ask" means two people until the J-10 answer is written on F-03. CREW of 2. 3. Is there an item or task one person cannot do inside the limit per person on F-05 (a team lift)? CREW of the number needed. 4. Otherwise SOLO. | ____ |
-| Role that must be present | Write the role the law or the HC entry names (for example the credential holder). Write "none" if it names none. | ____ |
-| Crew sold | Write the number of people you will send to each job. It is never below the safe minimum. If it is above, tick the one reason: SPEED (the job is sold on a finish time one person cannot meet); CLIENT_PROMISE (you sell a team); SECURITY (two people are sent for trust inside a home or premises). Training a new person is not a reason here: H-07.1 covers it. | ____ |
+| Safe minimum | Ask in order. The first yes fixes the value. 1. Do you hold a written answer (J-04, J-10, a licence condition, or the instrument once S-20 is FOUND) that requires two or more people for any task of this role? CREW ▲ of that number. With no written answer in hand, answer no, mark this line PROVISIONAL and send the SC-04 question for S-06. 2. Does the role do a task that cannot be done safely alone? There are five, and only these. (a) Entering a space ticked under HC-16. (b) Working in the water, or from a craft, a plank or a ladder over it (HC-18). Work from firm ground at the water's edge is not this. (c) Working on a roof, or from a ladder that leans on the structure (HC-03). (d) Working on or beside live parts that are not isolated (HC-04). (e) Lifting or transferring a person where that person's plan marks it as a task for two (HC-19). Skip any task listed on F-05 part 5 as work this service will not do. A limb is turned off only by a written J-10 answer that the task may be done alone. CREW of 2. 3. Is there an item or task one person cannot do inside the limit per person on F-05 (a team lift), or one for which the maker's instructions for an item of kit require a second person? CREW of the number needed. 4. Otherwise SOLO. No other hazard forces a second person: every other code switches a control for a person working alone (O-08.6, O-08.10). A hazard ticked under HC-99 follows its written assessment. | ____ |
+| Role that must be present | Write the role a written source names (for example the credential holder). Write "none" if you hold no source that names one. | ____ |
+| Crew sold | Write the number of people you will send to each job. It is never below the safe minimum. If it is above, tick the one reason: SPEED (the job is sold on a finish time one person cannot meet); CLIENT_PROMISE (you sell a team); SECURITY (two people are sent for trust inside a home or premises). Training a new person is not a reason here: H-07.1 covers it. Where a two-person task falls on only some jobs, the safe minimum is still CREW of 2 for this role, unless you give that task its own role and sheet (S-R1) or list it on F-05 part 5. | ____ |
 
 Tie-break: Rules roster the crew sold. The safe minimum is the floor.
 
-UNKNOWN when: Cannot be UNKNOWN once S-14 is filled: test 2 gives a value even before J-10 is read. UNKNOWN blocks: A-01.
+UNKNOWN when: Cannot be UNKNOWN: tests 2 to 4 give a value before J-10 is read. The safe minimum is PROVISIONAL until the J-10 answer to the SC-04 question for S-06 is on F-03. That answer is held before H-01. UNKNOWN blocks: A-01.
 
 **S-18. Vehicle and plant** (multi: tick every test answered yes). Fill order: 10 of 21.
 
-Look at: S-01, S-05, the kit list, and a saved written source from the body named in J-22. "Plant" is defined in Terms. Answer for this role only: in a crew, the role that never drives or operates ticks NONE.
+Look at: S-01, S-05, the kit list, and a saved written source from the body named in J-22. "Plant" is defined in Terms. Answer for this role only: in a crew, the role that never drives or operates ticks NONE. Kind of fact: yours to decide; the two ▲ tests read an outside answer (S-R12).
 
 | Tick | Value | Tick when the answer is yes |
 |---|---|---|
 | `[ ]` | WORKER_VEHICLE | Does this role use the worker's own vehicle to carry kit, or to travel between jobs in paid time? |
 | `[ ]` | BUSINESS_VEHICLE_OR_PLANT | Does this role drive or operate a road vehicle, a trailer or plant that the business supplies? |
-| `[ ]` | HIGHER_LICENCE_CLASS ▲ | Does the J-22 source say any vehicle or plant this role uses needs a licence class or ticket above an ordinary car licence? If you have no source and the vehicle is heavier than a car, tows, or is plant: write UNKNOWN against this test. |
-| `[ ]` | REGULATED_LOAD ▲ | Does the J-22 source say any load this role carries is regulated? If you have no source and the role carries a product with a hazard warning, fuel beyond the vehicle's own tank, gas, waste or animals: write UNKNOWN against this test. |
+| `[ ]` | HIGHER_LICENCE_CLASS ▲ | Does the J-22 source say any vehicle or plant this role uses needs a licence class or ticket above an ordinary car licence? If you have no source: write UNKNOWN against this test where the role's vehicle is anything other than an ordinary car, or tows, or is plant; answer no where it is an ordinary car that tows nothing. |
+| `[ ]` | REGULATED_LOAD ▲ | Does the J-22 source say any load this role carries is regulated? If you have no source, answer from the plan: where it has the role carrying a product ticked under HC-05, fuel beyond the vehicle's own tank, gas, waste or animals, write UNKNOWN against this test; where it names none of these, answer no. |
 | `[ ]` | NONE | Is no value above ticked? |
 
-`[ ]` UNKNOWN against test: ____
+`[ ]` UNKNOWN or OPEN against test: ____
 
 Tie-break: Each of the first two is ticked only if it counts.
 
-UNKNOWN when: See the tests for the two ▲ values. UNKNOWN blocks: A-01, H-01.
+UNKNOWN when: See the tests for the two ▲ values. UNKNOWN blocks: A-01 counting run, H-01.
 
 ### Part 4. Money, exposure, outcomes, skill, market and authority
 
 **S-15. Money on site** (multi: tick every test answered yes). Fill order: 11 of 21.
 
-Look at: How the price is set and paid, and what the worker is handed.
+Look at: How the price is set and paid, and what the worker is handed. Kind of fact: yours to decide (S-R12).
 
 | Tick | Value | Tick when the answer is yes |
 |---|---|---|
-| `[ ]` | PRICE_FIXED_BEFORE | Is the price of any job fixed before the worker arrives (a quote, a menu price, a contract, a scheme price) and not changed by the worker? |
-| `[ ]` | PRICED_ON_SITE | Does the worker scope, quote or change the price of any job on site? |
-| `[ ]` | TAKES_PAYMENT | Does the worker receive payment: cash, a card on a terminal they carry, or a transfer they must confirm? |
-| `[ ]` | CONTROLS_VALUE ▲ | In a week, does the worker hold or spend more than the floor in PS-63 of any of these: parts, stock, materials, a fuel card, disposal or other fees paid for the business, salvage? |
-| `[ ]` | TIME_RECORD_SETS_PRICE | Is the bill or the claim worked out from hours or units that the worker records? |
+| `[ ]` | PRICE_FIXED_BEFORE | Is the whole price of any job fixed before the worker arrives (a quote, a menu price, a contract, a scheme price, a rate for a number of hours fixed at booking) and not changed by the worker? |
+| `[ ]` | PRICED_ON_SITE | Does the worker state, agree or change a price with the client on site, for any job or any extra? A worker who only tells the client or the office that more work is needed is not pricing: unless your plan says the worker states the price, the office does. |
+| `[ ]` | TAKES_PAYMENT | Does the worker receive payment: cash, a card on a terminal they carry, or a transfer they must confirm? Where the plan says how the client pays and does not say the worker takes it, answer no. |
+| `[ ]` | CONTROLS_VALUE ▲ | In a week, does the worker hold or spend more than the floor in PS-63 of any of these: parts, stock, materials, a fuel card, disposal or other fees paid for the business, salvage? Where the plan has the worker carrying, choosing or paying for none of these, answer no. Where it names any of them, the test reads two of your own figures: the price of an average job, and what the worker holds or spends in a week. Until both are in the facts box on F-01, the test is OPEN. |
+| `[ ]` | TIME_RECORD_SETS_PRICE | Is the bill or the claim worked out after the job from hours or units that the worker records? A price, or a number of hours, fixed at booking is not. Where the plan does not say the bill varies with the worker's record, answer no. |
 | `[ ]` | HANDLES_CLIENT_MONEY | Does the worker handle the client's own money, card or account (shopping, bills, banking) as part of the service? |
 
-`[ ]` UNKNOWN against test: ____
+`[ ]` UNKNOWN or OPEN against test: ____
 
 Tie-break: Each value is ticked only if it counts. At least one of the first two must be ticked.
 
-UNKNOWN when: You have not decided how jobs are priced and paid. Decide, then fill. UNKNOWN blocks: H-01.
+UNKNOWN when: Cannot be UNKNOWN. If you have not decided how jobs are priced and paid, the field is OPEN: decide, then fill. UNKNOWN blocks: H-01.
 
 **S-11. Insured exposure** (in parts: fill each line). Fill order: 12 of 21.
 
@@ -265,7 +272,7 @@ Look at: For the list: S-01 and S-10. For the status: the broker's written reply
 
 | Line | How to fill it | Your answer |
 |---|---|---|
-| Exposure list | Write one line, with its highest likely value, for each of these that is true. The thing worked on. The client's property within reach of the work (the premises, the contents). Things held or carried (keys, goods, vehicles, animals, money). People the service is delivered to (injury, an abuse or neglect claim, professional error). Bystanders. Advice or instruction a client relies on. Client information held. The list is written at the first fill and is sent on F-04. | ____ |
+| Exposure list | Write one line for each of these that is true, and "none" for each that is not. Beside each line write its highest likely value: the most one claim on that line could be for, taken as the replacement value of the thing, or the word "injury" for a line about people. A value is your own estimate and is PROVISIONAL until the broker replies. A line with no value yet is OPEN on its value only: the line is still written and sent. The thing worked on (where that is the premises, write it here and not again on the next line). The client's property within reach of the work (the premises, the contents). Things held or carried (keys, goods, vehicles, animals, money). People the service is delivered to (injury, an abuse or neglect claim, professional error). Bystanders, including people who use the thing worked on after the job. Advice or instruction a client relies on. Client information held. Acts done on a person's say-so (opening, releasing or handing over for someone with no right to ask). The list is written at the first fill and is sent on F-04. | ____ |
 | Status | Ask in order. The first yes fixes the value. 1. Is there no written reply from the broker yet? UNKNOWN. 2. Is any line excluded or above its limit, with none of the three decisions in A-02.7 yet recorded for it? ABOVE_COVER ▲. 3. Is the exposure list empty? NONE. 4. Otherwise WITHIN_COVER. | ____ |
 
 Tie-break: The status is never guessed from the list. Only the broker's written reply sets it.
@@ -279,29 +286,29 @@ Look at: S-01, S-09, S-10, the S-11 exposure list, S-14 and S-18. Each test read
 | Tick | Value | Tick when the answer is yes |
 |---|---|---|
 | `[ ]` | FIXABLE | Is the work done on a thing or a place, and not to a person? |
-| `[ ]` | NOT_REDOABLE | Is any of these true? The service is a service to a person. S-10 includes ENTRY_OBSERVED, ENTRY_UNOBSERVED or CUSTODY. The job is tied to a date that cannot move. |
-| `[ ]` | SERIOUS_PROPERTY_OR_ENVIRONMENT | Is any of these true? A line on the S-11 exposure list has a highest likely value above the line in PS-62. S-14 includes HC-06, HC-17 or HC-21. S-18 includes HIGHER_LICENCE_CLASS or REGULATED_LOAD. |
+| `[ ]` | NOT_REDOABLE | Is any of these true? The service is a service to a person. S-10 includes ENTRY_OBSERVED, ENTRY_UNOBSERVED or CUSTODY (a loss inside a building, or to a thing in the worker's charge, is not put right by doing the job again, even where the job itself can be re-done). The job is tied to a date set by someone else that cannot move (an event, a deadline). Urgent attendance is CALL_OUT on S-04, not this. |
+| `[ ]` | SERIOUS_PROPERTY_OR_ENVIRONMENT | Is any of these true? A line on the S-11 exposure list has a highest likely value above the line in PS-62. S-14 includes HC-06, HC-17 or HC-21. S-18 includes HIGHER_LICENCE_CLASS or REGULATED_LOAD. A line valued as "injury" is not read by the first of these: HARM_TO_PERSON covers it. Where any other line on the exposure list holds no value yet, the first of these is OPEN. |
 | `[ ]` | HARM_TO_PERSON ▲ | Is either of these true? The service is a service to a person. S-14 includes any of HC-03, HC-04, HC-05, HC-06, HC-07, HC-08, HC-13, HC-17, HC-18, HC-19 or HC-20. |
-| `[ ]` | MISSED_VISIT_HARMS | Is the service a service to a person, and does the task list include help with eating, drinking, medicines, washing, toileting or moving about, or supervision for the person's safety? |
+| `[ ]` | MISSED_VISIT_HARMS | Are all three true? The service is a service to a person. The task list includes help with eating, drinking, medicines, washing, toileting or moving about, or supervision for the person's safety. The person would be without that help if the worker did not arrive: a person who is with their own adult until the worker takes over is not without it. |
 
-`[ ]` UNKNOWN against test: ____
+`[ ]` UNKNOWN or OPEN against test: ____
 
 Tie-break: No tie can arise: each test is a lookup of other answers.
 
-UNKNOWN when: An answer the test reads is UNKNOWN. Write UNKNOWN against that test. UNKNOWN blocks: F-04.
+UNKNOWN when: An answer the test reads is UNKNOWN or OPEN. Write the same mark against that test, unless another part of the test is already yes. Where one part is UNKNOWN and another is OPEN, write UNKNOWN. UNKNOWN blocks: F-04.
 
 **S-08. Worker skill and credential** (in parts: fill each line). Fill order: 14 of 21.
 
-Look at: For skill: the answers of two practitioners to these two questions. "How many weeks before a person who has never done this work does a full job alone to the standard?" "Can it be taught on the job, or must the person already know a subject or a craft?" For credential: a saved written source from the body named in J-04, and from J-21 if S-03 includes FUNDED.
+Look at: For skill: the answers of two practitioners to these two questions. "How many weeks before a person who has never done this work does a full job alone to the standard?" "Can it be taught on the job, or must the person already know a subject or a craft?" Until you have asked them, answer both questions yourself from what you know of the role, and mark the line PROVISIONAL (yours to find out, S-R12). Read "a couple" as two and "a few" as three. A plan that says the person must already be qualified, trade-trained or experienced answers the second question yes, and so does a plan that calls the people who do the role qualified. A licence is the credential line, not this one. A note about how many such people there are is S-16, not this. For credential (an outside answer): a saved written source from the body named in J-04, and from J-21 if S-03 includes FUNDED.
 
 | Line | How to fill it | Your answer |
 |---|---|---|
-| Skill | Ask in order. The first yes fixes the value. 1. Does either practitioner say the person must already know the subject or craft, or give a time longer than the long limit in PS-04? EXPERIENCE_REQUIRED. 2. Does either give a time longer than the short limit in PS-04? TRAIN_LONG. 3. Otherwise TRAIN_SHORT. | ____ |
+| Skill | Ask in order. The first yes fixes the value. 1. Does any answer say the person must already know the subject or craft, or give a time longer than the long limit in PS-04? EXPERIENCE_REQUIRED. 2. Does any answer give a time longer than the short limit in PS-04? TRAIN_LONG. 3. Is a time in hand, at or under the short limit? TRAIN_SHORT. 4. Otherwise the line is OPEN: no time is in hand. Compare times in weeks. The short limit is its week figure, unless its job count takes longer than that at the jobs per week on S-05. Where the shifts per week are not yet written, use the week figure. | ____ |
 | Credential | Ask in order. The first yes fixes the value. 1. Do you lack a saved written source? UNKNOWN. 2. Does the source say the law requires a credential and that grades exist, with lower grades supervised? CREDENTIAL_GRADED ▲. 3. Does the source say the law or the scheme requires a licence, registration, ticket or qualification before a person does the work? CREDENTIAL. 4. Otherwise NO_CREDENTIAL. | ____ |
 
 Tie-break: Short mandatory training that any new person completes after hire is not a credential. It goes on F-10 (H-05.10). A vehicle licence class or load ticket is recorded on S-18, not here.
 
-UNKNOWN when: Skill: you have not asked two practitioners. Credential: see test 1. UNKNOWN blocks: L-0 step 3, H-01.
+UNKNOWN when: Skill: cannot be UNKNOWN. It is PROVISIONAL until two practitioners have answered: confirm it before L-0 step 3. Credential: see test 1. UNKNOWN blocks: L-0 step 3, H-01.
 
 **S-13. Who can judge the result, and when** (multi: tick every test answered yes). Fill order: 15 of 21.
 
@@ -309,55 +316,59 @@ Look at: The done list, or S-01 if the done list is not yet written. S-08. The J
 
 | Tick | Value | Tick when the answer is yes |
 |---|---|---|
-| `[ ]` | CLIENT_AT_ONCE | Can the client, or an adult acting for them, check every done-list item with their own senses inside the window in PS-32 after the job ends? |
-| `[ ]` | CLIENT_LATER | Is there a result the client pays for that cannot be seen until later than the window in PS-32 (the thing treated stays fixed, holds, grows or stays away)? |
-| `[ ]` | QUALIFIED_ONLY ▲ | Is any of these true? S-08 credential is CREDENTIAL or CREDENTIAL_GRADED. A law requires a certificate or a lodged record for each job (J-03, J-04). A done-list item cannot be checked without tools, access or training the client lacks, and a fault in it could injure someone or damage property. |
+| `[ ]` | CLIENT_AT_ONCE | Can the client, or an adult acting for them, check every done-list item inside the window in PS-32 after the job ends: with their own senses, or from photos, readings or a note you hand over that a person with no training can read? For a service to a person, the person's own account and what the client finds on return count. |
+| `[ ]` | CLIENT_LATER | Is the result the client pays for a state that has to last or develop after the job (the thing treated stays fixed, holds, grows, stays clear or stays away), so that it cannot be seen until later than the window in PS-32? A plan that gives the time as days or longer is later than the window. Do not tick this for a job that is complete when the worker leaves, even where a fault would only show later: that is a defect, and R-09 covers it. |
+| `[ ]` | QUALIFIED_ONLY ▲ | Is any of these true? S-08 credential is CREDENTIAL or CREDENTIAL_GRADED. A law requires a certificate or a lodged record for each job (J-03, J-04). A done-list item is one the client can never check for themselves, at once or later, even with the photos, readings or note you hand over, because reading them takes training the client lacks. |
 | `[ ]` | THIRD_PARTY | Does a contract, a scheme or a regulator audit, inspect or review the work (J-21, or a term of the contract)? |
 | `[ ]` | OVER_TIME | Is the service a service to a person whose purpose is a change in that person over many sessions (learning, health, independence), which no single session shows? |
 
-`[ ]` UNKNOWN against test: ____
+`[ ]` UNKNOWN or OPEN against test: ____
 
 Tie-break: At least one value must be ticked. If none is, the done list is not yet checkable: rewrite it (F-05 part 2).
 
-UNKNOWN when: S-08 credential is UNKNOWN, or S-03 includes FUNDED and J-21 is unread. Write UNKNOWN against that test. UNKNOWN blocks: H-06, Stage F.
+UNKNOWN when: S-08 credential is UNKNOWN and the third part of the QUALIFIED_ONLY test is no: write UNKNOWN against QUALIFIED_ONLY. Where the third part is yes, tick QUALIFIED_ONLY whatever S-08 says. S-03 includes FUNDED and J-21 is unread: write UNKNOWN against THIRD_PARTY. UNKNOWN blocks: H-06, Stage F.
 
 **S-16. Labour supply** (one value: ask in order, the first yes fixes it). Fill order: 16 of 21.
 
-Look at: Two facts, written on the sheet. (1) The number of competing job ads for this role, counted as PS-59 says. (2) The answers of two practitioners to: "How many days did your last job search take?"
+Look at: Your own count of competing job ads for this role, made as PS-59 says: it takes one sitting. If you have asked two practitioners, their answers to: "How many days did your last job search take?" Until the ads are counted: what you know of how hard people for this role are to find. Kind of fact: yours to find out (S-R12).
 
 | # | Ask | If yes, the value is | First yes |
 |---|---|---|---|
-| 1 | Is either fact missing? | UNKNOWN | `[ ]` |
-| 2 | Is the ad count at or above the line in PS-59? | SCARCE ▲ | `[ ]` |
-| 3 | Did both practitioners find their last job inside the days in PS-59? | SCARCE ▲ | `[ ]` |
-| 4 | Otherwise. | PLENTIFUL | `[ ]` |
+| 1 | Have you counted the ads as PS-59 says, and is the count at or above its line? | SCARCE ▲ | `[ ]` |
+| 2 | Have you asked two practitioners, and did both find their last job inside the days in PS-59? | SCARCE ▲ | `[ ]` |
+| 3 | Have you counted the ads? (The count is below the line.) | PLENTIFUL | `[ ]` |
+| 4 | With no count yet: do your notes say that people for this role are scarce, few, in short supply or hard to find? | SCARCE ▲, marked PROVISIONAL | `[ ]` |
+| 5 | With no count yet: do your notes say anything else about supply (plenty, easy, fairly easy, in between)? | PLENTIFUL, marked PROVISIONAL | `[ ]` |
+| 6 | Otherwise: no count and no note. | OPEN: count the ads | `[ ]` |
 
 Value: ____
 
-Tie-break: The two lines in PS-59 decide. No other impression counts.
+Tie-break: Once the ads are counted, the two lines in PS-59 decide and no impression counts. Before that, your own estimate stands, marked PROVISIONAL. Who the estimate is about: where S-08 skill is EXPERIENCE_REQUIRED, or S-08 credential is CREDENTIAL or CREDENTIAL_GRADED, or either S-08 line is UNKNOWN or OPEN, it is about people who already do this work; otherwise it is about applicants of any background. Where your notes say one thing about applicants in general and another about people who already do the work, read only the one this rule points to.
 
-UNKNOWN when: See test 1. UNKNOWN blocks: H-01.
+UNKNOWN when: Cannot be UNKNOWN: you can count the ads yourself in one sitting. A PROVISIONAL value is confirmed by the count before H-01. UNKNOWN blocks: H-01.
 
 **S-17. How good people in this role normally work** (one value: ask in order, the first yes fixes it). Fill order: 17 of 21.
 
-Look at: The same two practitioners and the same counted ads as S-16.
+Look at: The ads counted for S-16: how many offer employment, and how many ask for a business number. If you have asked two practitioners, how each of them works. Until the ads are counted: what you know of how people who do this role well are engaged. Kind of fact: yours to find out (S-R12).
 
 | # | Ask | If yes, the value is | First yes |
 |---|---|---|---|
-| 1 | Have you not asked two practitioners or not counted the ads? | UNKNOWN | `[ ]` |
-| 2 | Do both practitioners run their own insured business with more than one client, and does no counted ad offer employment? | OWN_BUSINESS | `[ ]` |
-| 3 | Does either practitioner run their own business, or does any counted ad ask for a business number? | MIXED | `[ ]` |
-| 4 | Otherwise. | AS_EMPLOYEES | `[ ]` |
+| 1 | Have you asked two practitioners and counted the ads, and do both practitioners run their own insured business with more than one client, and does no counted ad offer employment? | OWN_BUSINESS | `[ ]` |
+| 2 | Have you asked a practitioner or counted the ads, and does a practitioner you asked run their own business, or does any counted ad ask for a business number? | MIXED | `[ ]` |
+| 3 | Have you asked two practitioners and counted the ads? (Neither test above is yes.) | AS_EMPLOYEES | `[ ]` |
+| 4 | With neither done yet: do your notes say that most, or nearly all, of the people who do this role work for themselves (their own business number, their own clients, or as independent providers through a booking platform)? | OWN_BUSINESS, marked PROVISIONAL | `[ ]` |
+| 5 | With neither done yet: do your notes say that some, many or a good share of them work for themselves? | MIXED, marked PROVISIONAL | `[ ]` |
+| 6 | Otherwise: your notes say most are employees, or say nothing on it. | AS_EMPLOYEES, marked PROVISIONAL | `[ ]` |
 
 Value: ____
 
-Tie-break: The ads and the two practitioners decide. A general impression of the trade does not.
+Tie-break: Once the ads are counted or two practitioners asked, they decide and a general impression does not. Before that, what you know stands, marked PROVISIONAL. AS_EMPLOYEES is the safe provisional value: it keeps the subcontract lane shut until the count is done. A note about how people who do this role work in other places counts as a note, until your own area's ads are counted.
 
-UNKNOWN when: See test 1. UNKNOWN blocks: Stage C.
+UNKNOWN when: Cannot be UNKNOWN. A PROVISIONAL value is confirmed by the ad count, and by two practitioners where you can reach them, before F-06 is signed. UNKNOWN blocks: Stage C.
 
 **S-19. What the client buys** (multi: tick every test answered yes). Fill order: 18 of 21.
 
-Look at: Your bookings, or your plan if you have none. S-12. A recurring client has, or holds, more than one booking. A one-off client books once and holds no further booking.
+Look at: Your bookings, or your plan if you have none. S-12. A recurring client holds a future booking when a job is done: a standing booking, a contract for further visits, or a next visit already booked. A client your plan calls regular is recurring. A one-off client holds no further booking: a client who may come back, whom you remind, or who is owed a return visit under the tell-us promise, is one-off until they book again. Kind of fact: yours to decide (S-R12).
 
 | Tick | Value | Tick when the answer is yes |
 |---|---|---|
@@ -365,11 +376,11 @@ Look at: Your bookings, or your plan if you have none. S-12. A recurring client 
 | `[ ]` | THE_PERSON ▲ | Do recurring clients count, and is either of these true? The service is a service to a person. The client picks a named worker when booking. |
 | `[ ]` | THE_BUSINESS | Do recurring clients count, and is THE_PERSON not ticked? |
 
-`[ ]` UNKNOWN against test: ____
+`[ ]` UNKNOWN or OPEN against test: ____
 
 Tie-break: THE_PERSON and THE_BUSINESS are never both ticked. ONE_OFF may be ticked beside either. Each O-11 rule applies to the clients its value describes.
 
-UNKNOWN when: You have no bookings and no plan that says whether clients repeat. UNKNOWN blocks: Stage E.
+UNKNOWN when: Cannot be UNKNOWN. With no bookings and no plan that says whether clients repeat, the field is OPEN: decide what you will sell. UNKNOWN blocks: Stage E.
 
 **S-07. Business authority** (one value: ask in order, the first yes fixes it). Fill order: 19 of 21.
 
@@ -409,39 +420,43 @@ UNKNOWN when: See test 1. UNKNOWN blocks: A-01 counting run, H-01.
 
 **S-21. Who on your side can judge the work** (one value: ask in order, the first yes fixes it). Fill order: 21 of 21.
 
-Look at: The business as it is today, plus S-08, S-09 and S-13. Fill this field last. Fill it again whenever the team changes.
+Look at: The business as it is today (your payroll and your signed F-13 forms: yours to decide), plus S-08, S-09 and S-13. Fill this field last. Fill it again whenever the team changes.
 
 | # | Ask | If yes, the value is | First yes |
 |---|---|---|---|
-| 1 | Is S-08, S-09 or S-13 still UNKNOWN on any test this field reads? | UNKNOWN | `[ ]` |
-| 2 | Is there a worker on your payroll today who was hired by the lead route (H-06.18) or holds the lead step on P-15 for this role, and who holds any credential the role requires? | LEAD | `[ ]` |
-| 3 | Is an outside practitioner engaged for this role under a signed F-13? | BOUGHT_IN | `[ ]` |
-| 4 | Are all of these true? S-08 credential is NO_CREDENTIAL. S-08 skill is TRAIN_SHORT or TRAIN_LONG. S-13 includes neither QUALIFIED_ONLY nor OVER_TIME. The highest S-09 level is NONE or INCIDENTAL. | OWNER | `[ ]` |
-| 5 | Otherwise. | NOBODY ▲ | `[ ]` |
+| 1 | Is there a worker on your payroll today who was hired by the lead route (H-06.18) or holds the lead step on P-15 for this role, and who holds any credential the role requires? | LEAD | `[ ]` |
+| 2 | Is an outside practitioner engaged for this role under a signed F-13? | BOUGHT_IN | `[ ]` |
+| 3 | Is any of these true already, whatever else is still UNKNOWN or OPEN? The highest S-09 level is CORE_OBSERVED or CORE_ALONE. S-13 includes QUALIFIED_ONLY or OVER_TIME. S-08 skill is EXPERIENCE_REQUIRED. S-08 credential is CREDENTIAL or CREDENTIAL_GRADED. | NOBODY ▲ | `[ ]` |
+| 4 | Is either line of S-08, or the QUALIFIED_ONLY test of S-13, still UNKNOWN or OPEN? | UNKNOWN: write "OWNER or NOBODY, waits on" and the field | `[ ]` |
+| 5 | Otherwise: S-08 credential is NO_CREDENTIAL, S-08 skill is TRAIN_SHORT or TRAIN_LONG, S-13 includes neither QUALIFIED_ONLY nor OVER_TIME, and the highest S-09 level is NONE or INCIDENTAL. | OWNER | `[ ]` |
 
 Value: ____
 
-Tie-break: NOBODY is a found value, not a guess. It sends you to L-0 step 3.
+Tie-break: NOBODY is a found value, not a guess. It sends you to L-0 step 3. Where test 3 rests on a PROVISIONAL S-08 skill, NOBODY is PROVISIONAL too. The tests were put in this order in the retest round, so that a sheet whose answer is already settled is not held at UNKNOWN by a lookup that cannot change it.
 
-UNKNOWN when: See test 1. UNKNOWN blocks: H-01.
+UNKNOWN when: See test 4. UNKNOWN blocks: H-01.
 
 Notes (any field where every question was answered, nothing fitted, and you took ▲ under rule 5; say why): ____
 
 Fields still UNKNOWN, and the SC-04 question sent for each: ____
 
+Tests marked OPEN, and the fact each waits for: ____
+
+Values marked PROVISIONAL, and the check that confirms each: ____
+
 ### Part 5. What the sheet produces
 
-Fill each line as soon as the answers it reads hold no UNKNOWN. Read each rule in the core and write the result. Two people filling this from the same Parts 1 to 4 must get the same eight answers.
+Fill every line at the first fill. Read each rule in the core and write the result. Where a condition reads a test that is UNKNOWN or OPEN, work it out with that test read as not ticked and write "waits on" and the field beside the result (S-R15). Two people filling this from the same Parts 1 to 4 must get the same eight answers.
 
 | Output | Read these answers | How to work it out | Result |
 |---|---|---|---|
-| Engagement lane and type | S-03, S-04, S-08, S-16, S-17 | E-02 Part 1: write the ID of the first row that matches, or "none". Then, unless E-02.1 matched, E-02 Part 2: write the ID of the first row that matches. Record the facts on F-06. | Lane: E-02.__ Subcontract lane open: `[ ]` yes `[ ]` no. Type: E-02.__ Engage as: ____ |
+| Engagement lane and type | S-03, S-04, S-08, S-16, S-17 | E-02 Part 1: write the ID of the first row that matches, or "none". Then, unless E-02.1 matched, E-02 Part 2: write the ID of the first row that matches, reading every row from S-04, S-05, S-08 and S-16 as written. Record the facts on F-06. | Lane: E-02.__ Subcontract lane open: `[ ]` yes `[ ]` no. Type: E-02.__ Engage as: ____ |
 | Hiring path | S-16 | Copy S-16. | `[ ]` PLENTIFUL `[ ]` SCARCE |
-| Check set | S-03, S-08, S-09, S-10, S-15, S-18 | Tick each check whose condition is true. Always: `[x]` right to work (J-17), `[x]` history confirmation. `[ ]` Credential on the public register: S-08 credential is CREDENTIAL or CREDENTIAL_GRADED. `[ ]` Clearance, for each S-09 group at INCIDENTAL or above (for INCIDENTAL: until J-05 says none is needed). `[ ]` Criminal history check: S-10 includes ENTRY_UNOBSERVED, HOLDS_ACCESS or CUSTODY; or S-15 includes TAKES_PAYMENT, CONTROLS_VALUE or HANDLES_CLIENT_MONEY; or the highest S-09 level is INCIDENTAL and no clearance covers it. Not ticked if a clearance already includes it. `[ ]` Driving licence sighted, and driving record where J-22 allows: this role drives a business vehicle. `[ ]` Higher licence or load ticket on the register: S-18 includes HIGHER_LICENCE_CLASS or REGULATED_LOAD. `[ ]` Scheme or client screening: S-03 includes BUSINESS or FUNDED and it is required. | Checks ticked: ____ |
+| Check set | S-03, S-08, S-09, S-10, S-15, S-18 | Tick each check whose condition is true. Always: `[x]` right to work (J-17), `[x]` history confirmation. `[ ]` Credential on the public register: S-08 credential is CREDENTIAL or CREDENTIAL_GRADED. `[ ]` Clearance, for each S-09 group at INCIDENTAL or above (for INCIDENTAL: until J-05 says none is needed). `[ ]` Criminal history check: S-10 includes ENTRY_UNOBSERVED, HOLDS_ACCESS or CUSTODY; or S-15 includes TAKES_PAYMENT, CONTROLS_VALUE or HANDLES_CLIENT_MONEY; or, once J-05 is on F-03, the highest S-09 level is INCIDENTAL and J-05 requires no clearance for the role (before that, write "waits on J-05"). GROUNDS_UNOBSERVED alone does not tick it. Not ticked if a clearance already includes it. `[ ]` Driving licence sighted, and driving record where J-22 allows: this role drives a business vehicle. `[ ]` Higher licence or load ticket on the register: S-18 includes HIGHER_LICENCE_CLASS or REGULATED_LOAD. `[ ]` Scheme or client screening: S-03 includes BUSINESS or FUNDED and it is required. | Checks ticked: ____ |
 | Trial parts and who scores them | S-08, S-09, S-11, S-13, S-14, S-18, S-21 | Read H-06.1 to H-06.5. Write every row that matches. If H-06.1 matches, stop: go to L-0 step 3. Otherwise list the parts in this order: STAGED, SIMULATED, LIVE, AUDITED START. | Rows: H-06.__ Parts: ____ Scored by: ____ |
-| Crew rule | S-06, S-08, S-10, S-14 | Read O-08.1 to O-08.9. Write every ID that applies. | O-08.__ Rostered as: ____ |
+| Crew rule | S-06, S-08, S-10, S-14 | Read O-08.1 to O-08.10. Write every ID that applies. | O-08.__ Rostered as: ____ |
 | Quality stack | S-03, S-09, S-12, S-13 | Read O-09.1 to O-09.7 and O-09.12. Write every ID that applies. | O-09.__ |
-| Cover plan | S-04, S-06, S-08, S-12, S-19 | Write the O-06 row for your rung on the size ladder. Add each that is true. The safe minimum is a CREW: "spare person for: [role that must be present]" (O-06.11). S-08 credential is CREDENTIAL_GRADED: "lower grades count as zero". S-04 includes CALL_OUT: "measure is response time". S-12 includes MISSED_VISIT_HARMS: "O-06.9 order; target PS-64". S-19 includes THE_PERSON: "back-up the client has met (O-06.10)". Then read table CT for your numbers. | O-06.__ Notes: ____ Chance a day runs short: ____ Target: ____ Named fallback: ____ |
+| Cover plan | S-04, S-06, S-08, S-12, S-19 | Write the O-06 row for your rung on the size ladder. Add each that is true. The safe minimum is a CREW: "spare person for: [role that must be present, or the crew where none is named]" (O-06.11). S-08 credential is CREDENTIAL_GRADED: "lower grades count as zero". S-04 includes CALL_OUT: "measure is response time". S-12 includes MISSED_VISIT_HARMS: "O-06.9 order; target PS-64". S-19 includes THE_PERSON: "back-up the client has met (O-06.10)". Then read table CT for your numbers. | O-06.__ Notes: ____ Chance a day runs short: ____ Target: ____ Named fallback: ____ |
 | Consistency rule | S-19 | THE_BUSINESS: O-11.1. THE_PERSON: O-11.2, O-11.5 and O-11.6. ONE_OFF: O-11.3. Write each that is ticked. | O-11.__ |
 
 **What else this sheet switches on.** Tick each line whose condition is true.
@@ -449,7 +464,7 @@ Fill each line as soon as the answers it reads hold no UNKNOWN. Read each rule i
 | Tick | Item | Condition |
 |---|---|---|
 | `[ ]` | A-02.3 nominee | S-07 is LICENCE_WITH_NOMINEE |
-| `[ ]` | A-02.4 scope and ceiling | S-07 is not NONE |
+| `[ ]` | A-02.4 scope and ceiling | S-07 is THRESHOLD, LICENCE, LICENCE_WITH_NOMINEE or REGISTRATION (waits while S-07 is UNKNOWN) |
 | `[ ]` | A-02.10 site controller's permission | S-03 includes THIRD_PARTY_SITE |
 | `[ ]` | A-02.11 lawful client requests (J-24) | S-19 includes THE_PERSON, or the highest S-09 level is CORE_OBSERVED or CORE_ALONE |
 | `[ ]` | A-02.12 reporting map (J-16) | The highest S-09 level is CORE_OBSERVED or CORE_ALONE |
@@ -460,6 +475,14 @@ Fill each line as soon as the answers it reads hold no UNKNOWN. Read each rule i
 | `[ ]` | P-02 sections 10 and 11 | Section 10: always. Section 11: S-19 includes THE_PERSON, or the highest S-09 level is CORE_OBSERVED or CORE_ALONE |
 | `[ ]` | Stop rule on P-01 | S-04 includes WEATHER_STOPPED, or S-14 includes HC-09 |
 | `[ ]` | Lone-worker routine on P-03 | The crew sold is one |
+| `[ ]` | One-person control for a hazard (O-08.10), and the SC-04 question for S-06 | S-14 includes HC-03, HC-04, HC-06, HC-11, HC-17, HC-18 or HC-19, and the safe minimum on S-06 is SOLO |
+| `[ ]` | Hours and pattern rules: O-01.1 run; O-01.2 fixed shifts; O-01.3 on-call roster; O-01.4 low season | In turn: S-04 includes FIXED_RECURRING; BOOKED; CALL_OUT; SEASONAL |
+| `[ ]` | Form of the client promise: write each of C-03 (a) to (d), C-04, C-07, C-09 and C-11 whose condition in the core is true | S-03, S-09, S-10, S-12, S-13, S-19 |
+| `[ ]` | Money rules: write each of O-12.1 to O-12.6 whose condition is true | S-15 |
+| `[ ]` | On-call number staffed through those hours (O-14.3) | S-14 includes HC-11, or S-04 includes CALL_OUT |
+| `[ ]` | First on-call person engaged before any call is taken (H-00.11) | S-04 includes CALL_OUT |
+| `[ ]` | Risk rows: write each R row in Stage G whose "When" column is true | The fields that row names |
+| `[ ]` | Rung on the size ladder | Head count today (L-0 with no field worker) |
 | `[ ]` | Backlog items now due | F-24: S-10 includes HOLDS_ACCESS or CUSTODY. F-25 and P-12: S-18 is not NONE. F-27: S-13 includes CLIENT_LATER or QUALIFIED_ONLY. P-14: S-10 includes HOLDS_ACCESS, or the highest S-09 level is not NONE. SC-13: C-07 applies. |
 
 ---
@@ -475,7 +498,7 @@ Fill each line as soon as the answers it reads hold no UNKNOWN. Read each rule i
 
 Role or crew (S-01 of each role): ____ Date: ____
 
-This run is: `[ ]` rough: S-20 is UNKNOWN, using the going local rate. `[ ]` rough: S-20 is TWO_PLAUSIBLE, using the dearer of the two. `[ ]` the counting run: S-20 is FOUND or NONE_APPLIES. Only the counting run lets a price be printed.
+This run is: `[ ]` rough: S-20 is UNKNOWN, using the going local rate. A rough run needs only the S-05 numbers, S-06 and a price; lines that wait on another field are marked "waits on". `[ ]` rough: S-20 is TWO_PLAUSIBLE, using the dearer of the two. `[ ]` the counting run: S-20 is FOUND or NONE_APPLIES. Only the counting run lets a price be printed.
 
 The test is worked for one rostered week, for the whole crew sold (S-06). A crew with more than one role has one test (A-01.5).
 
@@ -483,7 +506,7 @@ The test is worked for one rostered week, for the whole crew sold (S-06). A crew
 
 | Line | Item | Where it comes from | Value |
 |---|---|---|---|
-| 1 | Rostered job slots in the week, for the crew | S-05: jobs per shift × shifts per week | ____ |
+| 1 | Rostered job slots in the week, for the crew. For CALL_OUT work: the lower end of the S-05 range × the on-call shifts in the week, with line 2 left at 1. | S-05: jobs per shift × shifts per week | ____ |
 | 2 | Planned fill | `[PS-53: ____]`, or your own average once you hold `[PS-65: ____]` of real bookings | ____ |
 | 3 | Jobs in the week: line 1 × line 2 | | ____ |
 | 4 | Price per job before GST. Treat the business as registered for GST from day one. A contract price for a period: divide by the weeks in the period, enter the weekly figure on line 5 and leave lines 1 to 4 blank. A price set by a funder: the scheme price for the unit `[J-21: ____]`, counting only what `[J-26: ____]` lets you bill. Leave out materials passed on at cost. | Your price, less GST at `[DV-07: ____]` | ____ |
@@ -561,7 +584,7 @@ First tick "Applies" for each row whose condition is true on F-01. Rows A-02.1 t
 | A-02.1 | Always | `[x]` | Which workplace law system covers this business, given its structure and place? (J-01) | ____ | ____ | Answered in writing. If it is not the national system, stop and get advice. | `[ ]` | ____ |
 | A-02.2 | Always | `[x]` | Does the business need a licence, registration or approval to sell this work? (J-03, J-21) | ____ | ____ | Held. Or the work is designed out and listed on F-05 part 5. Then set S-07 on F-01. | `[ ]` | ____ |
 | A-02.3 | S-07 is LICENCE_WITH_NOMINEE | `[ ]` | Must a named qualified person stand behind that licence? Can a non-practising owner hold it? How may the nominee be engaged? (J-03) | ____ | ____ | A nominee is engaged, or has signed to start on a stated date. A second qualified person is identified. Name: ____ Start date: ____ Second: ____ Cost on F-02 line 16: `[ ]` | `[ ]` | ____ |
-| A-02.4 | S-07 is not NONE | `[ ]` | What scope and job-value ceiling does the licence or the law set? (J-03, J-14) | ____ | ____ | Ceiling and excluded tasks written on F-05 part 5. | `[ ]` | ____ |
+| A-02.4 | S-07 is THRESHOLD, LICENCE, LICENCE_WITH_NOMINEE or REGISTRATION (waits while S-07 is UNKNOWN) | `[ ]` | What scope and job-value ceiling does the licence or the law set? (J-03, J-14) | ____ | ____ | Ceiling and excluded tasks written on F-05 part 5. | `[ ]` | ____ |
 | A-02.5 | Always | `[x]` | Does placing workers under a client's direction, or this service at this kind of site, need a labour hire licence? (J-06) | ____ | ____ | Licence held, or that work declined. | `[ ]` | ____ |
 | A-02.6 | Always | `[x]` | Which environmental, council or local rules apply: discharge, waste, noise, animals, parking, permits? (J-13) | ____ | ____ | Each rule has a control on P-03, and any permit is held. | `[ ]` | ____ |
 | A-02.7 | Always | `[x]` | Is insurance obtainable for this service, and what does it exclude? | ____ | F-04, dated ____ | The broker has answered every F-04 question in writing, and each line above cover has one of the three decisions on F-04. Then set the S-11 status on F-01. | `[ ]` | ____ |
@@ -799,17 +822,19 @@ Two steps. In each, read the E-02 table in the core from the top and tick the fi
 |---|---|---|---|---|
 | `[ ]` | E-02.1 | S-08 credential is CREDENTIAL_GRADED and the person holds a trainee or apprentice grade | Apprentice or trainee on a registered training contract. Never casual. Stop here: no Step 2. | ____ |
 | `[ ]` | E-02.2 | S-03 includes DIRECTED_BY_CLIENT; or S-03 includes FUNDED and `[J-21]` says you must control the worker; or S-03 includes FUNDED and J-21 has not been read | Employee. No subcontract lane. Go to Step 2. | ____ |
-| `[ ]` | E-02.3 | S-17 is OWN_BUSINESS or MIXED | The subcontract lane is open. It is used only for a named supplier that passes every row of Part B. For everyone else, and until a supplier passes, go to Step 2. | ____ |
+| `[ ]` | E-02.3 | S-17 is OWN_BUSINESS or MIXED | The subcontract lane is open. It is used only for a named supplier that passes every row of Part B. For everyone else, and until a supplier passes, go to Step 2. Where S-17 is OWN_BUSINESS, look for a supplier before writing a job ad. | ____ |
 | `[ ]` | None of these | | Employee. Go to Step 2. | |
 
 **Step 2. The type of employment.**
 
+Every row is read from F-01. A row whose condition reads a test that is UNKNOWN or OPEN waits: read on, tick the row reached and write what it waits on.
+
 | Tick | Row | When | Engage as | The facts that make this row match |
 |---|---|---|---|---|
-| `[ ]` | E-02.4 | S-04 includes FIXED_RECURRING, or the role works fixed shifts under O-01.2, and you expect the person to attend | Permanent part-time or full-time. Where the work stops for set weeks each year: permanent on a pattern that names the working weeks, where `[J-25: ____]` allows it. Until J-25 is read, get advice before the offer. | ____ |
+| `[ ]` | E-02.4 | S-04 includes FIXED_RECURRING (the person is given a run) or CALL_OUT (the person is given a place on the on-call roster) | Permanent part-time or full-time. Where E-02.5's condition is also true, add its vehicle and tools. Where only some of the role's work is a run, and the rest meets the third case of E-02.6, the run is offered as permanent hours and the rest under E-02.6: record both. Where the work stops for set weeks each year: permanent on a pattern that names the working weeks, where `[J-25: ____]` allows it. Until J-25 is read, get advice before the offer. | ____ |
 | `[ ]` | E-02.5 | S-16 is SCARCE and S-08 skill is EXPERIENCE_REQUIRED | Permanent, with the vehicle and tools the market expects | ____ |
-| `[ ]` | E-02.6 | Bench, cover, seasonal peak or truly irregular work, and the person is free to decline any shift with no consequence | Casual | ____ |
-| `[ ]` | E-02.7 | Anything else | Employee, type by the hours actually offered | ____ |
+| `[ ]` | E-02.6 | Any of three cases. The offer is for the bench or for cover. The offer is for a seasonal peak. S-04 includes neither FIXED_RECURRING nor CALL_OUT, and S-05 shows one job per worker per shift. | Casual. The person is free to decline any shift with no consequence. | ____ |
+| `[ ]` | E-02.7 | Anything else. This is the row for BOOKED work that is slotted into shifts. | Permanent part-time or full-time, at the shifts guaranteed under O-01.2 and W-02, and never for fewer hours than `[PS-03: ____]`. Hours above the guarantee are extra hours the person may decline. | ____ |
 
 The paid trial is its own casual engagement for every employee lane except E-02.1 (H-06.15). `[ ]` `[S-20]` and `[DV-05: ____]` allow a casual engagement of the trial's length for this classification.
 
@@ -1758,7 +1783,7 @@ Closed by: ____ Date: ____
 |---|---|
 | **ID and name** | SC-01 Job ad |
 | **Who fills it in** | The owner, from F-01, F-05, F-06 and F-12 |
-| **When** | H-01. Posted when the person to be hired has `[PS-03: ____]` of booked paid work waiting, counted as H-00.1 says, or at the lead time in `[PS-65: ____]` before a contract starts. Only after the F-03 hard block is ticked, F-06 Part A is done, S-20 is FOUND or NONE_APPLIES, and every current worker has been asked for a referral (H-00.2). |
+| **When** | H-01. Posted when the person to be hired has `[PS-03: ____]` of booked paid work waiting, counted as H-00.1 says, or at the lead time in `[PS-65: ____]` before a contract starts, or, for the first person on an on-call roster, when H-00.11 is met. Only after the F-03 hard block is ticked, F-06 Part A is done, S-20 is FOUND or NONE_APPLIES, and every current worker has been asked for a referral (H-00.2). |
 | **What it feeds** | H-02 applications. The source channel column on F-07. |
 
 **Check before posting.** The ad carries every one of these, or it does not go out: `[ ]` pay rate, at or above `[DV-01]` `[ ]` engagement type `[ ]` actual days, hours and start point `[ ]` minimum weekly hours, or that there are none `[ ]` the physical reality `[ ]` the inherent requirements as tasks `[ ]` the next pay step `[ ]` how to apply `[ ]` no cash in hand `[ ]` nothing about age, health, family, origin or anything else on the J-11 list `[ ]` no words like "young", "fit", "native speaker", "own car" (unless the role drives its own vehicle as a requirement on F-05).
@@ -1992,27 +2017,28 @@ If not through, use the SC-03 message for H-03 and name the requirement.
 
 ### Part 3. UNKNOWN on F-01
 
-Each field's test on F-01 names its source. This table gives the question that gets the missing fact. Fields that cannot be UNKNOWN (S-01, S-02, S-06, S-09) are not listed: for those, define the service or fill the earlier field first.
+Each field's test on F-01 names its source. This table gives the question that gets the missing fact. Rows marked "Yourself" are not letters: they are the one-day check for a test marked OPEN or a value marked PROVISIONAL (S-R13). S-01, S-02 and S-09 are not listed: for those, define the service first.
 
 | Field | UNKNOWN because | Ask this | Ask whom |
 |---|---|---|---|
-| S-03 | No price list or plan says who you sell to | "Who pays for this work? Does anyone else set the price or the rules? Who writes the worker's task list on the day?" | Two likely clients; the funder or head contractor, if any |
-| S-04 (SEASONAL test) | No records and no practitioner asked | "In your quietest four weeks of the year, how many hours are booked, against your busiest four?" | Two practitioners |
-| S-05 | No timed jobs | "How long does one job take, how many fit in a shift, how far apart are they, and where does your day start?" | Two practitioners |
+| S-03 | OPEN: no price list or plan says who you sell to. UNKNOWN on the FUNDED test only: the funder's rules are not in hand. | Decide who you sell to and write the booking terms. For FUNDED: "Who else pays any part of the price, or sets the price or the rules?" | Yourself; the funder or head contractor, if any |
+| S-04 | OPEN on a test: the booking terms do not say whether a place is held for regular clients, what notice you accept, or how much of a job is outdoors. PROVISIONAL on SEASONAL: your own estimate. | Decide the booking terms. For SEASONAL: "In your quietest four weeks of the year, how many hours are booked, against your busiest four?" | Yourself; two practitioners for SEASONAL, before F-06 is signed |
+| S-05 | OPEN or PROVISIONAL: a number is missing, or rests on your estimate | Decide the shifts and the rostered hours. For the times: "How long does one job take, how many fit in a shift, how far apart are they, and where does your day start?" | Yourself; two practitioners, or your own timed jobs, before the counting run of A-01 |
+| S-06 | PROVISIONAL: no written answer on whether any task needs two people | "For `[S-01]`, does any law, code or licence condition require a second person for any task? I plan to send `[number]`. The tasks and hazards are: `[S-14 codes and their plain names]`." | The work health and safety regulator (J-10); the body in J-04 where a credential applies. Held before H-01. |
 | S-07 | No written source | Notice point 4. | Licensing regulator, or a lawyer |
-| S-08 skill | Two practitioners not asked | "How many weeks before a person who has never done this work does a full job alone to the standard? Can it be taught on the job, or must the person already know a subject or a craft?" | Two practitioners |
+| S-08 skill | OPEN or PROVISIONAL: two practitioners not asked | "How many weeks before a person who has never done this work does a full job alone to the standard? Can it be taught on the job, or must the person already know a subject or a craft?" | Two practitioners |
 | S-08 credential | No written source | "Does the law, or the scheme, require a licence, registration, ticket or qualification before a person does `[S-01]`? Are there grades, with lower grades supervised?" | The body named in J-04; the scheme body where S-03 includes FUNDED |
 | S-10 | Access not yet decided | Decide how clients will give access. Then fill. No adviser is needed. | Yourself |
 | S-11 status | No written reply | Send F-04. | Insurance broker |
 | S-12, S-13 (one test) | An earlier answer it reads is UNKNOWN | Close that earlier field. | |
-| S-14 | Tasks and kit not known | "Walk me through one whole job: every task, every tool, every substance, and where you stand to do it." Then answer the question for each HC code. | A practitioner |
+| S-14 | PROVISIONAL: filled from the plan's words, not yet read by a practitioner. OPEN: no task list or kit list. | "Walk me through one whole job: every task, every tool, every substance, and where you stand to do it. Here are my answers for each hazard: what have I missed, and is there a hazard none of these describes?" Then correct the ticks. | A practitioner, before P-03 is written |
 | S-15 | Pricing and payment not yet decided | Decide how jobs are priced and paid. Then fill. | Yourself |
-| S-16 | Ads not counted, practitioners not asked | Count the ads as `[PS-59]` says. Ask: "How many days did your last job search take?" | Two practitioners |
-| S-17 | Practitioners not asked, ads not read | "Do you work for wages, or run your own insured business with more than one client?" Read the ads counted for S-16. | Two practitioners |
+| S-16 | PROVISIONAL: ads not counted | Count the ads as `[PS-59]` says. It takes one sitting. If you can reach two practitioners, ask: "How many days did your last job search take?" | Yourself, before H-01 |
+| S-17 | PROVISIONAL: ads not read, practitioners not asked | Read the ads counted for S-16: how many offer employment, how many ask for a business number. If you can reach two practitioners, ask: "Do you work for wages, or run your own insured business with more than one client?" | Yourself, before F-06 is signed |
 | S-18 (the two ▲ values) | No written source | "What does the worker drive or operate, and what is its weight or class? Does it need more than an ordinary licence? Is the load regulated?" | The transport regulator (J-22) |
-| S-19 | No bookings and no plan | "If a different worker came next time, would you still book?" | Two clients or likely clients |
+| S-19 | OPEN: no bookings and no plan | Decide what you will sell: one job at a time, or bookings that repeat. | Yourself |
 | S-20 | No written answer | Notice point 2. | Workplace regulator in writing |
-| S-21 | S-08, S-09 or S-13 is still UNKNOWN on a test it reads | Close that earlier field. S-21 then needs no adviser: its test reads your own sheet and payroll. NOBODY is a found value, and it sends you to L-0 step 3. | |
+| S-21 | Test 4: no knock-out is true yet, and S-08 or the QUALIFIED_ONLY test of S-13 is still UNKNOWN or OPEN | Close that earlier field. S-21 then needs no adviser: its test reads your own sheet and payroll. NOBODY is a found value, and it sends you to L-0 step 3. | |
 
 ---
 
@@ -2182,7 +2208,7 @@ For "did not follow the job card after being shown" and "personal phone use duri
 >
 > **10. Being seen at work (C-10).** Sometimes a second person comes with your worker. Tick what you agree to. You can say no to any of these, and we will tell you what we do in its place. `[ ]` A new worker on a paid trial, beside an experienced one who is responsible for the job. `[ ]` A supervisor who watches or reviews a new worker's first visits. `[ ]` An inspection or audit of finished work.
 >
-> **11. Services to a person (C-11).** Before the first session you, or your adult, meet the worker and can say no. We ask why and write it down. The same worker comes each time. Your back-up worker is ____, and you meet them too. `[Where O-08.7 applies:]` An adult from your side is at home for every session, with the door open. This is a condition of every booking. `[Where the person lives alone:]` In place of that we keep a note of every session, visit and phone from time to time, and agree a contact person outside the home: ____. We write a note of each session and you can read it. We never photograph you or your belongings. `[Where the worker handles your money:]` Every spend has a receipt and goes in a ledger you can see. The worker never knows your PIN and never keeps your card. `[For a funded client:]` Your service agreement follows the scheme's rules: `[J-26: ____]`.
+> **11. Services to a person (C-11).** Before the first session you, or your adult, meet the worker and can say no. We ask why and write it down. The same worker comes each time. Your back-up worker is ____, and you meet them too. `[Where O-08.7 applies:]` An adult from your side is at home for every session, with the door open. This is a condition of every booking. `[Where no adult from your side is at home during the session:]` In place of that we keep a note of every session, visit and phone from time to time, and agree a contact person outside the home: ____. We write a note of each session and you can read it. We never photograph you or your belongings. `[Where the worker handles your money:]` Every spend has a receipt and goes in a ledger you can see. The worker never knows your PIN and never keeps your card. `[For a funded client:]` Your service agreement follows the scheme's rules: `[J-26: ____]`.
 
 ---
 
@@ -2376,7 +2402,7 @@ For "did not follow the job card after being shown" and "personal phone use duri
 > **3. Where the work happens**
 >
 > - `[Where an observable setting applies:]` You work where another adult can see or hear you, with the door open. This is a condition of every booking. If that adult leaves, stop, move to an open area, and call ____ (the on-call number).
-> - `[Where the person lives alone and no such adult exists:]` These take its place, every time: you write a note of each session; we make visits you are not told about, and we phone the person and their named contact (`[PS-67: ____]`); the person's named contact outside the household is ____ and knows how to raise a concern with us; you are never swapped in or out without the person being told first.
+> - `[Where no such adult is on the premises during the session:]` These take its place, every time: you write a note of each session; we make visits you are not told about, and we phone the person and their named contact (`[PS-67: ____]`); the person's named contact outside the household is ____ and knows how to raise a concern with us; you are never swapped in or out without the person being told first.
 > - A session is recorded only if the person has agreed in writing and the law allows it: `[J-12: ____]`.
 >
 > **4. What you always do, and never do**
