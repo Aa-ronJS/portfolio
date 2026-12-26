@@ -98,6 +98,11 @@ propose it again in any form, including "rank and rent". A small ad test
 used only to measure demand for something else is a different thing and
 is fine to suggest.
 
+For any business idea, Aaron's test is: he will put hours in upfront, but
+he will not stay tied to it and will not do the grunt work himself. So
+judge each idea on whether it can pay someone else to run it and still
+leave a profit, and say at what size that happens.
+
 The local service business research (staffing playbook, air conditioner
 cleaning business case, the options that survived) is in `reports/` and
 `research_notes/`. Its main finding: in cheap, low-barrier trades the
