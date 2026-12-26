@@ -90,6 +90,21 @@ When something keeps failing, don't report the failure and stop. Work
 out why the method failed, change the method, record the lesson where
 the next session will read it, and rerun.
 
+## Business ideas already ruled out
+
+Aaron has ruled out **selling leads** as a business model (running ads or
+a site for a local service and selling the enquiries to operators). Don't
+propose it again in any form, including "rank and rent". A small ad test
+used only to measure demand for something else is a different thing and
+is fine to suggest.
+
+The local service business research (staffing playbook, air conditioner
+cleaning business case, the options that survived) is in `reports/` and
+`research_notes/`. Its main finding: in cheap, low-barrier trades the
+profit is the owner-operator's own labour, so employing a technician
+removes it. Don't recommend starting one of those from scratch with
+employed staff without checking it against that finding.
+
 ## Email
 
 Use Aaron's **Outlook** for anything to do with sending email, drafts
