@@ -281,7 +281,7 @@ Working rule until the other places are read: give 14 days' written notice every
 
 ## J. Jurisdiction sheets
 
-Every J item the core references, J-01 to J-23. Read the national row, then the row for each place on your S-02 list. A cell that says "Not established" means exactly that: ask the named body and write the answer and its date on F-03.
+Every J item the core references, J-01 to J-26. J-24 to J-26 were added in the fix pass and nothing in them is established. Read the national row, then the row for each place on your S-02 list. A cell that says "Not established" means exactly that: ask the named body and write the answer and its date on F-03.
 
 For any item where the national row is a national law, the state rows say "National rule applies". In WA that is true only for national system employers (see "Read this first").
 
@@ -637,6 +637,44 @@ Nothing was read. A training contract is registered with a state body, and endin
 | ACT | Not established; ask Skills Canberra. | [ACT Government, skills](https://www.act.gov.au/skills) | NOT FOUND |
 | NT | Not established; ask the NT apprenticeships office. | [NT Government](https://nt.gov.au/learning/apprenticeships-and-traineeships) | NOT FOUND |
 
+### J-24. Client requests about who a worker is: lawful exceptions
+
+Added in the fix pass. Nothing was read. Core rule O-11.5 refuses any client request based on a worker's personal attribute unless this lookup allows it. Discrimination laws carry narrow exceptions that differ by place (for example for some personal care, or work in a private home). Ask the body named: whether any exception lets a client's request for or against a worker of a given sex, age or origin be honoured for your kind of service, and its limits. Until a row is read, the answer is no.
+
+| Place | Rule | Regulator | Status |
+|---|---|---|---|
+| National | Not established; ask the Australian Human Rights Commission. | Australian Human Rights Commission | NOT FOUND |
+| NSW | Not established; ask Anti-Discrimination NSW. | Anti-Discrimination NSW | NOT FOUND |
+| VIC | Not established; ask the Victorian Equal Opportunity and Human Rights Commission. | Victorian Equal Opportunity and Human Rights Commission | NOT FOUND |
+| QLD | Not established; ask the Queensland Human Rights Commission. | Queensland Human Rights Commission | NOT FOUND |
+| WA | Not established; ask the WA Equal Opportunity Commission. | WA Equal Opportunity Commission | NOT FOUND |
+| SA | Not established; ask Equal Opportunity SA. | Equal Opportunity SA | NOT FOUND |
+| TAS | Not established; ask Equal Opportunity Tasmania. | Equal Opportunity Tasmania | NOT FOUND |
+| ACT | Not established; ask the ACT Human Rights Commission. | ACT Human Rights Commission | NOT FOUND |
+| NT | Not established; ask the NT Anti-Discrimination Commission. | NT Anti-Discrimination Commission | NOT FOUND |
+
+### J-25. Work that stops for part of the year
+
+Added in the fix pass. Nothing was read. Core rule E-02.4 offers permanent hours on a pattern of named working weeks where this lookup allows it. Ask the body named: whether the instrument found under J-02 allows part-time or full-time employment on a pattern that names working weeks and non-working weeks; what is paid, and what leave accrues, in the non-working weeks; and whether the instrument has its own provision for this. Until a row is read, get advice before the offer.
+
+| Place | Rule | Regulator | Status |
+|---|---|---|---|
+| National system employers | Not established; ask the Fair Work Ombudsman in writing, naming the instrument and classification. | Fair Work Ombudsman | NOT FOUND |
+| Employers outside the national system (see J-01) | Not established; ask the state industrial relations body named in J-01 for your place. | As J-01 | NOT FOUND |
+
+### J-26. Funded schemes: billing and client rules
+
+Added in the fix pass. Nothing was read. J-21 covers registration, price limits and audits. This lookup covers what the core needs beyond that: what may be billed for travel and for cancellations (C-06); what the scheme accepts as proof that a service was delivered (O-12.5); how and when claims are paid (A-01.3); the client's right to choose and change a worker (O-11.5); the complaint steps (R-09); who must be told when a visit is missed (O-06.9); and the notice required before a service stops. Ask the body named for each scheme you work under.
+
+| Scheme or arrangement | Rule | Body to ask | Status |
+|---|---|---|---|
+| Disability support funded under the national scheme | Not established; ask the National Disability Insurance Agency about pricing and claims, and the NDIS Quality and Safeguards Commission about participant rights and conduct. | National Disability Insurance Agency; NDIS Quality and Safeguards Commission | NOT FOUND |
+| Aged care funded by the Commonwealth | Not established; ask the Department of Health and Aged Care about funding and billing, and the Aged Care Quality and Safety Commission about client rights. | Department of Health and Aged Care; Aged Care Quality and Safety Commission | NOT FOUND |
+| Veterans' services | Not established; ask the Department of Veterans' Affairs. | Department of Veterans' Affairs | NOT FOUND |
+| Insurer-funded services | Not established; ask the insurer in writing. | The insurer | NOT FOUND |
+| Work under a head contract | Not established; read the head contract and ask the head contractor in writing. | The head contractor | NOT FOUND |
+| Any other funder | Not established; ask the funder in writing. | The funder | NOT FOUND |
+
 ---
 
 ## HC. Hazard classes
@@ -854,6 +892,7 @@ No source at all (flagged NOT FOUND):
 - Business licences, worker credentials, environmental and council rules, funded-scheme rules, vehicle licence classes and apprenticeship contract rules for every place (J-03, J-04, J-13, J-21, J-22, J-23). These are service-specific and are found with the two procedures above.
 - Privacy rules (J-18); surveillance rules outside NSW and the ACT (J-12); payroll tax grouping and contractor rules outside NSW and Queensland (J-09); long service schemes in WA, SA, TAS and NT (J-08); safety regime detail for every place (J-10).
 - The WA state system's own rules (wages, casuals, contractors, dismissal). J-01 flags it; nothing is built for it.
+- Lawful exceptions for client requests about who a worker is (J-24); employment on a pattern that stops for part of the year (J-25); funded-scheme billing and client rules (J-26). Added in the fix pass; nothing was read.
 
 ### Conflicts between sources
 
