@@ -103,6 +103,14 @@ he will not stay tied to it and will not do the grunt work himself. So
 judge each idea on whether it can pay someone else to run it and still
 leave a profit, and say at what size that happens.
 
+He wants to be an **owner, not a manager**. Don't suggest he work in a
+business on sales, pricing, systems or anything else, even part time or
+"on growth". Growth work is done by people the business pays; his own
+time goes to choosing the manager, setting targets, reading the numbers
+and buying the next business. He wants to stop contracting and own
+businesses full time as soon as it can be done, so rank options by how
+soon they cover his living costs, not by how cheap they are to enter.
+
 The local service business research (staffing playbook, air conditioner
 cleaning business case, the options that survived) is in `reports/` and
 `research_notes/`. Its main finding: in cheap, low-barrier trades the
