@@ -679,14 +679,14 @@ Added in the fix pass. Nothing was read. J-21 covers registration, price limits 
 
 ## HC. Hazard classes
 
-The core calls for, per class: tasks banned for untested people, required controls, induction items, whether a second person is required, and whether the class is high-risk for physical assessment. S-14 on the service sheet takes up to three of these codes. Rules that read this table: P-03, H-03 (physical-capacity step 3), H-06.4, H-06.10, H-06.13, O-01.5, O-08.3, O-08.6, R-04, R-05 and F-05 item 5.
+The core calls for, per class: tasks banned for untested people, required controls, induction items, whether a second person is required, and whether the class is high-risk for physical assessment. S-14 on the service sheet takes every code that applies. Rules that read this table: P-03, H-03 (physical-capacity step 3), H-06.4, H-06.10, H-06.13, O-01.5, O-08.3, O-08.6, R-04, R-05 and F-05 item 5.
 
 This table is a design for sorting hazards. It was written by the drafter from ordinary risk-management practice and was **not read from any regulator's code**. It does not state the law. Whether a task needs a licence, a second person or a written method statement **by law** in your place is a J-10 and J-04 lookup, and that answer overrides this table whenever it is stricter.
 
 How to read the columns:
 
 - **Untested people must not**: a person on trial, or a worker not yet signed off for this class, does not do these tasks. Add them to F-05 item 5 for the trial and to the automatic fails where marked (AF).
-- **Second person**: "Yes" means the playbook default is two people for the named task. "Ask" means the legal answer is a J-10 lookup and the default is two until it is read. "No" means one person may work with the controls listed.
+- **Second person**: this column does not set crew size. Crew size is set only by the tests in core S-06. "Yes" or "Ask" means: where S-06 gives SOLO, apply the lone-worker control in core O-08.10 and send the J-10 question; if the written J-10 answer requires two people, fill S-06 again. "No" means one person may work with the controls listed.
 - **High-risk for physical assessment**: "Yes" switches on core H-03 step 3 (a functional assessment tied to F-05 tasks may follow the offer, after advice).
 - **Group** is what O-01.5 and O-08.6 read: W = heat or weather class; L = lone-work, night-work or aggression class.
 
@@ -721,7 +721,7 @@ Rules for using the table:
 1. If two codes give different answers for the same task, take the stricter.
 2. A "must not" entry for untested people goes onto F-05 item 5 and into the H-06 trial design. If the trial task cannot be done without it, the trial is STAGED (core H-06.4).
 3. Core H-06.13 already bars a trial candidate from driving, working at height, handling a regulated substance, or holding sole charge of a person, animal or vehicle. HC-03, HC-05, HC-08, HC-13 and HC-20 restate that for each class.
-4. Any HC row marked "Ask" stays at two people until the J-10 answer for your place is written on F-03.
+4. Any HC row marked "Ask" follows core S-06 and O-08.10 until the J-10 answer for your place is written on F-03. Where this table and the core differ on crew size, the core governs.
 
 ---
 
