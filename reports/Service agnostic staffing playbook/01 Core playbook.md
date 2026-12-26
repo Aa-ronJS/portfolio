@@ -1711,7 +1711,7 @@ What remains unverified or unevidenced. None of this is hidden in the rules abov
 - The blanks in square brackets on F-01 are filled from the settings table when the pack is set up, so the first setup does need this file open at that table.
 - S-16 and S-17 rest on the owner's notes until the ads are counted. Two fillers reading the same notes agree; the value itself may still be wrong, which is why it is marked PROVISIONAL and has a gate.
 - The five tasks in S-06 test 2 that need two people, and the lone-worker control in O-08.10 for every other hazard, are the reviser's judgement. No regulator's code was read. The J-10 question is sent for every sheet for that reason.
-- 04 Worked examples was run against the edition before the fix pass. Its sheets use the old field values and its outputs are out of date until it is re-run.
+- 04 Worked examples was rewritten against this edition by one person working alone. Its sheets have not been checked by a second filler.
 - The introduction to the HC table in 03 Reference tables still says S-14 takes up to three codes. S-14 now lists every code that applies. This file governs.
 - The "Second person" column of the HC table still reads "Yes" or "Ask" for night work, work beside water, hot work and others. S-06 test 2 no longer reads that column: it names the five tasks that need two people, and O-08.10 gives every other such code a control for one person. This file governs. The column should be brought into line when file 03 is next opened.
 - S-21 describes the business today, not the role. It will change as the team grows and must be refilled.
