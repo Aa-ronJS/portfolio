@@ -46,7 +46,7 @@ Those figures are for the middle case: each shop takes $200,000 a year and costs
 **Other purchases sit on top of this,** each judged on its own figures:
 
 - A staffed business to run for a learning period and then hand to a manager. This is the step that ends contracting. The best candidate found is a caravan and RV service centre at Port Elliot.
-- Small bets, such as caravan and boat parking on a sub-leased fenced corner.
+- Three lines started from scratch, which need little cash and can begin before the first deposit is saved: a house-cleaning company, an aerobic wastewater servicing round, and a made-to-order online brand. See section 6.
 
 **Why laundromats are the base:**
 
@@ -88,7 +88,9 @@ The work started somewhere quite different and changed direction several times. 
 |---|---|---|---|
 | **Unattended laundromat** | About $115,000 each with a loan | About $60,000 a year once paid off (middle case) | The base. Buy when the deposit is saved |
 | **Staffed business, run then handed to a manager** | $150,000 or more plus seller finance | About $250,000 while running it; $100,000 to $140,000 after a manager | The step out of contracting. One local candidate |
-| **Caravan and boat parking on a sub-leased fenced corner** | $15,000 and up | $7,000 to $13,000 a year at about 10 containers and 10 bays | A small bet, if a cheap corner turns up |
+| **House-cleaning company run by a lead cleaner** | $20,000 to $25,000 | About $53,000 to $80,000 a year at about 120 households (margin unverified) | Planned; about eight weeks from the go decision |
+| **Aerobic wastewater servicing round** | $10,000 to $15,000 | $41,000 to $65,000 at 300 systems; $80,000 to $124,000 at 550 | Validation calls first |
+| **Made-to-order online brand (pet portraits)** | Built; a $500 ad test | Unknown until the test; expected near break-even | Test in January 2027 |
 
 ### Possible, not chosen
 
@@ -97,6 +99,7 @@ The work started somewhere quite different and changed direction several times. 
 | **Small product company with a general manager** | The right kind of growth business. Costs $900,000 to $1.5 million with stock, and lenders want property. Revisit once shops are paid off |
 | **Franchise gym resale with the manager staying** | Cheap listings exist in Adelaide ($100,000 to $190,000 for 400 to 700 members). Unknown why they're cheap. No gym knowledge. Worth calls, not a first purchase |
 | **New unstaffed gym at Two Wells, pre-sold** | About $250,000 total, $30,000 to $60,000 of own cash plus guarantees. Franchises are already moving into towns that size |
+| **Caravan and boat parking, or a small container yard** | Recorded as ruled out in the wastewater round's planning notes, so removed from the plan. The research stays on file |
 | **Full storage yard, 40 to 50 containers** | $158,000 to $505,000, two to four years to fill, $33,000 to $57,000 a year. No better than a laundromat and slower |
 | **Leasehold motel with a management couple** | Highest claimed returns, weakest evidence, $500,000 and up |
 | **Secured loan to a good operator** | Sound structure. Depends on finding the right person |
@@ -199,7 +202,39 @@ Suds McBubbles looks most like a stand-alone owner's shop. Goolwa Laundromat may
 7. Rebuild the profit and offer three to four times it.
 8. Ask the seller to carry part of the price.
 
-## 6. The other pieces
+## 6. The lines started from scratch
+
+Three more lines run alongside the laundromats, the broking and the contract. Each has its own planning document, kept outside this repository. They are judged here the same way as everything else.
+
+| | House cleaning | Wastewater servicing round | Online brand |
+|---|---|---|---|
+| **What it is** | Employed cleaners, run by a lead cleaner, about $65 an hour | Quarterly servicing of aerobic septic systems, which the law requires | Made-to-order prints sold by paid ads, fulfilled automatically |
+| **Cost to get** | $20,000 to $25,000 | $10,000 to $15,000 | Already built; $500 for the first test |
+| **Cost to keep warm** | High once the lead is hired: about $74,000 a year in wages whether or not the hours are sold | Low: a course and a small round | Close to nothing |
+| **How fast it switches on** | Eight weeks to first cleans; two to three years to full size | Slow: 150 systems in year one, 550 by year three | A week or two to a result |
+| **What it can pay** | $53,000 to $80,000 at 120 households | $41,000 to $65,000 at 300 systems; $148,000 to $228,000 at 1,000 | Unknown. The first brand is expected to land near break-even |
+| **Owner's time once running** | Three to five hours a week | One lead to manage | Approvals and spend only |
+| **What kills it** | The lead leaving; the 15% margin not being real | Too few aerobic systems in reach; installers not handing over customers | Ad cost per sale above what an order keeps |
+| **Fails with the others?** | Shares a small local labour pool with the round | Same | No |
+
+**How they sit against the main finding.** In cheap trades the profit is the owner-operator's labour. Cleaning is the line most exposed to that: the local comparables sit at about $230,000 of revenue with a net that is mostly the owner's own wage. The plan answers it with size (120 households, ten cleaners) and a lead who carries the round. It works only if the business gets well past the size where owner-operators stop. The wastewater round is less exposed, because the law forces the visit, customers rarely switch, and a visit costs about $55 against a price of $95 to $115.
+
+**The one clash with the rules in section 1.** The wastewater plan has the owner doing the visits for the first year, two days a week. That is field work, and it competes with the contract roster and the broking. The fix is a casual technician from the first customer, paid by the hour. Each visit still leaves $40 to $60 at those prices. The owner takes the course so reports can be signed off and a shift covered.
+
+**What they do to the laundromat timeline.** Together they need about $31,000 to $41,000. At $80,000 a year of saving, that pushes the first laundromat deposit back about five to six months. If either local line reaches its planned size it pays that back many times over and feeds the snowball. Per dollar put in, these lines pay far more than a laundromat if they work. The laundromat is the more certain of the two.
+
+**Order.** The two local lines each need the owner most in the weeks around hiring their lead, so they start a few months apart.
+
+| When | What |
+|---|---|
+| January 2027 | Online brand ad test. Validation calls for the wastewater round |
+| When the go decision is made | Cleaning: ads and job ad together; lead hired at ten booked households |
+| After the cleaning lead has run a full week alone | Wastewater round starts, with a casual technician |
+| When the deposit is saved | First laundromat |
+
+**Broking.** The round is the more useful of the two for home loans. It reaches owners of rural homes at the moment a property is bought or sold, and its referral partners (conveyancers, agents, builders) are a broker's as well. Cleaning customers are mostly older owners without a mortgage. Either list can be used for broking only with the customer's consent.
+
+## 7. The other pieces
 
 ### The step out of contracting: a staffed business
 
@@ -243,7 +278,7 @@ Lawful if the advertising is truthful about what exists. The law forbids taking 
 
 Kept warm at no cost. It's the vetting system for hiring a manager and for any business with staff. It's unproven as a product: the forms don't yet produce the same answer from two people, and its reference tables are mostly unverified.
 
-## 7. What to do now
+## 8. What to do now
 
 Nothing here needs the deposit.
 
@@ -253,9 +288,10 @@ Nothing here needs the deposit.
 4. **Write to the owners of the nearest laundromats,** starting with Suds McBubbles and Goolwa Laundromat. Off-market purchases take months, and those owners are the likeliest to offer seller finance.
 5. **Ring Raine & Horne about the Port Elliot caravan centre.** Three years of revenue and profit; what the owner does in a normal week; who holds the licences; storage income; the proposed rent; whether the seller would leave part of the price in. Ask to hear about new listings before they're advertised.
 6. **Collect figures on every laundromat that's listed,** to learn what normal looks like.
-7. **Look again in late January,** when brokers expect new listings.
+7. **Run the online brand's ad test and the wastewater validation calls** (registered system counts from each council, three local prices, who controls the handover at a new build).
+8. **Look again in late January,** when brokers expect new listings.
 
-## 8. What isn't known
+## 9. What isn't known
 
 - The real takings of any laundromat.
 - What deposit a lender will require.
@@ -267,7 +303,7 @@ Nothing here needs the deposit.
 
 Most listing sites, the consumer regulator, the tax office and the planning portal refused automated reading, so many figures rest on search summaries.
 
-## 9. Where the detail is
+## 10. Where the detail is
 
 **Reports**
 
