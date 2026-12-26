@@ -148,7 +148,7 @@ Skip this table at the first fill. Answer a row when you hold what it names.
 
 Work down the rows in the order printed. Each row is a lookup: write the value, or tick it, when the row's condition is true of your Part A answers. "Y" means the line was answered yes. "?" means "I do not know yet" or "not decided". Nothing here asks for your opinion. If a row seems to need judgement, the fault is in this form: write the row in the notes box and report it. The tests these rows carry out are set out in full in the core (Reference: field rules and tests). If a row here and a test there ever disagree, the core governs and the row is a defect.
 
-Three marks. **UNKNOWN**: a written outside answer you do not hold yet. **OPEN**: a fact of your own, not yet found out or decided. **PROVISIONAL**, written (P): a value from your own estimate, which every rule reads as a value until its check is done. Rules read a test marked UNKNOWN or OPEN as not ticked and add "waits on" and the field (S-R15).
+Three marks. **UNKNOWN**: a written outside answer you do not hold yet. **OPEN**: a fact of your own, not yet found out or decided. **PROVISIONAL**, written (P): a value from your own estimate, which every rule reads as a value until its check is done. Rules read a test marked UNKNOWN or OPEN as not ticked and add "waits on" and the field (S-R15). One exception: a hazard code on S-14 marked OPEN is read as ticked, by everything except the crew size on S-06, until a practitioner or a written answer closes it.
 
 | Field | Value | Write or tick it when | Mark |
 |---|---|---|---|
@@ -205,8 +205,8 @@ Three marks. **UNKNOWN**: a written outside answer you do not hold yet. **OPEN**
 | | HC-21 | FQ-34 (c) or (d) is Y. | |
 | | HC-22 | FQ-36 (b) is Y, or FQ-20 (f) is Y, or FQ-46 (c) is Y. | |
 | | HC-99 ▲ | FQ-37 (b) is Y. It needs a written assessment on P-03 before any work. | |
-| | Whole field | | (P) until FQ-41 (f) is ticked. |
-| S-06 Crew | Safe minimum | The first that is true. 1. FQ-48 (a) gives a number: CREW ▲ of that number. 2. Any of these is Y and FQ-48 (b) does not name it: FQ-30 (d); FQ-30 (f); FQ-30 (a) or (b); FQ-31 (a); FQ-20 (e). CREW of 2. 3. FQ-37 (a) is Y: CREW of the number written there. 4. Otherwise SOLO. | (P) until FQ-42 (f) is ticked. |
+| | Whole field | | (P) until FQ-41 (f) is ticked. A code marked OPEN is read as ticked by every rule, form and output except the S-06 safe minimum, until it is closed (S-R15). Write it as "HC-__ OPEN, held as ticked". |
+| S-06 Crew | Safe minimum | The first that is true. 1. FQ-48 (a) gives a number: CREW ▲ of that number. 2. Any of these is Y and FQ-48 (b) does not name it: FQ-30 (d); FQ-30 (f); FQ-30 (a) or (b); FQ-31 (a); FQ-20 (e). CREW of 2. 3. FQ-37 (a) is Y: CREW of the number written there. 4. Otherwise SOLO. Where a fact question behind test 2 is answered "I do not know yet", the role does not do that task at all until the answer is held: list the task on F-05 part 5 as work this service will not do yet, and take it off only when a practitioner or a written answer settles how it is done. | (P) until FQ-42 (f) is ticked. |
 | | Role that must be present | The role FQ-48 (c) names. If none: the role named in FQ-22 (b), where it is Y. Otherwise "none". | |
 | | Crew sold | The number in FQ-22. It is never below the safe minimum: if it is, raise it and correct FQ-22. If it is above, tick the one reason: `[ ]` SPEED (sold on a finish time one person cannot meet) `[ ]` CLIENT_PROMISE (you sell a team) `[ ]` SECURITY (two are sent for trust inside a home or premises). | |
 | S-18 Vehicle and plant | WORKER_VEHICLE | FQ-38 (b) is Y. | OPEN if ?. |
@@ -288,7 +288,7 @@ Words used in Parts B and C. **Practitioner**: a person who does this role for p
 
 ### Part C. What the sheet produces
 
-This part was Part 5 in earlier editions. Fill every line at the first fill, from the values in Part B. Where a condition reads a test that is UNKNOWN or OPEN, work it out with that test read as not ticked, and write "waits on" and the field at the end of the Result cell (S-R15). Write a rule's ID only where its condition reads the sheet. Rules that fire on a later event apply to every sheet and are not written here: O-08.4 and O-08.9 (a new worker), O-08.8 (the price band), O-11.4 (a change of worker) and the O-06 rows marked "All". Two people filling this from the same Part A answers must get the same eight answers.
+This part was Part 5 in earlier editions. Fill every line at the first fill, from the values in Part B. Where a condition reads a test that is UNKNOWN or OPEN, work it out with that test read as not ticked, and write "waits on" and the field at the end of the Result cell (S-R15). A hazard code on S-14 marked OPEN is the exception: read it as ticked on every line of this part, and write "held as ticked, waits on" and the code. Write a rule's ID only where its condition reads the sheet. Rules that fire on a later event apply to every sheet and are not written here: O-08.4 and O-08.9 (a new worker), O-08.8 (the price band), O-11.4 (a change of worker) and the O-06 rows marked "All". Two people filling this from the same Part A answers must get the same eight answers.
 
 | Output | Read these answers | How to work it out | Result |
 |---|---|---|---|
@@ -470,7 +470,7 @@ Signed: ____ Date: ____ Next re-confirmation due: ____
 >
 > **Worst realistic outcome.** `[S-12 values, in words]`.
 >
-> **Hazards.** `[S-14: every HC code ticked, in words]`.
+> **Hazards.** `[S-14: every HC code ticked, and every code marked OPEN, in words]`.
 >
 > **Money and value in workers' hands.** `[S-15 values, in words]`.
 >
@@ -2063,7 +2063,7 @@ For "did not follow the job card after being shown" and "personal phone use duri
 | **When** | Written at Stage B, after F-05. Given at H-05. Walked through at the F-10 induction. Used at R-03b, R-04, R-05, R-11. |
 | **What it feeds** | F-10 items A13, A14, B6 to B9. F-05 part 4. The safety judgement question on F-08. |
 
-**How to fill section 2.** One row for every HC code ticked on S-14, however many there are. Copy the HC entry's required controls into the columns. Put "what we did to remove it" first: design the hazard out before you ask a worker to manage it. If S-14 includes HC-99 (a hazard not listed), a person who can judge the work writes that row as a written assessment and signs it here: ____
+**How to fill section 2.** One row for every HC code ticked on S-14, and one for every code marked OPEN, however many there are. A row for an OPEN code stays until a practitioner or a written answer closes the code. Copy the HC entry's required controls into the columns. Put "what we did to remove it" first: design the hazard out before you ask a worker to manage it. If S-14 includes HC-99 (a hazard not listed), a person who can judge the work writes that row as a written assessment and signs it here: ____
 
 > ### Staying safe at work
 >
