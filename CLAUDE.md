@@ -86,6 +86,13 @@ Don't pad answers with generic advice on things he already does well
 (his contracting career, client relationships, his own plan). Answer
 what was asked; add only what he couldn't have known.
 
+When totalling his income, plans or options, list every source first:
+every document he has shared, every report here, and every project in
+this repo (Chasem, licensing, the setup kit and course, broking, the
+online brands, the boats, anything else on record). Give each a figure
+or say what is missing. Never leave a source out as "extra" or
+"unknown". He should not have to point out what was left out.
+
 When something keeps failing, don't report the failure and stop. Work
 out why the method failed, change the method, record the lesson where
 the next session will read it, and rerun.
