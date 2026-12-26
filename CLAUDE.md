@@ -115,6 +115,18 @@ with a set end date) and then hire a manager to replace himself. So a
 business does not need a manager already in place; it needs an owner's
 role that a hired manager can do, and enough profit to pay one.
 
+`reports/Ownership plan.md` is the summary of the ownership work; read
+it before answering a business question. It sits under a wider private
+plan that is not in this repo, so ask for that if dates or cash matter.
+Rules from that plan that apply to anything bought: profit is counted
+after a market-rate manager's wage; pay no more than 3.5 times that
+profit and no more than the equipment is worth; debt sits inside the
+company on equipment; one business at a time, each running under its
+own lead before the next starts. Buying an existing storage yard or
+hire business is in; starting a storage yard from scratch is out.
+Never contact a broker, agent or seller, or submit an enquiry form,
+without Aaron's explicit yes in chat.
+
 The local service business research (staffing playbook, air conditioner
 cleaning business case, the options that survived) is in `reports/` and
 `research_notes/`. Its main finding: in cheap, low-barrier trades the

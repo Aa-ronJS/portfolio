@@ -19,40 +19,52 @@ Stop contracting and become a full-time business owner as soon as it can be done
 
 **The position this starts from:**
 
-- Outside income continues throughout, and the models assume $60,000 to $100,000 a year of it goes into the plan.
-- The plan assumes no property is offered to a lender as security.
+- The first purchase is planned for 2029. The lines started before then are the cheap ones.
+- The models assume $60,000 to $100,000 a year goes into purchases from then.
+- No property is offered to a lender as security. Debt sits inside the company, secured on equipment.
 - A mortgage broking qualification is under way, as a second income.
-- The first deposit is still to be saved.
+
+**This file sits under a wider plan for 2027 to 2034, kept outside this repository.** Where the two differ on dates or cash, the wider plan wins.
 
 ## 2. The plan in one page
 
-**Buy an unattended laundromat with a loan, put all outside income and all shop income onto the loan until it's cleared, then repeat. Stop at about five.**
+**Start three cheap lines in 2027, buy the first business in 2029, and add one purchase at a time after that.**
 
-| Stage | What happens | When (with $80,000 a year going in) |
-|---|---|---|
-| Save the first deposit | About $113,500, or about $69,000 with seller finance | 10 to 17 months |
-| First shop | Bought with a 70% loan | Year 0 |
-| First shop paid off | Pays about $60,000 a year after tax and machine reserve | About 19 months later |
-| Second shop | | About year 2.4 |
-| Third | | About year 4.1 |
-| Fourth | | About year 5.3 |
-| Fifth | | About year 6.3 |
-| All five paid off | About $300,000 a year between them | About year 6.9 |
+| When | What happens |
+|---|---|
+| 2027 | Online brand tested. Cleaning company started and handed to its lead. Wastewater round validated |
+| 2028 | Nothing new starts. Whatever is running is run by its lead. Listings watched; a deal agreed for 2029 |
+| 2029 | First purchase, about $250,000 to $300,000, with about $90,000 cash and the rest seller and equipment finance. Wastewater round launched |
+| 2030 | Contracting becomes optional once twelve months of real results cover living costs |
+| 2030 onward | One purchase at a time: more laundromats, or hire businesses that share customers and systems |
 
-Those figures are for the middle case: each shop takes $200,000 a year and costs $295,000. See section 5 for the other cases.
+**The first purchase is either an unattended laundromat or a hire business with a manager in place.** The hire business pays more and can grow. It has to prove its profit after a real manager's wage. If none does, the laundromat is the purchase that needs no manager.
 
-**Contracting can stop before the end.** Two paid-off shops pay about $120,000 a year on the middle case, at about year four. Trail income from broking brings that point forward.
+**The laundromat snowball still works, starting from 2029.** Buy a shop, put all outside income and all shop income onto its debt until it's cleared, then repeat.
+
+| Stage | Timing from the first purchase, with $80,000 a year going in |
+|---|---|
+| First shop paid off | About 19 months. Pays about $60,000 a year after tax and machine reserve |
+| Second shop | About year 2.4 |
+| Third | About year 4.1 |
+| Fourth | About year 5.3 |
+| Fifth | About year 6.3 |
+| All five paid off | About year 6.9. About $300,000 a year between them |
+
+Those figures are for the middle case: each shop takes $200,000 a year and costs $295,000. With $100,000 a year going in, all five are paid off in about 6.2 years. See section 5 for the other cases.
+
+**Contracting can stop early.** One paid-off shop may cover living costs. So may the cleaning company or the wastewater round at about half their planned size. Trail income from broking adds to all of them.
 
 **Other purchases sit on top of this,** each judged on its own figures:
 
-- A staffed business to run for a learning period and then hand to a manager. This is the step that ends contracting. The best candidate found is a caravan and RV service centre at Port Elliot.
-- Three lines started from scratch, which need little cash and can begin before the first deposit is saved: a house-cleaning company, an aerobic wastewater servicing round, and a made-to-order online brand. See section 6.
+- A staffed business to run for a learning period and then hand to a manager. This is open only once contracting is optional; until then a bought business needs its manager from day one. The best candidate found is a caravan and RV service centre at Port Elliot.
+- Three lines started from scratch, which need little cash and begin in 2027: a house-cleaning company, an aerobic wastewater servicing round, and a made-to-order online brand. See section 6.
 
 **Why laundromats are the base:**
 
 - They need no manager, only a contract cleaner and a technician on call.
 - They suit an owner who is still contracting: a few hours a week each.
-- A paid-off shop with two years of records is security a lender will accept, which fixes the lack of property.
+- The machines are security for equipment finance, which suits a buyer who offers no property.
 - They don't fail at the same time as a staffed business, a contract or a trail book.
 - The risk falls as the chain grows, because each shop is paid off before the next is bought.
 
@@ -99,7 +111,7 @@ The work started somewhere quite different and changed direction several times. 
 | **Small product company with a general manager** | The right kind of growth business. Costs $900,000 to $1.5 million with stock, and lenders want property. Revisit once shops are paid off |
 | **Franchise gym resale with the manager staying** | Cheap listings exist in Adelaide ($100,000 to $190,000 for 400 to 700 members). Unknown why they're cheap. No gym knowledge. Worth calls, not a first purchase |
 | **New unstaffed gym at Two Wells, pre-sold** | About $250,000 total, $30,000 to $60,000 of own cash plus guarantees. Franchises are already moving into towns that size |
-| **Caravan and boat parking, or a small container yard** | Recorded as ruled out in the wastewater round's planning notes, so removed from the plan. The research stays on file |
+| **Starting a caravan and boat parking or container yard from scratch** | Out: two to four years to fill. Buying an existing storage yard or hire business with customers in place stays in |
 | **Full storage yard, 40 to 50 containers** | $158,000 to $505,000, two to four years to fill, $33,000 to $57,000 a year. No better than a laundromat and slower |
 | **Leasehold motel with a management couple** | Highest claimed returns, weakest evidence, $500,000 and up |
 | **Secured loan to a good operator** | Sound structure. Depends on finding the right person |
@@ -136,7 +148,7 @@ Assumptions: gas and power 18% of takings, cleaner $12,500, repairs $9,000, on-c
 
 ### Paying one off quickly
 
-A 70% loan, with the shop's spare cash and outside income all going onto it.
+A 70% loan, with the shop's spare cash and outside income all going onto it. In practice the 70% would be seller finance and equipment finance inside the company.
 
 | Takings | Price | Cash at start | Added each year | Cleared in | Then pays |
 |---|---|---|---|---|---|
@@ -169,7 +181,7 @@ The models can be rerun with different inputs:
 
 - **Supply.** About 20 to 30 laundromats are for sale nationally at a time, one in South Australia now. Five good shops means approaching owners directly, and some will be in Adelaide.
 - **Takings.** The gap between $150,000 and $200,000 is the gap between a shop that can't support its owner and one that can. Below about $120,000 a shop can't pay for its own running.
-- **Price.** Pay no more than three to four times a profit rebuilt from the records, with a cleaner and the machine reserve included.
+- **Price.** Pay no more than 3.5 times a profit rebuilt from the records, with a cleaner and the machine reserve included.
 - **The lease.** At least seven years including options. A demolition clause or no renewal option ends the deal.
 - **The loan.** A lender may want more than a 30% deposit from a buyer without property. Extra repayments must be allowed without penalty.
 
@@ -199,7 +211,7 @@ Suds McBubbles looks most like a stand-alone owner's shop. Goolwa Laundromat may
 4. Count customers on a weekday evening and a weekend morning. Map competitors within two kilometres.
 5. Get an independent technician's report on the machines.
 6. Have a retail lease solicitor read the lease ($5,000 to $10,000).
-7. Rebuild the profit and offer three to four times it.
+7. Rebuild the profit and offer no more than 3.5 times it, and no more than the machines are worth.
 8. Ask the seller to carry part of the price.
 
 ## 6. The lines started from scratch
@@ -221,16 +233,20 @@ Three more lines run alongside the laundromats, the broking and the contract. Ea
 
 **The one clash with the rules in section 1.** The wastewater plan has the owner doing the visits for the first year, two days a week. That is field work, and it competes with the contract roster and the broking. The fix is a casual technician from the first customer, paid by the hour. Each visit still leaves $40 to $60 at those prices. The owner takes the course so reports can be signed off and a shift covered.
 
-**What they do to the laundromat timeline.** Together they need about $31,000 to $41,000. At $80,000 a year of saving, that pushes the first laundromat deposit back about five to six months. If either local line reaches its planned size it pays that back many times over and feeds the snowball. Per dollar put in, these lines pay far more than a laundromat if they work. The laundromat is the more certain of the two.
+**What they cost the first purchase.** The 2027 spend is capped at about $27,000: the cleaning start, the wastewater validation and course, and the ad tests. The wastewater launch, at $10,000 to $15,000, waits until 2029. If the lines return nothing, the first purchase settles two to three months later, or the seller carries more.
 
-**Order.** The two local lines each need the owner most in the weeks around hiring their lead, so they start a few months apart.
+**Order.** One at a time. Each line runs under its own lead before the next starts.
 
 | When | What |
 |---|---|
 | January 2027 | Online brand ad test. Validation calls for the wastewater round |
-| When the go decision is made | Cleaning: ads and job ad together; lead hired at ten booked households |
-| After the cleaning lead has run a full week alone | Wastewater round starts, with a casual technician |
-| When the deposit is saved | First laundromat |
+| February to March 2027 | Cleaning: ads and job ad together; lead hired at ten booked households |
+| By mid 2027 | Cleaning lead has run a full week alone. Wastewater course, if validation passed |
+| December 2027 | Cleaning gate: at least 25 billed hours a week and a lead running it alone. If not, pause it before 2028 |
+| 2028 | Nothing new |
+| 2029 | Wastewater round launches with a casual technician. First purchase |
+
+**One back office.** Booking, quotes, phone answering, direct debit, reviews and a monthly report are needed by the cleaning company, the wastewater round and any bought business. Built once for cleaning in 2027, it has run on real customers for two years before the first purchase.
 
 **Broking.** The round is the more useful of the two for home loans. It reaches owners of rural homes at the moment a property is bought or sold, and its referral partners (conveyancers, agents, builders) are a broker's as well. Cleaning customers are mostly older owners without a mortgage. Either list can be used for broking only with the customer's consent.
 
@@ -282,7 +298,7 @@ Kept warm at no cost. It's the vetting system for hiring a manager and for any b
 
 Nothing here needs the deposit.
 
-1. **Find out what a lender wants.** Deposit required from a buyer without property, records needed, and whether contract income counts in full. This becomes a direct question once commercial accreditation is in place.
+1. **Find out what equipment finance and seller finance can cover.** What share of a laundromat's or hire business's price can be financed on its equipment, and what records a financier needs. This becomes a direct question once commercial accreditation is in place.
 2. **Get the paperwork lender-ready:** two years of tax returns, contract history, a savings record in a separate account.
 3. **Ask for the figures on the Adelaide CBD laundromat** (Versace Business Services): card settlement reports, lease term, machine list, reason for sale.
 4. **Write to the owners of the nearest laundromats,** starting with Suds McBubbles and Goolwa Laundromat. Off-market purchases take months, and those owners are the likeliest to offer seller finance.
@@ -290,6 +306,8 @@ Nothing here needs the deposit.
 6. **Collect figures on every laundromat that's listed,** to learn what normal looks like.
 7. **Run the online brand's ad test and the wastewater validation calls** (registered system counts from each council, three local prices, who controls the handover at a new build).
 8. **Look again in late January,** when brokers expect new listings.
+
+**Contact rule.** These calls and letters are made by the owner. No research session contacts a broker, agent or seller.
 
 ## 9. What isn't known
 
