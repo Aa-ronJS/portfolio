@@ -19,7 +19,8 @@ Stop contracting and become a full-time business owner as soon as it can be done
 
 **The position this starts from:**
 
-- The first purchase is planned for 2029. The lines started before then are the cheap ones.
+- The first purchase is planned for 2028. The lines started before then are the cheap ones.
+- Contracting continues until business income has replaced it.
 - The models assume $60,000 to $100,000 a year goes into purchases from then.
 - No property is offered to a lender as security. Debt sits inside the company, secured on equipment.
 - A mortgage broking qualification is under way, as a second income.
@@ -28,19 +29,19 @@ Stop contracting and become a full-time business owner as soon as it can be done
 
 ## 2. The plan in one page
 
-**Start three cheap lines in 2027, buy the first business in 2029, and add one purchase at a time after that.**
+**Start three cheap lines in 2027, buy the first business in 2028, and add one purchase at a time after that.**
 
 | When | What happens |
 |---|---|
 | 2027 | Online brand tested. Cleaning company started and handed to its lead. Wastewater round validated |
-| 2028 | Nothing new starts. Whatever is running is run by its lead. Listings watched; a deal agreed for 2029 |
-| 2029 | First purchase, about $250,000 to $300,000, with about $90,000 cash and the rest seller and equipment finance. Wastewater round launched |
-| 2030 | Contracting becomes optional once twelve months of real results cover living costs |
-| 2030 onward | One purchase at a time: more laundromats, or hire businesses that share customers and systems |
+| Early 2028 | Wastewater round launched with a casual technician |
+| Second half of 2028 | First purchase, about $250,000 to $300,000, with about $90,000 cash and the rest seller and equipment finance |
+| 2029 | Twelve months of real results from the first purchase. Second purchase |
+| 2030 onward | One purchase at a time: more laundromats, or hire businesses that share customers and systems. Contracting stops once business income has replaced it |
 
 **The first purchase is either an unattended laundromat or a hire business with a manager in place.** The hire business pays more and can grow. It has to prove its profit after a real manager's wage. If none does, the laundromat is the purchase that needs no manager.
 
-**The laundromat snowball still works, starting from 2029.** Buy a shop, put all outside income and all shop income onto its debt until it's cleared, then repeat.
+**The laundromat snowball still works, starting from the first purchase.** Buy a shop, put all outside income and all shop income onto its debt until it's cleared, then repeat.
 
 | Stage | Timing from the first purchase, with $80,000 a year going in |
 |---|---|
@@ -233,7 +234,7 @@ Three more lines run alongside the laundromats, the broking and the contract. Ea
 
 **The one clash with the rules in section 1.** The wastewater plan has the owner doing the visits for the first year, two days a week. That is field work, and it competes with the contract roster and the broking. The fix is a casual technician from the first customer, paid by the hour. Each visit still leaves $40 to $60 at those prices. The owner takes the course so reports can be signed off and a shift covered.
 
-**What they cost the first purchase.** The 2027 spend is capped at about $27,000: the cleaning start, the wastewater validation and course, and the ad tests. The wastewater launch, at $10,000 to $15,000, waits until 2029. If the lines return nothing, the first purchase settles two to three months later, or the seller carries more.
+**What they cost the first purchase.** The 2027 spend is capped at about $27,000: the cleaning start, the wastewater validation and course, and the ad tests. The wastewater launch, at $10,000 to $15,000, follows in early 2028.
 
 **Order.** One at a time. Each line runs under its own lead before the next starts.
 
@@ -242,11 +243,11 @@ Three more lines run alongside the laundromats, the broking and the contract. Ea
 | January 2027 | Online brand ad test. Validation calls for the wastewater round |
 | February to March 2027 | Cleaning: ads and job ad together; lead hired at ten booked households |
 | By mid 2027 | Cleaning lead has run a full week alone. Wastewater course, if validation passed |
-| December 2027 | Cleaning gate: at least 25 billed hours a week and a lead running it alone. If not, pause it before 2028 |
-| 2028 | Nothing new |
-| 2029 | Wastewater round launches with a casual technician. First purchase |
+| December 2027 | Cleaning review: the target is 25 billed hours a week and a lead running it alone |
+| Early 2028 | Wastewater round launches with a casual technician |
+| Second half of 2028 | First purchase |
 
-**One back office.** Booking, quotes, phone answering, direct debit, reviews and a monthly report are needed by the cleaning company, the wastewater round and any bought business. Built once for cleaning in 2027, it has run on real customers for two years before the first purchase.
+**One back office.** Booking, quotes, phone answering, direct debit, reviews and a monthly report are needed by the cleaning company, the wastewater round and any bought business. Built once for cleaning in 2027, it has run on real customers for a year before the first purchase.
 
 **Broking.** The round is the more useful of the two for home loans. It reaches owners of rural homes at the moment a property is bought or sold, and its referral partners (conveyancers, agents, builders) are a broker's as well. Cleaning customers are mostly older owners without a mortgage. Either list can be used for broking only with the customer's consent.
 
