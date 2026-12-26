@@ -110,6 +110,10 @@ time goes to choosing the manager, setting targets, reading the numbers
 and buying the next business. He wants to stop contracting and own
 businesses full time as soon as it can be done, so rank options by how
 soon they cover his living costs, not by how cheap they are to enter.
+He is willing to run a business he buys for a learning period (months,
+with a set end date) and then hire a manager to replace himself. So a
+business does not need a manager already in place; it needs an owner's
+role that a hired manager can do, and enough profit to pay one.
 
 The local service business research (staffing playbook, air conditioner
 cleaning business case, the options that survived) is in `reports/` and
