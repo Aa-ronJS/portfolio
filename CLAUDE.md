@@ -142,6 +142,13 @@ He is willing to run a business he buys for a learning period (months,
 with a set end date) and then hire a manager to replace himself. So a
 business does not need a manager already in place; it needs an owner's
 role that a hired manager can do, and enough profit to pay one.
+One option he has named for that learning period: work in the business
+full time on a wage, use AI and automation to document every task and
+make it more efficient, then hire or promote a manager. Treat that as
+his choice, not as breaking the owner rule. It must follow a written
+plan with dates, measures and an exit test set before he starts, never
+improvised. The test of such a plan: the improvements must add at
+least the manager's cost in profit before he steps out.
 
 `reports/Ownership plan.md` is the summary of the ownership work; read
 it before answering a business question. It sits under a wider private
