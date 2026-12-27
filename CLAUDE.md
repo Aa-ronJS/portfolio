@@ -99,7 +99,8 @@ CRM-admin, freelance-platform or AI-gig work unless he asks for it. His
 current CV is the latest "Aaron Steele - CV.pdf" attachment in his
 Outlook sent items; read it before searching.
 
-Never list Good to Great Schools Australia ads; he has ruled them out.
+Never list Good to Great Schools Australia ads, and never suggest NiuPay
+as a prospect or outreach target; he has ruled both out.
 
 ## Email
 
