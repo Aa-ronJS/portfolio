@@ -113,6 +113,14 @@ small annoyances. Lead with the ones people would want to own or show a
 friend (`licensing/play/`), and say plainly when an idea is merely
 useful.
 
+## Houseboat blog
+
+`houseboat-blog/` is a static blog (plain HTML, no build step) for
+Aaron's houseboat / debt-free living project, built to grow an email
+list ahead of a paid guide. Not deployed yet; `houseboat-blog/README.md`
+lists what is left. The rules page makes legal claims: keep every one
+linked to its official source and update its "checked" date.
+
 ## Broking
 
 Aaron's broking work (building a large book of home-loan trail clients)
