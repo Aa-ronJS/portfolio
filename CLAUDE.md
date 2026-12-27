@@ -97,7 +97,15 @@ his other repositories and recent sessions, and check his Outlook sent
 items for anything a file says was "not sent". This repo's notes go
 stale. Known so far: the YouTube channel engine lives in the private
 `Autochannels` repo (start with its `CLAUDE.md`), and an older social
-post scheduler is in `saquasocials`.
+post scheduler is in `saquasocials`. An earlier single channel
+(`essay-channel/`, health and fitness for single dads) sits on the
+unmerged branch `claude/automated-youtube-channel-oe12wa`, with a copy
+on his PC under `personal\youtube-channel\essay-channel`. About 60
+other unmerged branches on this repo each hold a started project:
+`git ls-remote --heads origin` is the index. Work done on his PC
+(Kept in Oil and the paid-ads method under `personal\portrait-shop`
+and `personal\paid-ads-machine`) is not in any repo; its documents
+are copied to his Google Drive folder "Claude".
 
 ## Email
 
