@@ -90,6 +90,15 @@ When something keeps failing, don't report the failure and stop. Work
 out why the method failed, change the method, record the lesson where
 the next session will read it, and rerun.
 
+## Aaron's other projects are not all in this repo
+
+Before answering "what have I built" or "what have I forgotten", list
+his other repositories and recent sessions, and check his Outlook sent
+items for anything a file says was "not sent". This repo's notes go
+stale. Known so far: the YouTube channel engine lives in the private
+`Autochannels` repo (start with its `CLAUDE.md`), and an older social
+post scheduler is in `saquasocials`.
+
 ## Email
 
 Use Aaron's **Outlook** for anything to do with sending email, drafts
