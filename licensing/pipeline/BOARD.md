@@ -8,7 +8,7 @@ Built by `pipeline.py` from `ideas.json`. Don't edit this file by hand.
 
 | Idea | Stage | Score /14 | Odds | Worth (expected) | Patent money? | Next step |
 |------|-------|-----------|------|------------------|---------------|-----------|
-| [Cat Picasso scratch-art wrap](../play/cat-picasso.md) | sized | 10 | 7% | A$39,200 | Not yet. Prove it first. | Problem probe: ask 10 companies about the problem only. Then bench test and 10 strangers. |
+| [Cat Picasso scratch-art wrap](../play/cat-picasso.md) | pitching | 10 | 7% | A$39,200 | No more patent money until a company commits. | Follow up on days 7, 21, 45 and 90. |
 | [Paddle wear marks](../4-paddle-wear-marks.md) | sized | 12 | 6% | A$22,950 | Not yet. Prove it first. | Problem probe: ask 10 companies about the problem only. Then bench test and 10 strangers. |
 | [Reproof tab](../1-reproof-tab.md) | sized | 13 | 10% | A$21,750 | Not yet. Prove it first. | Problem probe: ask 10 companies about the problem only. Then bench test and 10 strangers. |
 | [Dishwasher door-popper](../6-dishwasher-door-pop.md) | sized | 12 | 6% | A$18,900 | Not yet. Prove it first. | Problem probe: ask 10 companies about the problem only. Then bench test and 10 strangers. |

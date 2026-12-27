@@ -1,7 +1,19 @@
 # Cat Picasso: pitch kit
 
-Everything needed to pitch, in the order to use it. Nothing has been
-sent.
+Everything needed to pitch, in the order to use it.
+
+## What has been sent
+
+Check Aaron's Outlook sent items before saying nothing has gone out.
+
+| Date | Company | Result |
+|------|---------|--------|
+| 11 Nov 2026 | Petmate (Petmate-ideas@petmate.com) | Declined 3 Dec 2026: "does not align with our current strategy". Invited future ideas |
+| 11 Nov 2026 | Suck UK (info@suck.uk.com) | No reply. No follow-up sent |
+
+Both went as a short text email with no sell sheet attached, no
+prototype and no video. Kikkerland, Kazoo and Omlet have not been
+tried.
 
 ## What's ready
 
