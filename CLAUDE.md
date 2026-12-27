@@ -134,6 +134,10 @@ matches his contracting take-home without needing his own hours, as fast
 as possible, so rank options by how soon they get him there, not by how
 cheap they are to enter. Income that needs his hours does not count
 toward that goal, though it counts as cash for buying.
+His test for the finished set-up: he can decide at any point to do
+nothing for six months and nothing breaks. So anything he owns must
+run that long without him once its handover is done, and any work he
+does himself must be something he can drop and pick up again.
 He is willing to run a business he buys for a learning period (months,
 with a set end date) and then hire a manager to replace himself. So a
 business does not need a manager already in place; it needs an owner's
