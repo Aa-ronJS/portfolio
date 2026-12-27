@@ -90,6 +90,16 @@ Keep replies short. Give the answer and the one or two things he needs
 to act on, in a few lines. Put the detail in a file and say where it
 is. He has said more than once that long replies drown him in detail.
 
+Never call a business, listing or idea good, or recommend it, on a
+first pass. Before it reaches him, run the kill checks on what is
+public: who actually does the work, profit after paying people to
+replace the owners, whether it rests on the owner's licence, and
+whether it is still for sale. Then label it one of three ways: ruled
+out, not yet screened, or passed. Public pages can rule a business out
+but cannot rule it in; only its books can, so nothing is "passed"
+without them. This rule exists because first-pass picks kept failing
+on a second look.
+
 When totalling his income, plans or options, list every source first:
 every document he has shared, every report here, and every project in
 this repo (Chasem, licensing, the setup kit and course, broking, the
