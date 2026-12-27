@@ -86,6 +86,10 @@ Don't pad answers with generic advice on things he already does well
 (his contracting career, client relationships, his own plan). Answer
 what was asked; add only what he couldn't have known.
 
+Keep replies short. Give the answer and the one or two things he needs
+to act on, in a few lines. Put the detail in a file and say where it
+is. He has said more than once that long replies drown him in detail.
+
 When totalling his income, plans or options, list every source first:
 every document he has shared, every report here, and every project in
 this repo (Chasem, licensing, the setup kit and course, broking, the
