@@ -139,8 +139,10 @@ property and equipment while his contract income lasts; one handover at
 a time, about two months apart. The plan's fastest engine is taking
 over businesses from retiring owners, paid from profit over about four
 years, with the senior employee running it for a stake
-(`reports/buyout_model.py`). Profit stays in the companies until he
-stops contracting. Buying an existing storage yard or
+(`reports/buyout_model.py`). The base case relies only on his contract
+and the buyouts. Cleaning, the wastewater round, the online brands and
+broking income are upside: set up to run if they work, never counted in
+the base case. Profit stays in the companies until he stops contracting. Buying an existing storage yard or
 hire business is in; starting a storage yard from scratch is out.
 Never contact a broker, agent or seller, or submit an enquiry form,
 without Aaron's explicit yes in chat.
