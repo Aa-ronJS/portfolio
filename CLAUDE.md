@@ -90,6 +90,15 @@ When something keeps failing, don't report the failure and stop. Work
 out why the method failed, change the method, record the lesson where
 the next session will read it, and rerun.
 
+## Job hunting
+
+Aaron is a senior business analyst (government and enterprise programs).
+When he asks about roles or contracts, look for business analyst
+contracts through recruiters and job boards. Do not pitch HubSpot,
+CRM-admin, freelance-platform or AI-gig work unless he asks for it. His
+current CV is the latest "Aaron Steele - CV.pdf" attachment in his
+Outlook sent items; read it before searching.
+
 ## Email
 
 Use Aaron's **Outlook** for anything to do with sending email, drafts
