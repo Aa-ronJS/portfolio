@@ -115,8 +115,11 @@ business on sales, pricing, systems or anything else, even part time or
 "on growth". Growth work is done by people the business pays; his own
 time goes to choosing the manager, setting targets, reading the numbers
 and buying the next business. He wants to stop contracting and own
-businesses full time as soon as it can be done, so rank options by how
-soon they cover his living costs, not by how cheap they are to enter.
+businesses full time as soon as it can be done. His goal is income that
+matches his contracting take-home without needing his own hours, as fast
+as possible, so rank options by how soon they get him there, not by how
+cheap they are to enter. Income that needs his hours does not count
+toward that goal, though it counts as cash for buying.
 He is willing to run a business he buys for a learning period (months,
 with a set end date) and then hire a manager to replace himself. So a
 business does not need a manager already in place; it needs an owner's
