@@ -23,12 +23,12 @@ def deal_rate(age, profit, seller, partner, term=48, dip=0.8, dip_months=6):
     s = seller if age < term else 0
     return p * (1 - s) * (1 - partner) * (1 - TAX)
 
-def run(profit=150_000, seller=0.40, partner=0.25, first=6, gap=5, deals=4, fail_every=0, case="middle"):
+def run(profit=150_000, seller=0.40, partner=0.25, first=6, gap=5, deals=4, fail_every=0, case="middle", term=48):
     closes = [first + i * gap for i in range(deals)]
     good = [c for i, c in enumerate(closes) if not (fail_every and (i + 1) % fail_every == 0)]
     hit = None; rows = {}
     for m in range(0, 61):
-        r = sum(deal_rate(m - c, profit, seller, partner) for c in good) + plan_rate(case, m)
+        r = sum(deal_rate(m - c, profit, seller, partner, term) for c in good) + plan_rate(case, m)
         if hit is None and r >= TARGET: hit = m
         if m in (12, 18, 24, 30, 36, 48): rows[m] = r
     return hit, rows, len(closes) * CASH_PER_DEAL
@@ -45,6 +45,8 @@ if __name__ == "__main__":
         ("Every third deal fails, 6 attempted", dict(fail_every=3, deals=6)),
         ("Deals take twice as long to find (every 10 months)", dict(gap=10)),
         ("First deal slips to January 2028", dict(first=12)),
+        ("Seller wants a fuller price: 60% for five years, 6 deals", dict(seller=0.60, term=60, deals=6)),
+        ("Fuller price, larger businesses: $250k profit, 60% for five years, 4 deals", dict(profit=250_000, seller=0.60, term=60, deals=4)),
     ]
     for name, kw in scenarios:
         print(name)
