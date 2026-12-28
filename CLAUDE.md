@@ -86,6 +86,12 @@ Don't pad answers with generic advice on things he already does well
 (his contracting career, client relationships, his own plan). Answer
 what was asked; add only what he couldn't have known.
 
+When he asks for business ideas or "what else", don't offer a handful
+off one search each. Sweep whole classes of business against his tests,
+start from what is actually for sale with stated profit, deduct a
+manager's wage, check each idea before presenting it, and report only
+what beats the options he already has.
+
 When something keeps failing, don't report the failure and stop. Work
 out why the method failed, change the method, record the lesson where
 the next session will read it, and rerun.
