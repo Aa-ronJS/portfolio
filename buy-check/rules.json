@@ -7,5 +7,16 @@
   "max_cost_share": 0.34,
   "fee_rate": 0.0,
   "guess_low_share": 0.8,
-  "bulky_needs_strong": true
+  "bulky_needs_strong": true,
+  "target_weekly_profit": 1000,
+  "target_weekly_buys": 14,
+  "target_weekly_spend": 630,
+  "float_cap": 5000,
+  "overhead_per_sale": 15,
+  "markdown_days": [
+    21,
+    42,
+    60
+  ],
+  "bolo_days": 45
 }

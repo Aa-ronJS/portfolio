@@ -46,7 +46,13 @@ say which and why in one sentence. Do not soften a SKIP and do not
 second-guess the number; if the rules are wrong, that is what `review`
 is for.
 
-**Afterwards.** "Bought 12 for 20" -> `verdict.py bought 12 20`. "12
+**Buy list first.** Before step 1, run `python3 buy-check/verdict.py
+bolo`. If the item is on it, reply with its top price and stop: no
+screenshots needed. "What's on the buy list" prints the list.
+
+**Afterwards.** "How was the week" -> `verdict.py week`; give him the
+three lines and the price drops, and the one fix from
+`buy-check/MODEL.md` for any line that is off. "Bought 12 for 20" -> `verdict.py bought 12 20`. "12
 sold for 105" -> `verdict.py sold 12 105`. "How are the buys going" ->
 `verdict.py review`, and only suggest changing `buy-check/rules.json`
 when review says there are enough finished buys.

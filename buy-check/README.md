@@ -17,6 +17,11 @@ The screenshots are the only route to sold data. eBay blocks automated
 requests to its site (tested from here: 403), and its sold-items API is
 for approved partners only. Do not try to get around either.
 
+`MODEL.md` is the business this tool serves: 14 buys a week for $1,000
+a week profit on a $5,000 float. `verdict.py bolo` prints the buy list
+(items already cleared, with top prices) and `verdict.py week` scores
+the last seven days against the targets at the bottom of `rules.json`.
+
 ## The rules (`rules.json`)
 
 | Setting | Now | Meaning |

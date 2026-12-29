@@ -12,6 +12,8 @@ and keeps the ledger that shows whether the rules are any good.
   verdict.py bought 12 20        # paid $20 for check 12
   verdict.py sold   12 105       # it sold for $105
   verdict.py review              # how the rules are doing
+  verdict.py bolo                # buy list: cleared items and top prices
+  verdict.py week                # last 7 days against the targets
 """
 import argparse
 import csv
@@ -40,6 +42,13 @@ DEFAULT_RULES = {
     "fee_rate": 0.0,
     "guess_low_share": 0.8,
     "bulky_needs_strong": True,
+    "target_weekly_profit": 1000,
+    "target_weekly_buys": 14,
+    "target_weekly_spend": 630,
+    "float_cap": 5000,
+    "overhead_per_sale": 15,
+    "markdown_days": [21, 42, 60],
+    "bolo_days": 45,
 }
 
 
@@ -300,6 +309,91 @@ def cmd_review(a):
     if len(sold) + len(stuck) < 10:
         print("Too few finished buys to change the rules yet (need 10).")
 
+def cmd_bolo(a):
+    """The buy list: things already cleared, with the most to pay."""
+    rules = load_rules()
+    today = a.date or dt.date.today().isoformat()
+    latest = {}
+    for r in read_ledger(a.ledger):
+        key = (r.get("query") or r.get("item") or "").strip().lower()
+        if key:
+            latest[key] = r  # later rows replace earlier ones
+    keep = []
+    for r in latest.values():
+        age = days_between(r.get("date"), today)
+        top = num(r.get("max_buy"))
+        if (r.get("verdict") in ("BUY", "OFFER") and top and age is not None
+                and 0 <= age <= rules["bolo_days"]):
+            keep.append((top, r))
+    if not keep:
+        print("Buy list is empty. Every item that passes a check lands here "
+              "for %d days." % rules["bolo_days"])
+        return
+    print("Buy on sight, up to the price shown (checked in the last %d "
+          "days):" % rules["bolo_days"])
+    for top, r in sorted(keep, key=lambda x: -x[0]):
+        print("  %-6s %s  (sells about %s)" % (
+            money(top), r["item"], money(num(r.get("price_used")) or 0)))
+
+
+def cmd_week(a):
+    """Scorecard: the last 7 days against the targets in rules.json."""
+    rules = load_rules()
+    today = a.date or dt.date.today().isoformat()
+    rows = read_ledger(a.ledger)
+
+    def this_week(date_text):
+        d = days_between(date_text, today)
+        return d is not None and 0 <= d < 7
+
+    buys = [r for r in rows if num(r.get("bought_price")) is not None]
+    wk_buys = [r for r in buys if this_week(r.get("bought_date"))]
+    wk_sold = [r for r in buys if num(r.get("sold_price")) is not None
+               and this_week(r.get("sold_date"))]
+    stock = [r for r in buys if num(r.get("sold_price")) is None]
+    spend = sum(num(r["bought_price"]) for r in wk_buys)
+    takings = sum(num(r["sold_price"]) for r in wk_sold)
+    gross = sum(num(r["sold_price"]) - num(r["bought_price"])
+                for r in wk_sold)
+    net = gross - rules["overhead_per_sale"] * len(wk_sold)
+    tied_up = sum(num(r["bought_price"]) for r in stock)
+
+    def mark(ok):
+        return "ok " if ok else "LOW"
+
+    print("Week to %s" % today)
+    print("  %s Profit   %s of %s  (%d sold for %s, after %s a sale in "
+          "costs)" % (mark(net >= rules["target_weekly_profit"]), money(net),
+                      money(rules["target_weekly_profit"]), len(wk_sold),
+                      money(takings), money(rules["overhead_per_sale"])))
+    print("  %s Bought   %d of %d, spent %s of %s" % (
+        mark(len(wk_buys) >= rules["target_weekly_buys"]), len(wk_buys),
+        rules["target_weekly_buys"], money(spend),
+        money(rules["target_weekly_spend"])))
+    over = tied_up > rules["float_cap"]
+    print("  %s Stock    %d items, %s tied up (cap %s)" % (
+        "HIGH" if over else "ok ", len(stock), money(tied_up),
+        money(rules["float_cap"])))
+    if over:
+        print("       Stop buying until stock is back under the cap.")
+
+    d1, d2, d3 = rules["markdown_days"]
+    due = []
+    for r in stock:
+        age = days_between(r.get("bought_date"), today)
+        if age is None or age < d1:
+            continue
+        act = ("clear it this week at any price" if age >= d3 else
+               "drop 30%" if age >= d2 else "drop 15%")
+        due.append((age, r, act))
+    if due:
+        print("  Price drops due:")
+        for age, r, act in sorted(due, key=lambda x: -x[0]):
+            print("    #%s %s, %d days: %s" % (r["id"], r["item"], age, act))
+    if len(wk_buys) < rules["target_weekly_buys"]:
+        print("  Buying is the shortfall: next week's sales come from this "
+              "week's buys.")
+
 
 def main(argv=None):
     p = argparse.ArgumentParser(description="Buy-check verdict and ledger")
@@ -337,6 +431,8 @@ def main(argv=None):
         s.set_defaults(fn=fn)
 
     sub.add_parser("review").set_defaults(fn=cmd_review)
+    sub.add_parser("bolo", help="buy list").set_defaults(fn=cmd_bolo)
+    sub.add_parser("week", help="weekly scorecard").set_defaults(fn=cmd_week)
 
     a = p.parse_args(argv)
     a.fn(a)

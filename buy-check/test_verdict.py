@@ -113,6 +113,35 @@ class Ledger(unittest.TestCase):
         self.assertIn("Sitting more than 60 days", rev)
         self.assertIn("1 bought against the verdict", rev)
 
+    def test_bolo_lists_passes_and_expires(self):
+        self.assertIn("empty", self.run_cli("bolo").stdout)
+        self.run_cli("check", "--item", "Drill", "--query", "makita dhp481",
+                     "--sold", "95,110,89,120,105", "--active-count", "4")
+        self.run_cli("check", "--item", "Junk", "--sold", "5,6,7,8,9",
+                     "--active-count", "2")
+        out = self.run_cli("bolo").stdout
+        self.assertIn("$35", out)
+        self.assertIn("Drill", out)
+        self.assertNotIn("Junk", out)
+        self.today = "2026-03-01"
+        self.assertIn("empty", self.run_cli("bolo").stdout)
+
+    def test_week_scorecard(self):
+        for name in ("Amp", "Lens"):
+            self.run_cli("check", "--item", name, "--sold",
+                         "150,160,140,150,155", "--active-count", "4")
+        self.run_cli("bought", "1", "45")
+        self.run_cli("bought", "2", "40")
+        self.today = "2026-01-25"
+        self.run_cli("sold", "1", "150")
+        out = self.run_cli("week").stdout
+        self.assertIn("Profit   $90 of $1000", out)  # 150-45-15
+        self.assertIn("LOW Bought   0 of 14", out)
+        self.assertIn("1 items, $40 tied up", out)
+        self.assertIn("#2 Lens, 24 days: drop 15%", out)
+        self.today = "2026-03-10"
+        self.assertIn("clear it this week", self.run_cli("week").stdout)
+
     def test_unknown_id_is_a_plain_message(self):
         out = self.run_cli("bought", "9", "5")
         self.assertIn("No check #9", out.stderr)
