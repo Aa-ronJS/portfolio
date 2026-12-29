@@ -1,0 +1,32 @@
+{
+  "_comment": "Places /source reads each morning with page_text.js. Only sites whose robots.txt allows reading. {q} is replaced by a buy-list search. Australia-wide; keep only lots the seller will deliver.",
+  "premium_percent_default": 19,
+  "sources": [
+    {
+      "name": "Grays",
+      "url": "https://www.grays.com/search?q={q}",
+      "how": "Search each buy-list item, any state. Keep only lots with a delivery option; add the delivery charge as --ship-in.",
+      "premium_percent": 19
+    },
+    {
+      "name": "Allbids",
+      "url": "https://www.allbids.com.au/",
+      "how": "Search each buy-list item. Keep only lots that can be freighted; add the freight as --ship-in.",
+      "premium_percent": 19
+    },
+    {
+      "name": "Lloyds",
+      "url": "https://www.lloydsauctions.com.au/online/current/",
+      "how": "Current auctions, any state. Keep only lots with delivery.",
+      "premium_percent": 19
+    },
+    {
+      "name": "Evans Clarke",
+      "url": "https://www.evansclarke.com.au/",
+      "how": "Pickup only in Adelaide. Skip unless Aaron asks for pickup lots.",
+      "premium_percent": 19,
+      "pickup_only": true
+    }
+  ],
+  "mail_alerts": "Optional. Gumtree and Facebook Marketplace refuse robots, so they come by email: saved-search alerts sent to Aaron's Outlook. Only list sellers who offer postage with buyer protection; skip pickup-only unless Aaron asks."
+}

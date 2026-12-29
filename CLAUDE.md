@@ -113,6 +113,23 @@ small annoyances. Lead with the ones people would want to own or show a
 friend (`licensing/play/`), and say plainly when an idea is merely
 useful.
 
+## Reselling
+
+Aaron resells second-hand goods on eBay, Marketplace and Gumtree.
+`buy-check/` decides what to buy: `/buy-check` with a photo gives BUY,
+OFFER or SKIP and a top price from eBay sold data. Start with
+`buy-check/README.md`; the business plan it serves ($1,000 a week on a
+$10,000 float, Australia-wide, delivered goods only, one `/batch`
+session a week) is `buy-check/MODEL.md`. That plan is an untested
+design: read its status section first, and do not present its numbers
+as results until `market.py supply` has real data behind it. The verdict comes from `verdict.py`, never from
+memory or asking prices. `/source` is the morning scan for things to
+buy; `buy-check/AUTOMATION.md` says what runs by itself. eBay, Gumtree
+and Facebook pages must never be fetched by robot or through a scraping
+service: eBay data comes only through its official API (`market.py`),
+the other two through alert emails in Outlook. Claude never bids, buys
+or messages a seller.
+
 ## Broking
 
 Aaron's broking work (building a large book of home-loan trail clients)

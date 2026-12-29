@@ -1,0 +1,24 @@
+{
+  "_comment": "Thresholds for verdict.py. Change the numbers here, not in the code. Run `python3 buy-check/verdict.py review` before loosening any of them.",
+  "min_sold": 5,
+  "strong_sell_through": 50,
+  "min_sell_through": 20,
+  "min_profit": 60,
+  "max_cost_share": 0.34,
+  "fee_rate": 0.134,
+  "guess_low_share": 0.8,
+  "bulky_needs_strong": true,
+  "target_weekly_profit": 1000,
+  "target_weekly_buys": 14,
+  "target_weekly_spend": 1500,
+  "float_cap": 10000,
+  "overhead_per_sale": 13.5,
+  "markdown_days": [
+    21,
+    42,
+    60
+  ],
+  "bolo_days": 45,
+  "strong_cost_share": 0.5,
+  "hold_days": 3
+}
