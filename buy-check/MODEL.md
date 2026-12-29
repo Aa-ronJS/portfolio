@@ -5,6 +5,38 @@ for half of what they sell for after fees. Once a week: photograph the
 lot, list the lot, pack what sold, courier collects. Finding and pricing
 are automatic (`AUTOMATION.md`).
 
+## Status: a design, not a result
+
+Nothing below has been run with real money. Before any float goes in or
+paperwork is filed, run the free trial: turn on the market watch
+(`AUTOMATION.md` setup steps 1 to 3), wait three weeks, then
+`python3 buy-check/market.py supply`. It counts how many buys a week the
+market actually offered at these rules' prices, split by price band.
+That number replaces the 14 in this plan, and the float and profit
+scale with it.
+
+Tested and sourced: the verdict arithmetic, eBay's fee and free
+allowance, the GST credit on second-hand stock, Sendle door pickup, and
+reading the auction sites. Assumed, in order of how much rides on them:
+
+1. **Supply.** That 14 strong sellers a week can be bought delivered at
+   half their after-fee price. No evidence yet. On eBay itself, auctions
+   with bids usually close near market price, so expect most finds to be
+   mispriced Buy It Now listings and bundles. The 9 and 5 in the sourcing
+   table are placeholders.
+2. **Sale price and speed.** That 12 of 14 sell at the median within
+   about four weeks. A 5-business-day handling time will slow that by an
+   unknown amount, and price drops will pull the average below median.
+3. **Duds.** 2 in 14, for used goods bought unseen by post.
+4. **The sold data.** Built from last-hour auction prices and vanished
+   listings; an estimate, not eBay's own sold figures, and the collector
+   has not yet run against the real API.
+5. **Time.** 2.5 hours leaves out buyer messages, returns and BAS.
+   Allow 4.
+6. **The 3-day police hold** is a reading of an old summary of the Act.
+
+Profit figures are before income tax.
+
 ## The machine
 
 | | Each week |

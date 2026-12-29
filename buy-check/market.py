@@ -14,7 +14,8 @@ Needs EBAY_CLIENT_ID and EBAY_CLIENT_SECRET (a free eBay developer
   market.py collect            # hourly: record sales for every watched search
   market.py numbers "<query>"  # the --sold/--active-count args for verdict.py
   market.py buylist            # run every watched search through the rules
-  market.py deals              # eBay listings priced under their top price
+  market.py deals              # buy-now listings under top price, auctions to bid
+  market.py supply             # how many buys a week the market really offers
 """
 import argparse
 import base64
@@ -167,7 +168,7 @@ def record_query(state, query, auctions, fixed, fixed_total, when):
         mins = (ends - when).total_seconds() / 60
         if 0 <= mins <= WINDOW_MIN:
             sold[it["itemId"]] = {"p": price, "d": ends.date().isoformat(),
-                                  "k": "auction"}
+                                  "k": "auction", "s": postage_of(it)}
 
     if fixed is not None:
         seen = {i["itemId"]: price_of(i) for i in fixed
@@ -283,42 +284,127 @@ def cmd_buylist(a):
     print("Re-scored %d searches; %d still learning." % (done, waiting))
 
 
-def cmd_deals(a, fetch=http):
-    """Live eBay listings priced at or under the buy list's top price."""
-    today = a.date or dt.date.today().isoformat()
-    tops = {}
-    for r in verdict.read_ledger(a.ledger):
+def tops_by_query(ledger, today):
+    """Current top price for each search that is a live BUY."""
+    out = {}
+    for r in verdict.read_ledger(ledger):
         if r.get("query"):
-            tops[r["query"].lower()] = r
+            out[r["query"].lower()] = r
+    live = {}
+    for q, r in out.items():
+        top = verdict.num(r.get("max_buy"))
+        age = verdict.days_between(r.get("date"), today)
+        if top and r.get("verdict") in ("BUY", "OFFER") \
+                and age is not None and age <= 45:
+            live[q] = top
+    return live
+
+
+def cmd_deals(a, fetch=http):
+    """Buy It Now listings at or under top price, and auctions closing
+    in the next day with the most to bid. A low bid on an auction that
+    still has days to run is not a deal, so those are left out."""
+    today = a.date or dt.date.today().isoformat()
+    when = now()
+    tops = tops_by_query(a.ledger, today)
     token = get_token(fetch)
-    found = []
+    found, bids = [], []
+    log = load("deals_log.json", {})
     for q in watched(a.watch):
-        r = tops.get(q.lower())
-        top = verdict.num((r or {}).get("max_buy"))
-        age = verdict.days_between((r or {}).get("date"), today)
-        if not top or r.get("verdict") not in ("BUY", "OFFER") \
-                or age is None or age > 45:
+        top = tops.get(q.lower())
+        if not top:
             continue
         try:
-            items, _ = search(token, q, "FIXED_PRICE|AUCTION", "price", 50,
-                              fetch)
+            fixed, _ = search(token, q, "FIXED_PRICE", "price", 50, fetch)
+            auctions, _ = search(token, q, "AUCTION", "endingSoonest", 50,
+                                 fetch)
         except (urllib.error.URLError, KeyError, ValueError):
             continue
-        for it in items:
+        for it in fixed:
             p, post = price_of(it), postage_of(it)
-            if p is not None and post is not None and p + post <= top:
-                found.append({"query": q, "price": p, "postage": post,
-                              "top": top, "bid_to": int(top - post),
-                              "title": it.get("title"),
-                              "url": it.get("itemWebUrl"),
-                              "ends": it.get("itemEndDate"),
-                              "where": (it.get("itemLocation") or {})
-                              .get("postalCode")})
-    save("deals.json", {"date": today, "deals": found})
+            if p is None or post is None or p + post > top:
+                continue
+            found.append({"query": q, "price": p, "postage": post,
+                          "top": top, "title": it.get("title"),
+                          "url": it.get("itemWebUrl")})
+            log.setdefault(it["itemId"], {"d": today, "q": q,
+                                          "cost": p + post, "top": top})
+        for it in auctions:
+            p, post, end = price_of(it), postage_of(it), it.get("itemEndDate")
+            if p is None or post is None or not end or p + post > top:
+                continue
+            try:
+                ends = dt.datetime.fromisoformat(end.replace("Z", "+00:00"))
+            except ValueError:
+                continue
+            if 0 <= (ends - when).total_seconds() <= 86400:
+                bids.append({"query": q, "bid_to": int(top - post),
+                             "now": p, "postage": post, "ends": end,
+                             "title": it.get("title"),
+                             "url": it.get("itemWebUrl")})
+    save("deals_log.json", log)
+    save("deals.json", {"date": today, "buy_now": found, "bid": bids})
     for d in found:
-        print("$%d + $%d post (pay up to $%d) %s  %s" % (
-            d["price"], d["postage"], d["bid_to"], d["title"], d["url"]))
-    print("%d eBay listings at or under their top price." % len(found))
+        print("Buy now $%d + $%d post (top $%d) %s  %s" % (
+            d["price"], d["postage"], d["top"], d["title"], d["url"]))
+    for d in bids:
+        print("Bid to $%d (now $%d) ends %s  %s  %s" % (
+            d["bid_to"], d["now"], d["ends"], d["title"], d["url"]))
+    print("%d to buy now, %d auctions to bid on." % (len(found), len(bids)))
+
+
+def cmd_supply(a):
+    """The test the whole plan rests on: how many buys a week does the
+    market really offer at the rules' prices? Counts, over the last 28
+    days, Buy It Now listings seen at or under top price and auctions
+    that closed at or under it (ones a top-price bid would have won)."""
+    today = a.date or dt.date.today().isoformat()
+    tops = tops_by_query(a.ledger, today)
+    if not tops:
+        print("No searches priced yet. The watch needs %d days, then "
+              "`market.py buylist`." % MIN_DAYS)
+        return
+
+    def recent(d):
+        age = verdict.days_between(d, today)
+        return age is not None and 0 <= age < 28
+
+    bands = {}
+
+    def add(top, kind):
+        band = "under $150 a buy" if top < 150 else "$150 and over a buy"
+        bands.setdefault(band, {"buy_now": 0, "auction": 0})[kind] += 1
+
+    for d in load("deals_log.json", {}).values():
+        if recent(d.get("d")) and d.get("q", "").lower() in tops:
+            add(d["top"], "buy_now")
+    first = today
+    for q in watched(a.watch):
+        top = tops.get(q.lower())
+        state = load(slug(q) + ".json", None)
+        if not top or not state:
+            continue
+        first = min(first, state.get("first_seen", today))
+        for srec in state.get("sold", {}).values():
+            if srec.get("k") == "auction" and srec.get("s") is not None \
+                    and recent(srec["d"]) and srec["p"] + srec["s"] <= top:
+                add(top, "auction")
+    weeks = max(1.0, min(28, verdict.days_between(first, today) or 0) / 7.0)
+    total = 0
+    for band in sorted(bands):
+        b = bands[band]
+        n = b["buy_now"] + b["auction"]
+        total += n
+        print("%-20s %.1f a week (%d buy-now, %d winnable auctions)" % (
+            band, n / weeks, b["buy_now"], b["auction"]))
+    target = verdict.load_rules()["target_weekly_buys"]
+    per_week = total / weeks
+    print("Supply: %.1f buys a week on offer at rule prices, over %.0f "
+          "weeks, %d searches priced. Plan needs %d." % (
+              per_week, weeks, len(tops), target))
+    if per_week < target:
+        print("Short. Add searches to watch.txt before putting money in; "
+              "do not raise the cost share to close the gap.")
 
 
 def main(argv=None):
@@ -333,6 +419,7 @@ def main(argv=None):
     n.set_defaults(fn=cmd_numbers)
     sub.add_parser("buylist").set_defaults(fn=cmd_buylist)
     sub.add_parser("deals").set_defaults(fn=cmd_deals)
+    sub.add_parser("supply").set_defaults(fn=cmd_supply)
     a = p.parse_args(argv)
     a.fn(a)
 

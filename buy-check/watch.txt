@@ -53,3 +53,26 @@ garmin fenix 6
 lego 75192
 lego 10276
 lego 42115
+
+# higher ticket: fewer parcels per dollar of profit. The supply report
+# splits results by price so the data picks the band.
+sony a7 iii body
+canon eos r6 body
+fujifilm x-t4 body
+nikon z6 ii body
+canon ef 70-200mm f2.8 l is ii
+sony fe 24-70mm f2.8 gm
+sigma 150-600mm contemporary
+dji mavic 3
+dji air 2s
+garmin edge 1040
+festool ts 55
+milwaukee m18 fuel kit
+technics sl-1210
+sonos arc
+thermomix tm6
+breville oracle bes980
+dyson airwrap
+shure sm7b
+universal audio apollo twin
+roland td-17

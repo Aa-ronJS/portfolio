@@ -6,7 +6,8 @@ What runs without Aaron, and the one-off setup each part needs.
 |---|---|---|---|
 | Sold and for-sale numbers | `market.py collect` via eBay's official Browse API | Hourly, GitHub Action | eBay developer keys (below) |
 | Buy list kept current | `market.py buylist` | Sundays, same Action | 14 days of collected data |
-| eBay listings under top price | `market.py deals` | Daily, same Action | A buy list |
+| eBay buy-now listings under top price, and auctions closing within a day | `market.py deals` | Daily, same Action | A buy list |
+| Supply test: buys a week the market really offers | `market.py supply` | On request | Three weeks of watching |
 | Auction catalogues read, Australia-wide, delivered lots only | `/source` with `page_text.js` | Each morning, scheduled task | Nothing |
 | Listing, repricing, pack list | `/batch` with the week's photos | Once a week | Aaron's photos |
 | Gumtree and Marketplace (optional) | `/source` reads alert emails in Outlook | Each morning | Saved searches with email alerts |

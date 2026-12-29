@@ -133,5 +133,43 @@ class Collect(unittest.TestCase):
         self.assertEqual(len(calls), 3)  # token, auctions, fixed: no dupes
 
 
+class Supply(unittest.TestCase):
+    def test_counts_only_what_a_top_price_bid_would_have_won(self):
+        import contextlib
+        import io
+        with tempfile.TemporaryDirectory() as d:
+            old = m.DATA
+            m.DATA = os.path.join(d, "market")
+            watch = os.path.join(d, "watch.txt")
+            ledger = os.path.join(d, "ledger.csv")
+            with open(watch, "w") as f:
+                f.write("amp x\n")
+            m.verdict.write_ledger([{
+                "id": 1, "date": "2026-01-20", "item": "amp x",
+                "query": "amp x", "max_buy": 100, "verdict": "BUY"}], ledger)
+            m.save("amp-x.json", {"first_seen": "2026-01-01", "sold": {
+                "won": {"p": 80, "s": 15, "d": "2026-01-18", "k": "auction"},
+                "dear": {"p": 95, "s": 15, "d": "2026-01-18", "k": "auction"},
+                "nopost": {"p": 10, "s": None, "d": "2026-01-18",
+                           "k": "auction"},
+                "gone": {"p": 50, "d": "2026-01-18", "k": "gone"}}})
+            m.save("deals_log.json", {
+                "b1": {"d": "2026-01-19", "q": "amp x", "cost": 90,
+                       "top": 100},
+                "old": {"d": "2025-10-01", "q": "amp x", "cost": 90,
+                        "top": 100}})
+            out = io.StringIO()
+            try:
+                with contextlib.redirect_stdout(out):
+                    m.cmd_supply(types.SimpleNamespace(
+                        ledger=ledger, watch=watch, date="2026-01-22"))
+            finally:
+                m.DATA = old
+        text = out.getvalue()
+        self.assertIn("(1 buy-now, 1 winnable auctions)", text)
+        self.assertIn("Supply: 0.7 buys a week", text)  # 2 over 3 weeks
+        self.assertIn("Short.", text)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -11,7 +11,9 @@ Read `buy-check/AUTOMATION.md` once if you have not this session.
    and `python3 buy-check/verdict.py week` (is stock over the cap? if
    so, say so first and list nothing but price drops).
 2. **eBay.** Read `buy-check/market/deals.json` if it is from today:
-   eBay listings already at or under their top price.
+   `buy_now` are listings at or under top price right now; `bid` are
+   auctions closing within a day, each with the most to bid. Never list
+   an auction with days left as a deal.
 3. **Auctions.** For each entry in `buy-check/sources.json`, read the
    page with `node buy-check/page_text.js <url>` and follow its links to
    current lots anywhere in Australia. Skip sources marked
