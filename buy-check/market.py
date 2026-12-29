@@ -181,14 +181,23 @@ def record_query(state, query, auctions, fixed, fixed_total, when):
             for item_id, p in snap.get("items", {}).items():
                 if item_id not in seen and item_id not in sold:
                     sold[item_id] = {"p": p, "d": today, "k": "gone"}
+        # Remember every buy-now listing and its delivered price the first
+        # day it is seen, so `supply` can count bargains looking back.
+        offers = state.setdefault("offers", {})
+        for i in fixed:
+            p, post = price_of(i), postage_of(i)
+            if p is not None and post is not None:
+                o = offers.setdefault(i["itemId"], {"d": today, "c": p + post})
+                o["c"] = min(o["c"], p + post)  # a later price cut counts
         if snap.get("date") != today:
             state["fixed"] = {"date": today, "items": seen,
                               "complete": fixed_total <= len(fixed) + 5}
         state["active"] = fixed_total + len(auctions)
 
     cutoff = (when.date() - dt.timedelta(days=KEEP_DAYS)).isoformat()
-    for item_id in [k for k, v in sold.items() if v["d"] < cutoff]:
-        del sold[item_id]
+    for book in (sold, state.get("offers", {})):
+        for item_id in [k for k, v in book.items() if v["d"] < cutoff]:
+            del book[item_id]
     return state
 
 
@@ -375,9 +384,6 @@ def cmd_supply(a):
         band = "under $150 a buy" if top < 150 else "$150 and over a buy"
         bands.setdefault(band, {"buy_now": 0, "auction": 0})[kind] += 1
 
-    for d in load("deals_log.json", {}).values():
-        if recent(d.get("d")) and d.get("q", "").lower() in tops:
-            add(d["top"], "buy_now")
     first = today
     for q in watched(a.watch):
         top = tops.get(q.lower())
@@ -385,6 +391,9 @@ def cmd_supply(a):
         if not top or not state:
             continue
         first = min(first, state.get("first_seen", today))
+        for o in state.get("offers", {}).values():
+            if recent(o["d"]) and o["c"] <= top:
+                add(top, "buy_now")
         for srec in state.get("sold", {}).values():
             if srec.get("k") == "auction" and srec.get("s") is not None \
                     and recent(srec["d"]) and srec["p"] + srec["s"] <= top:

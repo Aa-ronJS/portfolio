@@ -51,6 +51,15 @@ class Record(unittest.TestCase):
                            T0 + dt.timedelta(days=1))
         self.assertEqual(s["sold"], {})
 
+    def test_buy_now_offers_are_remembered_with_postage(self):
+        a = fixed("x", 150)
+        a["shippingOptions"] = [{"shippingCost": {"value": "10"}}]
+        s = m.record_query({}, "q", [], [a, fixed("pickup", 90)], 2, T0)
+        self.assertEqual(s["offers"], {"x": {"d": "2026-01-10", "c": 160.0}})
+        a["price"]["value"] = "100"   # a price cut counts, first date stays
+        s = m.record_query(s, "q", [], [a], 1, T0 + dt.timedelta(days=1))
+        self.assertEqual(s["offers"]["x"], {"d": "2026-01-10", "c": 110.0})
+
     def test_old_sales_age_out(self):
         s = {"sold": {"old": {"p": 1, "d": "2025-01-01", "k": "auction"}}}
         self.assertEqual(m.record_query(s, "q", [], None, 0, T0)["sold"], {})
@@ -147,17 +156,16 @@ class Supply(unittest.TestCase):
             m.verdict.write_ledger([{
                 "id": 1, "date": "2026-01-20", "item": "amp x",
                 "query": "amp x", "max_buy": 100, "verdict": "BUY"}], ledger)
-            m.save("amp-x.json", {"first_seen": "2026-01-01", "sold": {
+            m.save("amp-x.json", {"first_seen": "2026-01-01", "offers": {
+                "b1": {"d": "2026-01-05", "c": 90},
+                "dear": {"d": "2026-01-05", "c": 140},
+                "old": {"d": "2025-10-01", "c": 90}}, "sold": {
                 "won": {"p": 80, "s": 15, "d": "2026-01-18", "k": "auction"},
                 "dear": {"p": 95, "s": 15, "d": "2026-01-18", "k": "auction"},
                 "nopost": {"p": 10, "s": None, "d": "2026-01-18",
                            "k": "auction"},
                 "gone": {"p": 50, "d": "2026-01-18", "k": "gone"}}})
-            m.save("deals_log.json", {
-                "b1": {"d": "2026-01-19", "q": "amp x", "cost": 90,
-                       "top": 100},
-                "old": {"d": "2025-10-01", "q": "amp x", "cost": 90,
-                        "top": 100}})
+
             out = io.StringIO()
             try:
                 with contextlib.redirect_stdout(out):
