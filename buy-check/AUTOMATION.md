@@ -40,8 +40,8 @@ whether any field name needs adjusting.
    (Client Secret).
 2. **Give them to GitHub, not to Claude.** Repo Settings, Secrets and
    variables, Actions: add `EBAY_CLIENT_ID` and `EBAY_CLIENT_SECRET`.
-3. **Merge this branch to main.** GitHub only runs scheduled Actions
-   from the main branch.
+3. **Merge this branch to master.** GitHub only runs scheduled Actions
+   from the default branch.
 4. **eBay shipping settings.** Handling time 5 business days, eBay
    labels with Sendle pickup.
 5. **Morning task.** Ask Claude: "schedule /source every morning".
