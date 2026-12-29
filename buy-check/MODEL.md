@@ -15,7 +15,7 @@ every purchase; the weekly scorecard keeps the numbers honest.
 | Profit | 12 x $90 = $1,080, less $45 lost on duds = **$1,035** |
 | Float | $5,000 cap; about $3,800 in use at steady state |
 | Stock on hand | about 85 items |
-| Time | 16 to 18 hours |
+| Time | about 7 hours, all of it hands-on (see below) |
 
 Why $150: listings priced $100 to $250 sell fastest (a third gone inside
 30 days in one 2026 study of 36,000 eBay listings, against under 10% for
@@ -38,22 +38,21 @@ prices are normal and the item can be tested on the spot:
 
 **The buy list is the engine.** Every item that passes a check goes on
 the list for 45 days with its top price ("what's on the buy list").
-Anything on it is bought on sight with no second check. Build it to 150
-models and most buying stops needing screenshots.
+Anything on it is bought on sight with no second check. The list builds
+itself: `watch.txt` holds the searches, the hourly job collects their
+sales, and every Sunday each search is re-scored.
 
 ## Where the 14 a week come from
 
-| Source | When | Buys a week |
+| Source | Found by | Buys a week |
 |---|---|---|
-| Marketplace and Gumtree saved searches for buy-list models, plus "moving", "deceased estate", "job lot" | Daily alerts, two pickup runs | 6 |
-| Auction houses: estate and liquidation catalogues, bid from home | Catalogue Sunday night, collect once | 4 |
-| Garage and estate sales | Saturday morning | 3 |
-| Op shops and tip shops, one loop | Midweek | 1 |
+| Adelaide auction houses and Grays | `/source` reads the catalogues every morning | 6 |
+| Gumtree and Marketplace | Saved-search alert emails, read by `/source` | 6 |
+| eBay listings under their top price | `market.py deals`, daily | 2 |
 
-At auction pass the buyer's premium to the check (`--premium 19` for a
-17% premium plus GST) and bid the number it gives. Adelaide councils
-collect hard rubbish by booking, so there are no suburb-wide piles to
-work; take kerbside finds when they turn up but do not plan around them.
+At auction the buyer's premium is already taken off the bid `/source`
+gives. Adelaide councils collect hard rubbish by booking, so there are
+no suburb-wide piles to work.
 
 ## Selling
 
@@ -67,13 +66,22 @@ work; take kerbside finds when they turn up but do not plan around them.
 
 ## The week
 
-- **Sunday night, 1 hour.** "How was the week" for the scorecard. Apply
-  the price drops it lists. Score auction catalogues against the buy list.
-- **Daily, 30 minutes.** Alerts, messages, list anything out of its hold.
-- **Two weeknights, 2 hours each.** Pickup runs and postage.
-- **Saturday morning, 4 hours.** Sales, then one op shop loop if short.
-- **Twenty new checks a week** on things seen but not on the list, until
-  the list reaches 150.
+Finding, checking and pricing are automatic (`AUTOMATION.md`). What is
+left needs hands:
+
+- **Each morning, 5 minutes.** Read the `/source` list. Place the bids
+  and send the offers it wrote.
+- **Two pickup runs, 3 hours.** Auction collections and private sales,
+  batched by suburb.
+- **One bench session, 2 hours.** Test, clean, photograph. The photo
+  lists it on all three sites.
+- **Postage and handovers, 1.5 hours.** One post office drop; pickups
+  from one fixed evening window.
+- **Sunday, 10 minutes.** "How was the week", apply the price drops.
+
+Garage sales and op shops are no longer in the plan: they are the
+slowest hours per buy. The 14 a week come from auctions (6), Gumtree
+and Marketplace alerts (6) and eBay listings under their top price (2).
 
 ## The scorecard
 
@@ -95,7 +103,7 @@ number at a time.
 
 | Weeks | Do | Cash out |
 |---|---|---|
-| 1 to 2 | Paperwork below. 100 checks to seed the buy list. Buy only what turns up on it. | up to $300 |
+| 1 to 2 | Paperwork below and the setup in `AUTOMATION.md`. The market watch needs 14 days before it prices anything; buy only on screenshot checks until then. | up to $300 |
 | 3 to 6 | 7 buys a week. First sales land from week 4. | $315 a week |
 | 7 on | 14 buys a week, funded mostly by sales. | $630 a week |
 

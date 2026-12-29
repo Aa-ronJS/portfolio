@@ -1,0 +1,53 @@
+# buy-check automation
+
+What runs without Aaron, and the one-off setup each part needs.
+
+| Job | How | Runs | Needs |
+|---|---|---|---|
+| Sold and for-sale numbers | `market.py collect` via eBay's official Browse API | Hourly, GitHub Action | eBay developer keys (below) |
+| Buy list kept current | `market.py buylist` | Sundays, same Action | 14 days of collected data |
+| eBay listings under top price | `market.py deals` | Daily, same Action | A buy list |
+| Auction catalogues read | `/source` with `page_text.js` | Each morning, scheduled task | Nothing |
+| Gumtree and Marketplace | `/source` reads alert emails in Outlook | Each morning | Saved searches with email alerts |
+| Photo verdict | `/buy-check` | On demand | Nothing; skips screenshots once a search has data |
+
+## How sold prices are built
+
+eBay bans robots on its website (its robots.txt says so, and it blocks
+them) and its sold-items API is partners only. Its Browse API is open
+to any developer account but shows only live listings. So `market.py`
+watches live listings and records two events:
+
+- an auction with at least one bid, seen inside its last 70 minutes: a
+  sale at about that price (slightly under the final price, which errs
+  on the safe side)
+- a fixed-price listing present one day and absent the next: counted as
+  sold at its asking price. A listing the seller simply withdrew is
+  counted too, so this half runs a little generous. Only used when all
+  results fitted on one page.
+
+A search needs 14 days of watching before its numbers are used; until
+then `/buy-check` falls back to screenshots. Not yet run against the
+real eBay API: the tests use a fake one. First real run will show
+whether any field name needs adjusting.
+
+## Setup, once
+
+1. **eBay keys.** developer.ebay.com, sign in with the eBay account,
+   create a Production keyset. Copy the App ID (Client ID) and Cert ID
+   (Client Secret).
+2. **Give them to GitHub, not to Claude.** Repo Settings, Secrets and
+   variables, Actions: add `EBAY_CLIENT_ID` and `EBAY_CLIENT_SECRET`.
+3. **Merge this branch to main.** GitHub only runs scheduled Actions
+   from the main branch.
+4. **Saved searches.** On Gumtree and Marketplace, save a search for
+   each buy-list item within 40 km of Adelaide with email alerts on,
+   sent to the Outlook address.
+5. **Morning task.** Ask Claude: "schedule /source every morning".
+
+## Rules that do not bend
+
+- Never fetch eBay, Gumtree or Facebook pages by robot, directly or
+  through a scraping service. `page_text.js` refuses them.
+- Claude never bids, buys or messages sellers. It lists; Aaron acts.
+- Keys live in GitHub secrets only. Never in the repo or the chat.

@@ -1,0 +1,56 @@
+name: buy-check market watch
+# Records eBay sales for every search in buy-check/watch.txt, through
+# eBay's official Browse API. See buy-check/AUTOMATION.md.
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: market-watch
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+      EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Stop quietly if the eBay keys are not set yet
+        id: keys
+        run: |
+          if [ -z "$EBAY_CLIENT_ID" ] || [ -z "$EBAY_CLIENT_SECRET" ]; then
+            echo "ready=no" >> "$GITHUB_OUTPUT"
+            echo "::notice::Add EBAY_CLIENT_ID and EBAY_CLIENT_SECRET as repository secrets."
+          else
+            echo "ready=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Record sales
+        if: steps.keys.outputs.ready == 'yes'
+        run: python3 buy-check/market.py collect
+      - name: Re-score the buy list and find eBay deals (06:07 Adelaide summer time)
+        if: steps.keys.outputs.ready == 'yes' && github.event.schedule == '7 * * * *'
+        run: |
+          if [ "$(date -u +%H)" = "19" ]; then
+            if [ "$(date -u +%u)" = "7" ]; then python3 buy-check/market.py buylist; fi
+            python3 buy-check/market.py deals
+          fi
+      - name: Save what was seen
+        if: steps.keys.outputs.ready == 'yes'
+        run: |
+          git config user.name "market-watch"
+          git config user.email "market-watch@users.noreply.github.com"
+          git add buy-check/market buy-check/ledger.csv 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "market watch: $(date -u +%F\ %H:%M)"
+          for i in 1 2 3; do
+            git pull -q --rebase && git push -q && exit 0
+            sleep 5
+          done
+          exit 1

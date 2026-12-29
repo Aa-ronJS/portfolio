@@ -120,7 +120,12 @@ Aaron resells second-hand goods on eBay, Marketplace and Gumtree.
 OFFER or SKIP and a top price from eBay sold data. Start with
 `buy-check/README.md`; the business plan it serves ($1,000 a week on a
 $5,000 float) is `buy-check/MODEL.md`. The verdict comes from `verdict.py`, never from
-memory or asking prices, and eBay must not be fetched automatically.
+memory or asking prices. `/source` is the morning scan for things to
+buy; `buy-check/AUTOMATION.md` says what runs by itself. eBay, Gumtree
+and Facebook pages must never be fetched by robot or through a scraping
+service: eBay data comes only through its official API (`market.py`),
+the other two through alert emails in Outlook. Claude never bids, buys
+or messages a seller.
 
 ## Broking
 

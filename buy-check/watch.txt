@@ -1,0 +1,55 @@
+# One eBay search per line. market.py watches each one every hour and
+# builds its sold numbers. Keep searches tight: brand plus model.
+# Anything /buy-check is asked about that is not here gets added.
+# Starter list only: the sold numbers decide which of these are buys.
+
+# cordless tools
+makita dhp481
+makita dtd153
+makita dga504
+milwaukee m18 fpd2
+milwaukee m18 fid2
+dewalt dcd796
+festool domino df500
+makita 18v 5.0ah battery
+
+# hi-fi
+technics sl-1200
+rega planar 3
+marantz pm6006
+yamaha a-s501
+kef ls50
+sonos play:5
+bose quietcomfort 45
+
+# cameras
+fujifilm x100v
+sony a6000
+canon ef 24-105mm f4 l
+sigma 30mm 1.4 dc dn
+gopro hero 11
+dji mini 2
+
+# kitchen and home
+kitchenaid ksm150
+breville barista express bes870
+thermomix tm5
+dyson v8
+dyson v11
+vitamix e310
+
+# consoles
+nintendo switch oled console
+playstation 5 console
+steam deck 256gb
+
+# outdoor
+engel 40l fridge
+weber q2200
+yeti tundra 45
+garmin fenix 6
+
+# lego
+lego 75192
+lego 10276
+lego 42115

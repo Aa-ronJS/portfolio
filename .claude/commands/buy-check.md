@@ -9,6 +9,12 @@ line, fast. Read `buy-check/README.md` once if you have not this session.
 Input: $ARGUMENTS plus any attached photos. A photo is either **the
 item** or **an eBay screenshot**. An asking price may be typed ("$20").
 
+**Automatic numbers first.** Once the item is identified, run
+`python3 buy-check/market.py numbers "<query>"`. If it prints arguments,
+go straight to the `verdict.py check` call in step 2 with them: no links,
+no screenshots. If it says NOT WATCHED, append the query to
+`buy-check/watch.txt` (commit and push) and carry on with step 1.
+
 **Step 1: item photo -> two links.** Identify brand, model, variant and
 condition as exactly as the photo allows. If the model cannot be read,
 ask for one more photo of the label or underside; do not guess a model.
