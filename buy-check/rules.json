@@ -1,0 +1,11 @@
+{
+  "_comment": "Thresholds for verdict.py. Change the numbers here, not in the code. Run `python3 buy-check/verdict.py review` before loosening any of them.",
+  "min_sold": 5,
+  "strong_sell_through": 50,
+  "min_sell_through": 20,
+  "min_profit": 30,
+  "max_cost_share": 0.34,
+  "fee_rate": 0.0,
+  "guess_low_share": 0.8,
+  "bulky_needs_strong": true
+}

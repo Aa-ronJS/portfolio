@@ -113,6 +113,14 @@ small annoyances. Lead with the ones people would want to own or show a
 friend (`licensing/play/`), and say plainly when an idea is merely
 useful.
 
+## Reselling
+
+Aaron resells second-hand goods on eBay, Marketplace and Gumtree.
+`buy-check/` decides what to buy: `/buy-check` with a photo gives BUY,
+OFFER or SKIP and a top price from eBay sold data. Start with
+`buy-check/README.md`. The verdict comes from `verdict.py`, never from
+memory or asking prices, and eBay must not be fetched automatically.
+
 ## Broking
 
 Aaron's broking work (building a large book of home-loan trail clients)
