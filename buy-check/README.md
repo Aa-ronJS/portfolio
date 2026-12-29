@@ -17,8 +17,9 @@ The screenshots are the only route to sold data. eBay blocks automated
 requests to its site (tested from here: 403), and its sold-items API is
 for approved partners only. Do not try to get around either.
 
-`MODEL.md` is the business this tool serves: 14 buys a week for $1,000
-a week profit on a $5,000 float. `verdict.py bolo` prints the buy list
+`MODEL.md` is the business this tool serves: 14 delivered buys a week
+for $1,000 a week profit on a $10,000 float, one batch session a week
+(`/batch`). `verdict.py bolo` prints the buy list
 (items already cleared, with top prices) and `verdict.py week` scores
 the last seven days against the targets at the bottom of `rules.json`.
 
@@ -28,14 +29,17 @@ the last seven days against the targets at the bottom of `rules.json`.
 |---|---|---|
 | `min_sold` | 5 | Fewer sold than this in 90 days: skip, the price means nothing |
 | `min_sell_through` | 20 | Sold divided by still-for-sale, percent. Under this: skip |
-| `strong_sell_through` | 50 | At or over this, price off the median sold price. Under it, off the cheapest quarter |
-| `min_profit` | 30 | Dollars it must clear, or it is not worth the hour |
-| `max_cost_share` | 0.34 | Never pay more than about a third of what it will sell for |
-| `fee_rate` | 0.0 | eBay is free for private sellers up to $25,000 a year. Set 0.134 if that changes |
+| `strong_sell_through` | 50 | At or over this is strong demand: price off the median. Under it, off the cheapest quarter |
+| `min_profit` | 60 | Dollars it must clear |
+| `strong_cost_share` | 0.5 | Strong sellers: pay up to half the after-fee price, delivered |
+| `max_cost_share` | 0.34 | Moderate sellers: a third |
+| `fee_rate` | 0.134 | eBay's fee once past the $25,000 free allowance |
+| `hold_days` | 3 | Days from purchase before listing (SA dealer rule) |
 | `bulky_needs_strong` | true | Pickup-only items need strong demand |
 
-The top price is the lower of (sale price minus `min_profit`) and (sale
-price times `max_cost_share`). An auction premium comes off the bid.
+The top price is the lower of (after-fee price minus `min_profit`) and
+(after-fee price times the cost share), less postage to get it here. An
+auction premium comes off the bid.
 
 These thresholds are reseller rules of thumb, not measured on Aaron's
 own sales. `python3 buy-check/verdict.py review` shows what sold short

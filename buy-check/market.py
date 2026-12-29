@@ -96,7 +96,7 @@ def search(token, query, option, sort=None, limit=200, fetch=http):
     params = {
         "q": query, "limit": str(limit),
         "filter": "buyingOptions:{%s},itemLocationCountry:AU,"
-                  "conditions:{USED}" % option,
+                  "deliveryCountry:AU,conditions:{USED}" % option,
     }
     if sort:
         params["sort"] = sort
@@ -107,6 +107,18 @@ def search(token, query, option, sort=None, limit=200, fetch=http):
     items = [i for i in r.get("itemSummaries", [])
              if relevant(query, i.get("title", ""))]
     return items, int(r.get("total", len(items)))
+
+
+def postage_of(item):
+    """Cheapest postage to the buyer, or None if it is pickup only."""
+    costs = []
+    for o in item.get("shippingOptions") or []:
+        c = o.get("shippingCost") or {}
+        try:
+            costs.append(float(c.get("value")))
+        except (TypeError, ValueError):
+            pass
+    return min(costs) if costs else None
 
 
 def price_of(item):
@@ -293,9 +305,10 @@ def cmd_deals(a, fetch=http):
         except (urllib.error.URLError, KeyError, ValueError):
             continue
         for it in items:
-            p = price_of(it)
-            if p is not None and p <= top:
-                found.append({"query": q, "price": p, "top": top,
+            p, post = price_of(it), postage_of(it)
+            if p is not None and post is not None and p + post <= top:
+                found.append({"query": q, "price": p, "postage": post,
+                              "top": top, "bid_to": int(top - post),
                               "title": it.get("title"),
                               "url": it.get("itemWebUrl"),
                               "ends": it.get("itemEndDate"),
@@ -303,8 +316,8 @@ def cmd_deals(a, fetch=http):
                               .get("postalCode")})
     save("deals.json", {"date": today, "deals": found})
     for d in found:
-        print("$%d (top $%d) %s  %s" % (d["price"], d["top"], d["title"],
-                                         d["url"]))
+        print("$%d + $%d post (pay up to $%d) %s  %s" % (
+            d["price"], d["postage"], d["bid_to"], d["title"], d["url"]))
     print("%d eBay listings at or under their top price." % len(found))
 
 

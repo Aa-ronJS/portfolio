@@ -7,8 +7,9 @@ What runs without Aaron, and the one-off setup each part needs.
 | Sold and for-sale numbers | `market.py collect` via eBay's official Browse API | Hourly, GitHub Action | eBay developer keys (below) |
 | Buy list kept current | `market.py buylist` | Sundays, same Action | 14 days of collected data |
 | eBay listings under top price | `market.py deals` | Daily, same Action | A buy list |
-| Auction catalogues read | `/source` with `page_text.js` | Each morning, scheduled task | Nothing |
-| Gumtree and Marketplace | `/source` reads alert emails in Outlook | Each morning | Saved searches with email alerts |
+| Auction catalogues read, Australia-wide, delivered lots only | `/source` with `page_text.js` | Each morning, scheduled task | Nothing |
+| Listing, repricing, pack list | `/batch` with the week's photos | Once a week | Aaron's photos |
+| Gumtree and Marketplace (optional) | `/source` reads alert emails in Outlook | Each morning | Saved searches with email alerts |
 | Photo verdict | `/buy-check` | On demand | Nothing; skips screenshots once a search has data |
 
 ## How sold prices are built
@@ -40,9 +41,8 @@ whether any field name needs adjusting.
    variables, Actions: add `EBAY_CLIENT_ID` and `EBAY_CLIENT_SECRET`.
 3. **Merge this branch to main.** GitHub only runs scheduled Actions
    from the main branch.
-4. **Saved searches.** On Gumtree and Marketplace, save a search for
-   each buy-list item within 40 km of Adelaide with email alerts on,
-   sent to the Outlook address.
+4. **eBay shipping settings.** Handling time 5 business days, eBay
+   labels with Sendle pickup.
 5. **Morning task.** Ask Claude: "schedule /source every morning".
 
 ## Rules that do not bend

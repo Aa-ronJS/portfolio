@@ -1,3 +1,4 @@
+import json
 import os
 import subprocess
 import sys
@@ -7,7 +8,8 @@ import unittest
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import verdict as v
 
-R = dict(v.DEFAULT_RULES)
+R = dict(v.DEFAULT_RULES, fee_rate=0.0, min_profit=30, max_cost_share=0.34,
+         strong_cost_share=0.34, overhead_per_sale=15)
 GOOD = [95, 110, 89, 120, 105, 100, 99]
 
 
@@ -69,6 +71,20 @@ class Decide(unittest.TestCase):
         r = v.decide(R, sold_count=41, sell_through=62, typical=100)
         self.assertEqual(r["max_buy"], 34)
 
+    def test_strong_demand_gets_the_bigger_share_and_fees_come_off(self):
+        rules = dict(R, fee_rate=0.134, strong_cost_share=0.5, min_profit=60)
+        r = v.decide(rules, prices=[250] * 8, sold_count=40, active_count=20)
+        self.assertEqual(r["max_buy"], 108)   # 250 * 0.866 * 0.5
+        slow = v.decide(rules, prices=[250] * 8, sold_count=40,
+                        active_count=100)
+        self.assertEqual(slow["max_buy"], 73)  # 216.5 * 0.34
+
+    def test_postage_to_you_comes_off_the_price(self):
+        r = v.decide(R, prices=GOOD, sold_count=41, active_count=30,
+                     ship_in=12, ask=25)
+        self.assertEqual(r["max_buy"], 22)
+        self.assertEqual(r["verdict"], "OFFER")
+
     def test_missing_data_never_says_buy(self):
         self.assertEqual(v.decide(R)["verdict"], "SKIP")
         self.assertEqual(v.decide(R, prices=GOOD)["verdict"], "SKIP")
@@ -80,12 +96,16 @@ class Ledger(unittest.TestCase):
     def run_cli(self, *args):
         cmd = [sys.executable, v.__file__, "--ledger", self.path,
                "--date", self.today] + list(args)
-        return subprocess.run(cmd, capture_output=True, text=True)
+        env = dict(os.environ, BUYCHECK_RULES=self.rules)
+        return subprocess.run(cmd, capture_output=True, text=True, env=env)
 
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
         self.path = os.path.join(self.dir.name, "ledger.csv")
         self.today = "2026-01-01"
+        self.rules = os.path.join(self.dir.name, "pinned.json")
+        with open(self.rules, "w") as f:
+            json.dump(R, f)
 
     def tearDown(self):
         self.dir.cleanup()
@@ -136,6 +156,10 @@ class Ledger(unittest.TestCase):
         self.run_cli("sold", "1", "150")
         out = self.run_cli("week").stdout
         self.assertIn("Profit   $90 of $1000", out)  # 150-45-15
+        stock = self.run_cli("stock").stdout
+        self.assertIn("#2  Lens  paid $40  list at $127  LIST NOW", stock)
+        self.run_cli("listed", "2")
+        self.assertIn("listed  (15% drop)", self.run_cli("stock").stdout)
         self.assertIn("LOW Bought   0 of 14", out)
         self.assertIn("1 items, $40 tied up", out)
         self.assertIn("#2 Lens, 24 days: drop 15%", out)

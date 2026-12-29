@@ -81,6 +81,14 @@ class Numbers(unittest.TestCase):
         self.assertEqual(len(n["prices"]), 10)
 
 
+class Postage(unittest.TestCase):
+    def test_cheapest_option_or_none_for_pickup_only(self):
+        self.assertIsNone(m.postage_of({}))
+        self.assertEqual(m.postage_of({"shippingOptions": [
+            {"shippingCost": {"value": "12.50"}},
+            {"shippingCost": {"value": "0.00"}}, {"shippingCost": {}}]}), 0.0)
+
+
 class Relevance(unittest.TestCase):
     def test_all_words_needed_and_wrecks_excluded(self):
         self.assertTrue(m.relevant("makita dhp481", "MAKITA DHP481 18V"))

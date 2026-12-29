@@ -14,6 +14,8 @@ and keeps the ledger that shows whether the rules are any good.
   verdict.py review              # how the rules are doing
   verdict.py bolo                # buy list: cleared items and top prices
   verdict.py week                # last 7 days against the targets
+  verdict.py stock               # batch sheet: list price and hold per item
+  verdict.py listed 12 13        # mark items as listed
 """
 import argparse
 import csv
@@ -24,35 +26,40 @@ import statistics
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-RULES_PATH = os.path.join(HERE, "rules.json")
+RULES_PATH = os.environ.get("BUYCHECK_RULES") or os.path.join(
+    HERE, "rules.json")
 LEDGER_PATH = os.path.join(HERE, "ledger.csv")
 
 FIELDS = [
     "id", "date", "item", "query", "sold_count", "active_count", "days",
     "sell_through", "price_used", "median", "ask", "max_buy", "verdict",
     "reason", "bought_price", "bought_date", "sold_price", "sold_date",
+    "listed_date",
 ]
 
 DEFAULT_RULES = {
     "min_sold": 5,
     "strong_sell_through": 50,
     "min_sell_through": 20,
-    "min_profit": 30,
+    "min_profit": 60,
     "max_cost_share": 0.34,
-    "fee_rate": 0.0,
+    "strong_cost_share": 0.5,
+    "fee_rate": 0.134,
     "guess_low_share": 0.8,
     "bulky_needs_strong": True,
     "target_weekly_profit": 1000,
     "target_weekly_buys": 14,
-    "target_weekly_spend": 630,
-    "float_cap": 5000,
-    "overhead_per_sale": 15,
+    "target_weekly_spend": 1500,
+    "float_cap": 10000,
+    "overhead_per_sale": 13.5,
+    "hold_days": 10,
     "markdown_days": [21, 42, 60],
     "bolo_days": 45,
 }
 
 
-def load_rules(path=RULES_PATH):
+def load_rules(path=None):
+    path = path or RULES_PATH
     rules = dict(DEFAULT_RULES)
     try:
         with open(path) as f:
@@ -78,7 +85,7 @@ def low_quartile(prices):
 
 def decide(rules, prices=None, sold_count=None, active_count=None,
            sell_through=None, typical=None, ask=None, premium=0.0,
-           bulky=False, post_cost=0.0):
+           bulky=False, post_cost=0.0, ship_in=0.0):
     """Return a dict: verdict, max_buy, line, reason and the working."""
     prices = [p for p in (prices or []) if p > 0]
     if sold_count is None:
@@ -133,7 +140,10 @@ def decide(rules, prices=None, sold_count=None, active_count=None,
     price = median if strong else low
     out["price_used"] = round(price, 2)
     net = price * (1 - rules["fee_rate"]) - post_cost
-    top = min(net - rules["min_profit"], net * rules["max_cost_share"])
+    # Proven fast sellers can carry a thinner margin than slow ones.
+    share = rules["strong_cost_share"] if strong else rules["max_cost_share"]
+    top = min(net - rules["min_profit"], net * share)
+    top = top - ship_in        # postage to get it here is part of the cost
     top = top / (1 + premium)  # an auction premium comes off the bid
     if top < 1:
         return done("SKIP", "SKIP. Sells, but not for enough to clear %s "
@@ -147,6 +157,8 @@ def decide(rules, prices=None, sold_count=None, active_count=None,
             money(price))
     if bulky:
         tail += " Bulky: pickup buyers only."
+    if ship_in:
+        tail += " Allows %s postage to you." % money(ship_in)
     if ask is None:
         return done("BUY", "BUY under %s.%s" % (money(top), tail), "ok")
     if ask <= top:
@@ -202,7 +214,7 @@ def cmd_check(a):
     r = decide(rules, prices=parse_prices(a.sold), sold_count=a.sold_count,
                active_count=a.active_count, sell_through=a.sell_through,
                typical=a.typical, ask=a.ask, premium=a.premium / 100.0,
-               bulky=a.bulky, post_cost=a.post_cost)
+               bulky=a.bulky, post_cost=a.post_cost, ship_in=a.ship_in)
     rows = read_ledger(a.ledger)
     rid = next_id(rows)
     rows.append({
@@ -309,6 +321,48 @@ def cmd_review(a):
     if len(sold) + len(stuck) < 10:
         print("Too few finished buys to change the rules yet (need 10).")
 
+def cmd_listed(a):
+    rows = read_ledger(a.ledger)
+    today = a.date or dt.date.today().isoformat()
+    for rid in a.ids:
+        find(rows, rid)["listed_date"] = today
+    write_ledger(rows, a.ledger)
+    print("Marked %d listed." % len(a.ids))
+
+
+def cmd_stock(a):
+    """The weekly batch sheet: what is here, its price, what to do."""
+    rules = load_rules()
+    today = a.date or dt.date.today().isoformat()
+    stock = [r for r in read_ledger(a.ledger)
+             if num(r.get("bought_price")) is not None
+             and num(r.get("sold_price")) is None]
+    if not stock:
+        print("No stock on hand.")
+        return
+    d1, d2, d3 = rules["markdown_days"]
+    for r in stock:
+        age = days_between(r.get("bought_date"), today) or 0
+        price = num(r.get("price_used")) or num(r.get("median")) or 0
+        if age >= d3:
+            price, note = price * 0.5, "clear now"
+        elif age >= d2:
+            price, note = price * 0.7, "30% drop"
+        elif age >= d1:
+            price, note = price * 0.85, "15% drop"
+        else:
+            note = ""
+        if r.get("listed_date"):
+            state = "listed"
+        elif age >= rules["hold_days"]:
+            state = "LIST NOW"
+        else:
+            state = "hold %d more days" % (rules["hold_days"] - age)
+        print("#%s  %s  paid %s  list at %s  %s%s" % (
+            r["id"], r["item"], money(num(r["bought_price"])), money(price),
+            state, ("  (" + note + ")") if note else ""))
+
+
 def cmd_bolo(a):
     """The buy list: things already cleared, with the most to pay."""
     rules = load_rules()
@@ -353,8 +407,8 @@ def cmd_week(a):
     stock = [r for r in buys if num(r.get("sold_price")) is None]
     spend = sum(num(r["bought_price"]) for r in wk_buys)
     takings = sum(num(r["sold_price"]) for r in wk_sold)
-    gross = sum(num(r["sold_price"]) - num(r["bought_price"])
-                for r in wk_sold)
+    gross = sum(num(r["sold_price"]) * (1 - rules["fee_rate"])
+                - num(r["bought_price"]) for r in wk_sold)
     net = gross - rules["overhead_per_sale"] * len(wk_sold)
     tied_up = sum(num(r["bought_price"]) for r in stock)
 
@@ -362,10 +416,10 @@ def cmd_week(a):
         return "ok " if ok else "LOW"
 
     print("Week to %s" % today)
-    print("  %s Profit   %s of %s  (%d sold for %s, after %s a sale in "
-          "costs)" % (mark(net >= rules["target_weekly_profit"]), money(net),
-                      money(rules["target_weekly_profit"]), len(wk_sold),
-                      money(takings), money(rules["overhead_per_sale"])))
+    print("  %s Profit   %s of %s  (%d sold for %s, after eBay fees, GST "
+          "and packing)" % (mark(net >= rules["target_weekly_profit"]),
+                            money(net), money(rules["target_weekly_profit"]),
+                            len(wk_sold), money(takings)))
     print("  %s Bought   %d of %d, spent %s of %s" % (
         mark(len(wk_buys) >= rules["target_weekly_buys"]), len(wk_buys),
         rules["target_weekly_buys"], money(spend),
@@ -420,6 +474,8 @@ def main(argv=None):
                    help="auction buyer's premium, percent")
     c.add_argument("--post-cost", type=float, default=0.0,
                    help="postage you would pay out of the sale price")
+    c.add_argument("--ship-in", type=float, default=0.0,
+                   help="postage the seller charges to send it to you")
     c.add_argument("--bulky", action="store_true",
                    help="too big to post: pickup buyers only")
     c.set_defaults(fn=cmd_check)
@@ -432,6 +488,10 @@ def main(argv=None):
 
     sub.add_parser("review").set_defaults(fn=cmd_review)
     sub.add_parser("bolo", help="buy list").set_defaults(fn=cmd_bolo)
+    sub.add_parser("stock", help="batch sheet").set_defaults(fn=cmd_stock)
+    li = sub.add_parser("listed", help="mark checks as listed")
+    li.add_argument("ids", type=int, nargs="+")
+    li.set_defaults(fn=cmd_listed)
     sub.add_parser("week", help="weekly scorecard").set_defaults(fn=cmd_week)
 
     a = p.parse_args(argv)
