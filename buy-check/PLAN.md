@@ -224,3 +224,25 @@ reaches $1,000. Marketplace and Gumtree become a side source for the same
 categories. Test 2 is replaced by scoring every live Adelaide auction
 catalogue (Scammell 18 Jan 2027, Evans Clarke general sales, Adey, SA lots
 on Grays and Lloyds) as each goes up.
+
+## Hands-off test: Amazon AU online arbitrage (31 Dec 2026)
+
+Aim: a model with no handling (retailer to prep centre to Amazon FBA).
+Source: OzBargain's live deal pages 1 to 5, physical goods from non-Amazon
+retailers. Amazon AU prices via the DataForSEO Amazon API (Claude cannot
+open amazon.com.au directly). Fees assumed: referral 10 to 12%, FBA $6 to
+$11, prep $0.80, inbound freight $2 to $3.
+
+- Philips 2000 Series 6.2 L airfryer: buy $83 to $88, Amazon $98 (1,000+
+  sold a month). About $73 back after fees: a loss.
+- LEGO SMART Play 75427: buy $149.99, Amazon $179.99 (200+ a month). About
+  $149 back: break-even.
+- LEGO 80122: buy $79, Amazon $109.99. About $87 back: $8 profit (10% ROI).
+- DeWALT TSTAK 3-in-1, Dreame Floor X100, Husqvarna 120 Mark II: no matching
+  Amazon AU listing.
+- NutriBullet Turbo Ultimate Pack: listed, no price shown.
+
+Result: 0 of 7 cleared 20% ROI against a pass mark of 20 a week. Public deal
+prices are already matched on Amazon AU, so a public deal feed has no edge.
+Online arbitrage would need private deal sources (in-store clearance,
+cashback stacking), which brings back the physical work. Not pursued.
