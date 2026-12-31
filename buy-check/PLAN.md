@@ -156,6 +156,38 @@ Grow the float only from profit, and only while the stage's return holds.
 Only after test 3 passes: register the business, add the helper, and
 grow the float from profit.
 
+### Test 1 result (run 31 Dec 2026)
+
+Read the furniture-and-shed catalogues of Scammell's 21 and 14 December
+estate sales (about 1,330 lots; the gallery sales are jewellery and art).
+Only 19 lots named a resaleable brand and model, about 10 a week. Each
+was priced against eBay AU sold history for the last 90 days.
+
+- **Pass: Roland D-50 synthesiser.** Hammer $340, landed about $425
+  (18.7% premium, 1% card fee, a share of the run). One sold on eBay AU
+  for $863.50. Top price under the new rule about $463: a buy, about $270
+  profit. Only one sale in 90 days, so the price is thin.
+- **Fail: Marantz CD-63 plus Denon AVR-2803.** Hammer $340, landed about
+  $425; eBay values them at about $32 and $192. A $200 loss.
+- **Probable local pass, unmeasured: Weber Q on cart, $80** (and a
+  second Weber at $80). eBay rows are new retail stock, so this needs
+  local sold prices.
+- **No eBay AU sales at all, so no price:** Laney Linebacker 65, Toshiba
+  SM-500, Tandberg TR-220, Grundig TS 340, VAF Research towers, Sanyo
+  TP-X1000, TEAC DC-D6300, Onkyo system, Loewe Opta. Vintage hi-fi and
+  bulky garden gear barely trade on eBay AU; it sells locally or to
+  collectors.
+- Not priced: Victa and Scott Bonnar mowers (eBay shows only parts),
+  small tool lots under $40.
+
+**Reading:** 1 clear pass, 1 clear fail and 1 probable out of 19 named
+lots, so the pass mark (3 of 30) is not met on eBay data. The bigger
+finding is that eBay data cannot price most of what this channel sells:
+14 of the 19 had no usable comparable. The channel's value has to be
+measured on local sale prices, which is test 2's job. Scammell is
+antiques and furniture heavy; Evans Clarke (tools, liquidations) is the
+next catalogue to read.
+
 ## Code changes owed
 
 - `market.py backtest`: scale by clean units, not the search total; the
