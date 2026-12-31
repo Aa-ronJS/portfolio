@@ -31,6 +31,9 @@ jobs:
           else
             echo "ready=yes" >> "$GITHUB_OUTPUT"
           fi
+      - name: Check the eBay connection
+        if: steps.keys.outputs.ready == 'yes'
+        run: python3 buy-check/market.py selftest
       - name: Record sales
         if: steps.keys.outputs.ready == 'yes'
         run: python3 buy-check/market.py collect

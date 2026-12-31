@@ -178,6 +178,45 @@ class Backtest(unittest.TestCase):
         self.assertEqual(m.backtest(qs, self.RULES)[0]["per_week"], 0.0)
 
 
+class SelfTest(unittest.TestCase):
+    def run_it(self, fake):
+        import contextlib
+        import io
+        old = dict(os.environ)
+        os.environ.update(EBAY_CLIENT_ID="id", EBAY_CLIENT_SECRET="s")
+        out = io.StringIO()
+        try:
+            with contextlib.redirect_stdout(out):
+                m.cmd_selftest(types.SimpleNamespace(watch="/nonexistent"),
+                               fake)
+        finally:
+            os.environ.clear()
+            os.environ.update(old)
+        return out.getvalue()
+
+    def test_pass_and_refused_keys(self):
+        def good(method, url, headers, body=None):
+            if "oauth2" in url:
+                return {"access_token": "t"}
+            return {"total": 1, "itemSummaries": [fixed("x", 150)]}
+        self.assertIn("Self-test passed.", self.run_it(good))
+
+        def refused(method, url, headers, body=None):
+            raise m.urllib.error.URLError("HTTP 401 from eBay: invalid_client")
+        with self.assertRaises(SystemExit) as e:
+            self.run_it(refused)
+        self.assertIn("exemption", str(e.exception))
+
+    def test_unexpected_response_shape_fails_loudly(self):
+        def odd(method, url, headers, body=None):
+            if "oauth2" in url:
+                return {"access_token": "t"}
+            return {"total": 1, "itemSummaries": [
+                {"itemId": "x", "title": "Makita DHP481 drill"}]}
+        with self.assertRaises(SystemExit):
+            self.run_it(odd)
+
+
 class Supply(unittest.TestCase):
     def test_counts_only_what_a_top_price_bid_would_have_won(self):
         import contextlib

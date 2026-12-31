@@ -13,6 +13,7 @@ hours, and commits what it saw.
 Needs EBAY_CLIENT_ID and EBAY_CLIENT_SECRET (a free eBay developer
 "production keyset"). In GitHub they are repository secrets.
 
+  market.py selftest           # are the keys working? one token, two searches
   market.py collect            # hourly: record sales for every watched search
   market.py numbers "<query>"  # the --sold/--active-count args for verdict.py
   market.py buylist            # run every watched search through the rules
@@ -76,8 +77,14 @@ def relevant(query, title):
 def http(method, url, headers, body=None):
     req = urllib.request.Request(url, data=body, headers=headers,
                                  method=method)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read().decode())
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        # eBay explains refusals in the body; keep it for the job log.
+        detail = e.read().decode("utf-8", "replace")[:400]
+        raise urllib.error.URLError("HTTP %s from eBay: %s" % (
+            e.code, " ".join(detail.split())))
 
 
 def get_token(fetch=http):
@@ -232,6 +239,43 @@ def numbers(state, today):
 
 
 # ---- commands -----------------------------------------------------------
+
+def cmd_selftest(a, fetch=http):
+    """First thing to run with new keys: one token, two searches, and a
+    plain statement of what came back."""
+    queries = watched(a.watch)
+    q = queries[0] if queries else "makita dhp481"
+    try:
+        token = get_token(fetch)
+    except (urllib.error.URLError, KeyError, ValueError) as e:
+        sys.exit("Keys refused. %s\nCheck the keyset is Production and its "
+                 "account-deletion exemption is active." % e)
+    print("Keys accepted.")
+    ok = True
+    for option, sort in (("FIXED_PRICE", None), ("AUCTION", "endingSoonest")):
+        try:
+            items, total = search(token, q, option, sort, 50, fetch)
+        except (urllib.error.URLError, KeyError, ValueError) as e:
+            print("%s search failed: %s" % (option, e))
+            ok = False
+            continue
+        priced = [i for i in items if price_of(i) is not None]
+        posted = [i for i in items if postage_of(i) is not None]
+        dated = [i for i in items if i.get("itemEndDate")]
+        print("%s '%s': %d results, %d relevant, %d with a price, %d with "
+              "postage, %d with an end date." % (
+                  option, q, total, len(items), len(priced), len(posted),
+                  len(dated)))
+        if items:
+            print("  e.g. %s" % items[0].get("title"))
+        if items and not priced:
+            ok = False
+            print("  Prices are missing: the response shape is not what "
+                  "market.py expects. Keys seen: %s" % sorted(items[0])[:20])
+    if not ok:
+        sys.exit(1)
+    print("Self-test passed.")
+
 
 def cmd_collect(a, fetch=http, when=None):
     when = when or now()
@@ -534,6 +578,7 @@ def main(argv=None):
     p.add_argument("--date")
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("collect").set_defaults(fn=cmd_collect)
+    sub.add_parser("selftest").set_defaults(fn=cmd_selftest)
     n = sub.add_parser("numbers")
     n.add_argument("query")
     n.set_defaults(fn=cmd_numbers)
