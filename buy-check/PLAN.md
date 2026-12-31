@@ -246,3 +246,20 @@ Result: 0 of 7 cleared 20% ROI against a pass mark of 20 a week. Public deal
 prices are already matched on Amazon AU, so a public deal feed has no edge.
 Online arbitrage would need private deal sources (in-store clearance,
 cashback stacking), which brings back the physical work. Not pursued.
+
+## Cross-border test: overseas eBay vs eBay AU (31 Dec 2026)
+
+eBay Product Research, sold, last 90 days, both markets in AUD, core listings only (median, accessories filtered out). AU median first, then US.
+
+- Contax T2: $1,714 v $1,634 (US postage to AU about $221)
+- Olympus mju II: $459 v $493
+- Roland TR-8S: $692 (1 sale) v $963
+- Elektron Digitakt: $803 v $886
+- Strymon BigSky: $521 v $547
+- Fender American Pro II Strat: $1,847 v $2,004
+- Gibson Les Paul Standard: $3,385 v $3,237
+- Roland SP-404 MkII: $685 v $659
+
+Result: no import spread. AU sold prices sit at or below US prices before postage, GST and fees. eBay is one global market; Japanese and US sellers already ship here. Not pursued.
+
+What the four tests together say: online, catalogued, shippable stock is priced efficiently. Margin exists only where there is friction (local auctions, pickup-only, badly described lots), and friction is where the labour is. The lever is how much of that friction Aaron absorbs: about 2-3 hours a week (fortnightly auction pickup and photos) for about $200-500 a week; about 6-8 hours a week (weekly pickups across 3-4 auction houses plus Grays/Pickles online lots) for about $800-1,000.
