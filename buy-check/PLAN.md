@@ -200,3 +200,27 @@ next catalogue to read.
   fee on postage; add returns at 3%.
 - The ledger: seller, serial, premium, freight, fees, payout release
   date, days to sell (private copy for seller details).
+
+## Gaps found after test 1 (31 Dec 2026)
+
+1. **Approval speed.** A good Marketplace or Gumtree listing goes within an
+   hour, so a once-a-day approval list cannot buy locally. Local buying needs
+   someone with standing authority to buy under the top price straight away
+   and collect, which puts Aaron on call. Auctions avoid this: catalogues go
+   up days ahead, one weekly bid list, fixed collection day a helper can do.
+2. **Labour, not cash, is the limit.** Switch OLED: buy $163, sell about
+   $290, about $220 back after fees, postage and overhead, about $57 profit
+   for 1.5 to 2 hours (about $30 an hour). $1,000 a week at that size is
+   about 17 flips, a full-time job, and a $39-an-hour helper costs more than
+   it earns. A helper pays only on flips clearing $150 or more.
+3. **Wrong item list.** The six local-log items were chosen by eBay demand,
+   not by evidence of local discount. Marketplace has no email alerts, so an
+   alert-based scan mostly covers Gumtree.
+
+**Change of direction:** fewer, bigger flips sourced from scheduled pickup
+auctions (instruments and pro audio, synths, full power-tool kits, camera
+bodies and lenses, bikes), each clearing $150 to $300; four to seven a week
+reaches $1,000. Marketplace and Gumtree become a side source for the same
+categories. Test 2 is replaced by scoring every live Adelaide auction
+catalogue (Scammell 18 Jan 2027, Evans Clarke general sales, Adey, SA lots
+on Grays and Lloyds) as each goes up.
