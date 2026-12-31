@@ -146,6 +146,38 @@ class Collect(unittest.TestCase):
         self.assertEqual(len(calls), 3)  # token, auctions, fixed: no dupes
 
 
+class Backtest(unittest.TestCase):
+    RULES = dict(m.verdict.DEFAULT_RULES)
+
+    def test_parse_and_arithmetic(self):
+        text = """
+        # pasted from Product Research
+        == amp x | sold 200 | sell-through 64
+        $250 + 10
+        250 + 0
+        90 + 10      # went cheap
+        260
+        240 + 15
+        == dud y | sold 40 | sell-through 8
+        100 + 5
+        """
+        qs = m.parse_history(text)
+        self.assertEqual(qs[0]["rows"][0], (250.0, 10.0))
+        self.assertEqual((qs[0]["total"], qs[0]["st"]), (200, 64.0))
+        amp, dud = m.backtest(qs, self.RULES)
+        self.assertEqual(amp["top"], 108)        # 250 * 0.866 * 0.5
+        # 1 of 5 sampled sales was under $108 delivered; 200 sold in 90 days
+        self.assertAlmostEqual(amp["per_week"], 0.2 * 200 / (90 / 7.0), 2)
+        self.assertAlmostEqual(amp["profit"], 250 * 0.866 - 13.5 - 100, 1)
+        self.assertEqual(dud["verdict"], "SKIP")
+        self.assertEqual(dud["per_week"], 0.0)
+
+    def test_nothing_cheap_enough_is_zero_not_an_error(self):
+        qs = m.parse_history("== amp x | sold 50 | sell-through 80\n"
+                             + "\n".join(["250 + 10"] * 6))
+        self.assertEqual(m.backtest(qs, self.RULES)[0]["per_week"], 0.0)
+
+
 class Supply(unittest.TestCase):
     def test_counts_only_what_a_top_price_bid_would_have_won(self):
         import contextlib

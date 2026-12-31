@@ -13,6 +13,17 @@ What runs without Aaron, and the one-off setup each part needs.
 | Gumtree and Marketplace (optional) | `/source` reads alert emails in Outlook | Each morning | Saved searches with email alerts |
 | Photo verdict | `/buy-check` | On demand | Nothing; skips screenshots once a search has data |
 
+## The same answer today: backtest
+
+eBay already holds the sold history. Claude cannot read it (eBay bans
+robots and the sold API is partners only) but Aaron can, in Seller Hub
+Product Research. `research-links.md` has a link per watched search;
+he pastes each page with `/backtest`, Claude writes the numbers into
+`history.txt`, and `market.py backtest` does the arithmetic: what the
+rules would pay, and how many real sales in the last 90 days went for
+that or less. That is a ceiling, since someone else won those sales.
+The market watch then keeps the numbers current without him.
+
 ## How sold prices are built
 
 eBay bans robots on its website (its robots.txt says so, and it blocks

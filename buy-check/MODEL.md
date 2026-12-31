@@ -7,8 +7,10 @@ are automatic (`AUTOMATION.md`).
 
 ## Status: a design, not a result
 
-Nothing below has been run with real money. Before any float goes in or
-paperwork is filed, run the free trial: turn on the market watch
+Nothing below has been run with real money. The fastest check is
+`/backtest`: Aaron pastes eBay's own 90-day sold history for the watched
+searches and the supply ceiling comes out the same day. The slower one
+needs none of his time: turn on the market watch
 (`AUTOMATION.md` setup steps 1 to 3), wait three weeks, then
 `python3 buy-check/market.py supply`. It counts how many buys a week the
 market actually offered at these rules' prices, split by price band.

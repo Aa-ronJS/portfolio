@@ -18,6 +18,7 @@ Needs EBAY_CLIENT_ID and EBAY_CLIENT_SECRET (a free eBay developer
   market.py buylist            # run every watched search through the rules
   market.py deals              # buy-now listings under top price, auctions to bid
   market.py supply             # how many buys a week the market really offers
+  market.py backtest           # the same answer today, from eBay's sold history
 """
 import argparse
 import base64
@@ -438,6 +439,94 @@ def cmd_supply(a):
               "do not raise the cost share to close the gap.")
 
 
+def parse_history(text):
+    """Read buy-check/history.txt: eBay's own sold history, copied out
+    of Seller Hub Product Research by Aaron and written down by Claude.
+
+      == makita dhp481 | sold 212 | sell-through 64
+      95 + 12.50
+      110 + 0
+    """
+    out, cur = [], None
+    for raw in text.splitlines():
+        line = raw.split("#")[0].strip()
+        if not line:
+            continue
+        if line.startswith("=="):
+            parts = [x.strip() for x in line[2:].split("|")]
+            cur = {"query": parts[0], "total": None, "st": None, "rows": []}
+            for part in parts[1:]:
+                m = re.match(r"(sold|sell-through)\s+([\d.]+)", part, re.I)
+                if m and m.group(1).lower() == "sold":
+                    cur["total"] = int(float(m.group(2)))
+                elif m:
+                    cur["st"] = float(m.group(2))
+            out.append(cur)
+        elif cur is not None:
+            m = re.match(r"\$?([\d.]+)\s*(?:\+\s*\$?([\d.]+))?", line)
+            if m:
+                cur["rows"].append((float(m.group(1)),
+                                    float(m.group(2) or 0)))
+    return out
+
+
+def backtest(searches, rules):
+    """Pure arithmetic on 90 days of real sales: what the rules would
+    pay for each search, and how many of the real sales went for that
+    or less, delivered. Those are the buys that existed."""
+    results = []
+    for q in searches:
+        rows = q["rows"]
+        prices = [p for p, _ in rows]
+        total = q["total"] or len(rows)
+        r = verdict.decide(rules, prices=prices, sold_count=total,
+                           sell_through=q["st"])
+        res = {"query": q["query"], "verdict": r["verdict"],
+               "top": r["max_buy"], "median": r["median"],
+               "reason": r["reason"], "per_week": 0.0, "profit": 0.0}
+        if r["verdict"] == "BUY" and rows:
+            under = [p + s for p, s in rows if p + s <= r["max_buy"]]
+            scale = total / float(len(rows))   # the page shows a sample
+            res["per_week"] = len(under) * scale / (KEEP_DAYS / 7.0)
+            net = r["price_used"] * (1 - rules["fee_rate"]) \
+                - rules["overhead_per_sale"]
+            if under:
+                res["profit"] = net - sum(under) / len(under)
+        results.append(res)
+    return results
+
+
+def cmd_backtest(a):
+    try:
+        with open(a.file) as f:
+            searches = parse_history(f.read())
+    except OSError:
+        sys.exit("No history file at %s." % a.file)
+    if not searches:
+        sys.exit("No searches in %s." % a.file)
+    rules = verdict.load_rules()
+    results = backtest(searches, rules)
+    buys = sorted((r for r in results if r["per_week"] > 0),
+                  key=lambda r: -r["per_week"] * r["profit"])
+    for r in buys:
+        print("%-34s top $%-4d %.1f a week  about $%d profit each" % (
+            r["query"][:34], r["top"], r["per_week"], r["profit"]))
+    skipped = [r for r in results if r["verdict"] != "BUY"]
+    none = [r for r in results if r["verdict"] == "BUY"
+            and r["per_week"] == 0]
+    per_week = sum(r["per_week"] for r in buys)
+    weekly = sum(r["per_week"] * r["profit"] for r in buys)
+    print("%d searches: %d with buys, %d sell well but never went cheap "
+          "enough, %d fail the demand rules." % (
+              len(results), len(buys), len(none), len(skipped)))
+    print("Ceiling: %.1f buys a week existed at rule prices, worth about "
+          "$%d a week if every one were won and sold at the predicted "
+          "price." % (per_week, weekly))
+    for share in (0.5, 0.25):
+        print("  Winning %d%% of them: %.1f buys, about $%d a week." % (
+            share * 100, per_week * share, weekly * share))
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     p.add_argument("--ledger", default=verdict.LEDGER_PATH)
@@ -451,6 +540,10 @@ def main(argv=None):
     sub.add_parser("buylist").set_defaults(fn=cmd_buylist)
     sub.add_parser("deals").set_defaults(fn=cmd_deals)
     sub.add_parser("supply").set_defaults(fn=cmd_supply)
+    b = sub.add_parser("backtest")
+    b.add_argument("file", nargs="?",
+                   default=os.path.join(HERE, "history.txt"))
+    b.set_defaults(fn=cmd_backtest)
     a = p.parse_args(argv)
     a.fn(a)
 
