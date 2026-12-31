@@ -24,17 +24,21 @@ def fixed(item_id, price, title="Makita DHP481 drill"):
 
 
 class Record(unittest.TestCase):
-    def test_only_bid_auctions_in_their_last_hour_count(self):
+    def test_auction_is_followed_then_settled_after_it_ends(self):
         s = m.record_query({}, "q", [
             auction("a", 100, 3, 30), auction("b", 90, 0, 30),
-            auction("c", 80, 5, 300), auction("d", 70, 2, -5)], [], 0, T0)
-        self.assertEqual(list(s["sold"]), ["a"])
+            auction("c", 80, 5, 600), auction("d", 70, 2, -5)], [], 0, T0)
+        self.assertEqual(s["sold"], {})           # nothing has ended yet
+        self.assertEqual(sorted(s["pending"]), ["a", "c"])
+        later = T0 + dt.timedelta(hours=7)        # the next look GitHub gives
+        s = m.record_query(s, "q", [auction("c", 120, 9, 600)], None, 0,
+                           later)
         self.assertEqual(s["sold"]["a"]["p"], 100.0)
-
-    def test_later_look_updates_the_price(self):
-        s = m.record_query({}, "q", [auction("a", 100, 3, 60)], [], 0, T0)
-        s = m.record_query(s, "q", [auction("a", 130, 6, 60)], None, 0, T0)
-        self.assertEqual(s["sold"]["a"]["p"], 130.0)
+        self.assertEqual(s["sold"]["a"]["g"], 30)
+        self.assertEqual(s["pending"]["c"]["p"], 120.0)  # price moved up
+        s = m.record_query(s, "q", [], None, 0, later + dt.timedelta(days=1))
+        self.assertEqual(s["sold"]["c"]["g"], 180)
+        self.assertEqual(s["pending"], {})
 
     def test_vanished_fixed_listing_is_a_sale_next_day(self):
         s = m.record_query({}, "q", [], [fixed("x", 150), fixed("y", 160)],
@@ -69,8 +73,8 @@ class Record(unittest.TestCase):
         bad["currentBidPrice"]["currency"] = "USD"
         worse = auction("b", 100, 3, 30)
         worse["itemEndDate"] = "soon"
-        self.assertEqual(m.record_query({}, "q", [bad, worse], [], 0,
-                                        T0)["sold"], {})
+        s = m.record_query({}, "q", [bad, worse], [], 0, T0)
+        self.assertEqual((s["sold"], s["pending"]), ({}, {}))
 
 
 class Numbers(unittest.TestCase):
@@ -137,7 +141,7 @@ class Collect(unittest.TestCase):
                 m.DATA = old[0]
                 os.environ.clear()
                 os.environ.update(old[1])
-        self.assertEqual(list(state["sold"]), ["a"])
+        self.assertEqual(list(state["pending"]), ["a"])
         self.assertEqual(state["active"], 2)
         self.assertEqual(len(calls), 3)  # token, auctions, fixed: no dupes
 
@@ -160,7 +164,10 @@ class Supply(unittest.TestCase):
                 "b1": {"d": "2026-01-05", "c": 90},
                 "dear": {"d": "2026-01-05", "c": 140},
                 "old": {"d": "2025-10-01", "c": 90}}, "sold": {
-                "won": {"p": 80, "s": 15, "d": "2026-01-18", "k": "auction"},
+                "won": {"p": 80, "s": 15, "d": "2026-01-18", "k": "auction",
+                        "g": 40},
+                "late": {"p": 20, "s": 15, "d": "2026-01-18", "k": "auction",
+                         "g": 400},
                 "dear": {"p": 95, "s": 15, "d": "2026-01-18", "k": "auction"},
                 "nopost": {"p": 10, "s": None, "d": "2026-01-18",
                            "k": "auction"},
@@ -177,6 +184,7 @@ class Supply(unittest.TestCase):
         self.assertIn("(1 buy-now, 1 winnable auctions)", text)
         self.assertIn("Supply: 0.7 buys a week", text)  # 2 over 3 weeks
         self.assertIn("Short.", text)
+        self.assertIn("1 auctions closed more than 120 minutes", text)
 
 
 if __name__ == "__main__":

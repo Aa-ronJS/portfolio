@@ -20,9 +20,13 @@ them) and its sold-items API is partners only. Its Browse API is open
 to any developer account but shows only live listings. So `market.py`
 watches live listings and records two events:
 
-- an auction with at least one bid, seen inside its last 70 minutes: a
-  sale at about that price (slightly under the final price, which errs
-  on the safe side)
+- an auction with at least one bid is followed from look to look and
+  settled once its end time passes: a sale at the last price seen. That
+  is a floor on the final price, which errs on the safe side. GitHub
+  runs the "hourly" schedule only every few hours, so many auctions are
+  last seen hours before they close; those count as sales, but
+  `supply` only counts an auction as winnable when the last look was
+  within two hours of the end
 - a fixed-price listing present one day and absent the next: counted as
   sold at its asking price. A listing the seller simply withdrew is
   counted too, so this half runs a little generous. Only used when all

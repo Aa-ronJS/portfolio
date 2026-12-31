@@ -3,10 +3,12 @@
 
 eBay forbids robots on its website but gives every developer account the
 Browse API. That API only shows live listings, so this builds sold data
-by watching: an auction with bids in its last hour is a sale at about
-that price, and a fixed-price listing that disappears overnight is
-counted as sold at its asking price. A GitHub Action runs `collect`
-every hour (.github/workflows/market.yml) and commits what it saw.
+by watching: an auction with bids is followed until its end time passes
+and counted as a sale at the last price seen, and a fixed-price listing
+that disappears overnight is counted as sold at its asking price. A
+GitHub Action runs `collect` on an hourly schedule
+(.github/workflows/market.yml), which GitHub in practice runs every few
+hours, and commits what it saw.
 
 Needs EBAY_CLIENT_ID and EBAY_CLIENT_SECRET (a free eBay developer
 "production keyset"). In GitHub they are repository secrets.
@@ -34,7 +36,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "market")
 WATCH = os.path.join(HERE, "watch.txt")
 API = "https://api.ebay.com"
-WINDOW_MIN = 70          # an auction this close to ending counts as final
+NEAR_MIN = 120           # last look this close to the end: price is near final
 KEEP_DAYS = 90
 MIN_DAYS = 14            # days of watching before the numbers are trusted
 JUNK = re.compile(r"\b(parts|faulty|broken|spares|repair|not working|"
@@ -157,6 +159,10 @@ def record_query(state, query, auctions, fixed, fixed_total, when):
     state.setdefault("first_seen", today)
     sold = state.setdefault("sold", {})
 
+    # GitHub runs the "hourly" job only every few hours, so an auction is
+    # followed from look to look and settled once its end time has passed.
+    # The price kept is the last one seen: a floor on the final price.
+    pending = state.setdefault("pending", {})
     for it in auctions:
         end, price = it.get("itemEndDate"), price_of(it)
         if not end or price is None or int(it.get("bidCount") or 0) < 1:
@@ -165,10 +171,18 @@ def record_query(state, query, auctions, fixed, fixed_total, when):
             ends = dt.datetime.fromisoformat(end.replace("Z", "+00:00"))
         except ValueError:
             continue
-        mins = (ends - when).total_seconds() / 60
-        if 0 <= mins <= WINDOW_MIN:
-            sold[it["itemId"]] = {"p": price, "d": ends.date().isoformat(),
-                                  "k": "auction", "s": postage_of(it)}
+        if ends >= when:
+            pending[it["itemId"]] = {"p": price, "e": ends.isoformat(),
+                                     "t": when.isoformat(),
+                                     "s": postage_of(it)}
+    for item_id, a in list(pending.items()):
+        ends = dt.datetime.fromisoformat(a["e"])
+        if ends < when:
+            seen = dt.datetime.fromisoformat(a["t"])
+            sold[item_id] = {"p": a["p"], "d": ends.date().isoformat(),
+                             "k": "auction", "s": a.get("s"),
+                             "g": int((ends - seen).total_seconds() / 60)}
+            del pending[item_id]
 
     if fixed is not None:
         seen = {i["itemId"]: price_of(i) for i in fixed
@@ -379,6 +393,7 @@ def cmd_supply(a):
         return age is not None and 0 <= age < 28
 
     bands = {}
+    unseen = 0
 
     def add(top, kind):
         band = "under $150 a buy" if top < 150 else "$150 and over a buy"
@@ -395,8 +410,11 @@ def cmd_supply(a):
             if recent(o["d"]) and o["c"] <= top:
                 add(top, "buy_now")
         for srec in state.get("sold", {}).values():
-            if srec.get("k") == "auction" and srec.get("s") is not None \
-                    and recent(srec["d"]) and srec["p"] + srec["s"] <= top:
+            if srec.get("k") != "auction" or not recent(srec["d"]):
+                continue
+            if srec.get("g", 0) > NEAR_MIN:
+                unseen += 1   # last look too early to know the final price
+            elif srec.get("s") is not None and srec["p"] + srec["s"] <= top:
                 add(top, "auction")
     weeks = max(1.0, min(28, verdict.days_between(first, today) or 0) / 7.0)
     total = 0
@@ -411,6 +429,10 @@ def cmd_supply(a):
     print("Supply: %.1f buys a week on offer at rule prices, over %.0f "
           "weeks, %d searches priced. Plan needs %d." % (
               per_week, weeks, len(tops), target))
+    if unseen:
+        print("%d auctions closed more than %d minutes after the last "
+              "look, so their final prices are unknown and they are not "
+              "counted." % (unseen, NEAR_MIN))
     if per_week < target:
         print("Short. Add searches to watch.txt before putting money in; "
               "do not raise the cost share to close the gap.")
