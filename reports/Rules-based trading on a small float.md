@@ -98,7 +98,7 @@ Fixed fees matter only at the bottom: the ten-trade-a-year trend rule returned 5
 
 None of these could be simulated from public price data, so treat the figures as leads.
 
-- **Discounted share offers to existing holders (share purchase plans).** Listed companies raising money let each holder buy up to $30,000 of new shares at a discount, whatever the size of their holding ([King & Wood Mallesons](https://www.mallesons.com/au/en/insights/latest-thinking/the-recent-move-to-placements-and-spps-for-asx-200-entities-the-new0norm)). About 55% are oversubscribed and scaled back, and the only study found (1991–2005) says deeper discounts go with worse later performance ([Brown, Ferguson, Stone](https://opus.lib.uts.edu.au/handle/10453/10079)).
+- **Discounted share offers to existing holders (share purchase plans).** Now tested on 170 offers: applying to all of them made nothing, applying only when the price sat 10% or more above the offer near the close made a median 17%. Capacity is small. See `reports/ASX share purchase plans tested.md`.
 - **New floats.** First-day gains on the ASX average 5–15%, and about 19% for small floats against 2% for large ones, but gains fade to a 10% average loss by six months and good floats are hard to get an allocation in ([Morningstar](https://www.morningstar.com.au/stocks/chart-week-what-650-ipos-reveal-about-long-term-performance); [UWA](https://www.uwa.edu.au/news/article/2022/february/study-finds-smaller-initial-public-offerings-have-better-returns)).
 - **Takeover spreads.** Buying a company after a takeover is announced and collecting the last few percent when it completes has earned funds about 6–7% a year with low swings ([Neuberger Berman](https://cd.nb.com/en/sg/insights/insights-merger-arbitrage-investing-when-deals-fall-through)). A small account holds a handful of deals, so one collapse hurts.
 
@@ -109,7 +109,7 @@ None of these could be simulated from public price data, so treat the figures as
 3. If the aim is the most money, holding a share index won every comparison and needs no trades.
 4. Leave forex alone. It was the only market tested where the standard rule lost money.
 5. Cap crypto at a fifth of the float and only under the 200-day rule.
-6. The next test worth running is the share purchase plan niche, using a list of recent ASX offers and their prices on the allotment date. It is the only lead here where being small is the advantage.
+6. The share purchase plan niche has since been tested: the edge is real but worth about $1,000–$3,000 a year on $50,000 (`reports/ASX share purchase plans tested.md`).
 
 ## Limits
 
