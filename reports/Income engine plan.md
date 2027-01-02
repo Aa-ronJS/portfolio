@@ -37,6 +37,8 @@ A deal that breaks any one of these is skipped.
 6. Paid through escrow, with 10–20% held back for 60 days and 30 days of handover from the seller.
 7. The first purchase is $40,000 or less and uses no borrowed money.
 
+How each rule is checked, and how fakes are screened out, is in `reports/Finding businesses that are real.md`.
+
 ## Running rules
 
 - Every dollar of profit goes back to the deal fund until the engine's income passes the target.
